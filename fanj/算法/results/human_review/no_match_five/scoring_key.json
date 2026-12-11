@@ -1,0 +1,52 @@
+{
+  "FIVE-01": {
+    "original_group": "WEIBO-01",
+    "seed_row": 158,
+    "candidate_row": 5
+  },
+  "FIVE-02": {
+    "original_group": "WEIBO-02",
+    "seed_row": 66,
+    "candidate_row": 4
+  },
+  "FIVE-03": {
+    "original_group": "WEIBO-03",
+    "seed_row": 11,
+    "candidate_row": 18
+  },
+  "FIVE-04": {
+    "original_group": "WEIBO-04",
+    "seed_row": 164,
+    "candidate_row": 11
+  },
+  "FIVE-05": {
+    "original_group": "WEIBO-05",
+    "seed_row": 130,
+    "candidate_row": 25
+  },
+  "FIVE-06": {
+    "original_group": "WEIBO-06",
+    "seed_row": 106,
+    "candidate_row": 27
+  },
+  "FIVE-07": {
+    "original_group": "WEIBO-07",
+    "seed_row": 30,
+    "candidate_row": 29
+  },
+  "FIVE-08": {
+    "original_group": "WEIBO-08",
+    "seed_row": 148,
+    "candidate_row": 30
+  },
+  "FIVE-09": {
+    "original_group": "WEIBO-09",
+    "seed_row": 83,
+    "candidate_row": 66
+  },
+  "FIVE-10": {
+    "original_group": "WEIBO-10",
+    "seed_row": 105,
+    "candidate_row": 68
+  }
+}

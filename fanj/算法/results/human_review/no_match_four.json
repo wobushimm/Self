@@ -1,0 +1,428 @@
+{
+  "dataset": "weibo",
+  "scope": "human-confirmed candidate absence after removal from the original pool",
+  "original_groups": 10,
+  "included_groups": 10,
+  "candidates_per_group": 4,
+  "threshold_source": "original rejection calibration",
+  "selection": "original blinded sample; no new candidate, training, or threshold tuning",
+  "metrics": {
+    "baseline": {
+      "threshold": 0.49687500000000007,
+      "false_output_groups": 0,
+      "no_output_groups": 10,
+      "working_groups": 10,
+      "false_output_rate": 0.0,
+      "accepted_candidate_count": 0
+    },
+    "fingerprint": {
+      "threshold": 0.579874873161316,
+      "false_output_groups": 1,
+      "no_output_groups": 9,
+      "working_groups": 10,
+      "false_output_rate": 0.1,
+      "accepted_candidate_count": 1
+    },
+    "soft_rules": {
+      "threshold": 0.46389989852905283,
+      "false_output_groups": 1,
+      "no_output_groups": 9,
+      "working_groups": 10,
+      "false_output_rate": 0.1,
+      "accepted_candidate_count": 1
+    }
+  },
+  "exclusions": {},
+  "cases": {
+    "WEIBO-01": {
+      "removed": "WEIBO-01-D",
+      "remaining_ids": [
+        "WEIBO-01-A",
+        "WEIBO-01-B",
+        "WEIBO-01-C",
+        "WEIBO-01-E"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-01-A",
+            "score": 0.28125
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-01-A",
+            "score": 0.594855010509491
+          },
+          "accepted_candidates": [
+            {
+              "id": "WEIBO-01-A",
+              "score": 0.594855010509491
+            }
+          ],
+          "false_output": true
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-01-A",
+            "score": 0.4758840084075928
+          },
+          "accepted_candidates": [
+            {
+              "id": "WEIBO-01-A",
+              "score": 0.4758840084075928
+            }
+          ],
+          "false_output": true
+        }
+      }
+    },
+    "WEIBO-02": {
+      "removed": "WEIBO-02-E",
+      "remaining_ids": [
+        "WEIBO-02-A",
+        "WEIBO-02-B",
+        "WEIBO-02-C",
+        "WEIBO-02-D"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-02-A",
+            "score": 0.43229166666666663
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-02-D",
+            "score": -0.034837499260902405
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-02-D",
+            "score": -0.027869999408721924
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-03": {
+      "removed": "WEIBO-03-D",
+      "remaining_ids": [
+        "WEIBO-03-A",
+        "WEIBO-03-B",
+        "WEIBO-03-C",
+        "WEIBO-03-E"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-03-A",
+            "score": 0.296875
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-03-C",
+            "score": 0.36681225895881653
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-03-C",
+            "score": 0.2934498071670532
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-04": {
+      "removed": "WEIBO-04-E",
+      "remaining_ids": [
+        "WEIBO-04-A",
+        "WEIBO-04-B",
+        "WEIBO-04-C",
+        "WEIBO-04-D"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-04-B",
+            "score": 0.38541666666666663
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-04-B",
+            "score": 0.31075018644332886
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-04-B",
+            "score": 0.2486001491546631
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-05": {
+      "removed": "WEIBO-05-B",
+      "remaining_ids": [
+        "WEIBO-05-A",
+        "WEIBO-05-C",
+        "WEIBO-05-D",
+        "WEIBO-05-E"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-05-A",
+            "score": 0.4939236111111111
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-05-E",
+            "score": 0.3430649936199188
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-05-E",
+            "score": 0.2744519948959351
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-06": {
+      "removed": "WEIBO-06-E",
+      "remaining_ids": [
+        "WEIBO-06-A",
+        "WEIBO-06-B",
+        "WEIBO-06-C",
+        "WEIBO-06-D"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-06-D",
+            "score": 0.4375
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-06-C",
+            "score": 0.03956551477313042
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-06-C",
+            "score": 0.03165241181850433
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-07": {
+      "removed": "WEIBO-07-A",
+      "remaining_ids": [
+        "WEIBO-07-B",
+        "WEIBO-07-C",
+        "WEIBO-07-D",
+        "WEIBO-07-E"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-07-C",
+            "score": 0.4265625
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-07-E",
+            "score": 0.49216899275779724
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-07-E",
+            "score": 0.3937351942062378
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-08": {
+      "removed": "WEIBO-08-C",
+      "remaining_ids": [
+        "WEIBO-08-A",
+        "WEIBO-08-B",
+        "WEIBO-08-D",
+        "WEIBO-08-E"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-08-A",
+            "score": 0.4302083333333333
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-08-A",
+            "score": 0.37959131598472595
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-08-A",
+            "score": 0.3036730527877808
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-09": {
+      "removed": "WEIBO-09-B",
+      "remaining_ids": [
+        "WEIBO-09-A",
+        "WEIBO-09-C",
+        "WEIBO-09-D",
+        "WEIBO-09-E"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-09-C",
+            "score": 0.4140625
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-09-D",
+            "score": 0.5507465600967407
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-09-D",
+            "score": 0.4405972480773926
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "WEIBO-10": {
+      "removed": "WEIBO-10-E",
+      "remaining_ids": [
+        "WEIBO-10-A",
+        "WEIBO-10-B",
+        "WEIBO-10-C",
+        "WEIBO-10-D"
+      ],
+      "methods": {
+        "baseline": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-10-D",
+            "score": 0.47916666666666663
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-10-D",
+            "score": 0.19340947270393372
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "candidates_scored": 4,
+          "best_remaining": {
+            "id": "WEIBO-10-D",
+            "score": 0.15472757816314697
+          },
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    }
+  }
+}

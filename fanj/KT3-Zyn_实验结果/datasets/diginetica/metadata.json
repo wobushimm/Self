@@ -1,0 +1,8 @@
+{
+  "dataset": "diginetica",
+  "train_samples": 719470,
+  "test_samples": 60858,
+  "graph_sessions": 186670,
+  "num_node": 43098,
+  "max_input_length": 69
+}

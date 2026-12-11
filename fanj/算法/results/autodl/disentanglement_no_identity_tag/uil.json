@@ -1,0 +1,249 @@
+{
+  "dataset": "uil",
+  "device": "cuda",
+  "groups": {
+    "train": 2053,
+    "calibration": 522,
+    "test": 684
+  },
+  "rule_source": "original weak-label calibration; no new seed-derived rules",
+  "rules": [
+    "nickname_stem"
+  ],
+  "identity_dimensions": 16,
+  "environment_dimensions": 6,
+  "objective": "reconstruction+weak-pair contrastive+symbolic consistency+optional MINE",
+  "identity_platform_tag_visible": false,
+  "environment_platform_tag_visible": true,
+  "reconstruction_target_includes_platform_tag": true,
+  "baselines": {
+    "nickname_avatar_baseline": {
+      "queries": 684,
+      "top1": 0.6929824561403509,
+      "mrr": 0.7895711500974659,
+      "correct_candidate_not_retained": 0
+    },
+    "fingerprint": {
+      "queries": 684,
+      "top1": 0.6885964912280702,
+      "mrr": 0.8076023391812865,
+      "correct_candidate_not_retained": 0
+    },
+    "soft_rules": {
+      "queries": 684,
+      "top1": 0.6885964912280702,
+      "mrr": 0.8076023391812865,
+      "correct_candidate_not_retained": 0
+    }
+  },
+  "raw_platform_probe": {
+    "calibration_accuracy": 0.853448275862069,
+    "ridge_penalty": 1.0,
+    "test_accuracy": 0.8406432748538011,
+    "test_auc": 0.8845478095824356,
+    "per_platform_accuracy": [
+      0.7587719298245613,
+      0.9225146198830408
+    ]
+  },
+  "runs": {
+    "19": {
+      "additive": {
+        "with_mine": {
+          "test_mse": 0.041000671684741974,
+          "decoder_parameters": 10596,
+          "test_linear_cka": 0.004799247255621947,
+          "identity_component_rms": 0.18177157640457153,
+          "environment_component_rms": 0.22028519213199615,
+          "platform_probe": {
+            "identity": {
+              "calibration_accuracy": 0.5325670498084291,
+              "ridge_penalty": 10.0,
+              "test_accuracy": 0.5051169590643274,
+              "test_auc": 0.5165606511405219,
+              "per_platform_accuracy": [
+                0.5175438596491228,
+                0.4926900584795321
+              ]
+            },
+            "environment": {
+              "calibration_accuracy": 1.0,
+              "ridge_penalty": 1.0,
+              "test_accuracy": 0.996345029239766,
+              "test_auc": 1.0,
+              "per_platform_accuracy": [
+                0.9926900584795321,
+                1.0
+              ]
+            }
+          },
+          "ranking": {
+            "fingerprint": {
+              "queries": 684,
+              "top1": 0.7119883040935673,
+              "mrr": 0.8158382066276803,
+              "correct_candidate_not_retained": 0
+            },
+            "soft_rules": {
+              "queries": 684,
+              "top1": 0.7119883040935673,
+              "mrr": 0.8158382066276803,
+              "correct_candidate_not_retained": 0
+            }
+          }
+        },
+        "without_mine": {
+          "test_mse": 0.04069588705897331,
+          "decoder_parameters": 10596,
+          "test_linear_cka": 0.00819839484896314,
+          "identity_component_rms": 0.1816125512123108,
+          "environment_component_rms": 0.227595716714859,
+          "platform_probe": {
+            "identity": {
+              "calibration_accuracy": 0.5296934865900382,
+              "ridge_penalty": 10.0,
+              "test_accuracy": 0.5036549707602339,
+              "test_auc": 0.5124354502240005,
+              "per_platform_accuracy": [
+                0.5160818713450293,
+                0.49122807017543857
+              ]
+            },
+            "environment": {
+              "calibration_accuracy": 1.0,
+              "ridge_penalty": 10.0,
+              "test_accuracy": 0.9992690058479532,
+              "test_auc": 1.0,
+              "per_platform_accuracy": [
+                0.9985380116959064,
+                1.0
+              ]
+            }
+          },
+          "ranking": {
+            "fingerprint": {
+              "queries": 684,
+              "top1": 0.7207602339181286,
+              "mrr": 0.8234892787524366,
+              "correct_candidate_not_retained": 0
+            },
+            "soft_rules": {
+              "queries": 684,
+              "top1": 0.7207602339181286,
+              "mrr": 0.8234892787524366,
+              "correct_candidate_not_retained": 0
+            }
+          }
+        },
+        "identity_accuracy_change": {
+          "with_minus_without": 0.0014619883040935672,
+          "paired_bootstrap_95": [
+            -0.013157894736842105,
+            0.01608187134502924
+          ],
+          "resampling_unit": "held-out account pair",
+          "replicates": 4000
+        }
+      }
+    },
+    "41": {
+      "additive": {
+        "with_mine": {
+          "test_mse": 0.041926801204681396,
+          "decoder_parameters": 10596,
+          "test_linear_cka": 0.011188822990843561,
+          "identity_component_rms": 0.16957443952560425,
+          "environment_component_rms": 0.21824143826961517,
+          "platform_probe": {
+            "identity": {
+              "calibration_accuracy": 0.5277777777777778,
+              "ridge_penalty": 0.1,
+              "test_accuracy": 0.5116959064327485,
+              "test_auc": 0.5183282890462022,
+              "per_platform_accuracy": [
+                0.5175438596491228,
+                0.5058479532163742
+              ]
+            },
+            "environment": {
+              "calibration_accuracy": 0.9971264367816092,
+              "ridge_penalty": 0.1,
+              "test_accuracy": 0.9978070175438596,
+              "test_auc": 0.9999422899353647,
+              "per_platform_accuracy": [
+                0.9985380116959064,
+                0.9970760233918128
+              ]
+            }
+          },
+          "ranking": {
+            "fingerprint": {
+              "queries": 684,
+              "top1": 0.7324561403508771,
+              "mrr": 0.8314571150097466,
+              "correct_candidate_not_retained": 0
+            },
+            "soft_rules": {
+              "queries": 684,
+              "top1": 0.7324561403508771,
+              "mrr": 0.8314571150097466,
+              "correct_candidate_not_retained": 0
+            }
+          }
+        },
+        "without_mine": {
+          "test_mse": 0.04176037013530731,
+          "decoder_parameters": 10596,
+          "test_linear_cka": 0.0167606241304431,
+          "identity_component_rms": 0.16487368941307068,
+          "environment_component_rms": 0.22490151226520538,
+          "platform_probe": {
+            "identity": {
+              "calibration_accuracy": 0.524904214559387,
+              "ridge_penalty": 10.0,
+              "test_accuracy": 0.5138888888888888,
+              "test_auc": 0.5178003488252796,
+              "per_platform_accuracy": [
+                0.5116959064327485,
+                0.5160818713450293
+              ]
+            },
+            "environment": {
+              "calibration_accuracy": 1.0,
+              "ridge_penalty": 0.1,
+              "test_accuracy": 1.0,
+              "test_auc": 1.0,
+              "per_platform_accuracy": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "ranking": {
+            "fingerprint": {
+              "queries": 684,
+              "top1": 0.7266081871345029,
+              "mrr": 0.8278752436647173,
+              "correct_candidate_not_retained": 0
+            },
+            "soft_rules": {
+              "queries": 684,
+              "top1": 0.7266081871345029,
+              "mrr": 0.8278752436647173,
+              "correct_candidate_not_retained": 0
+            }
+          }
+        },
+        "identity_accuracy_change": {
+          "with_minus_without": -0.0021929824561403508,
+          "paired_bootstrap_95": [
+            -0.016812865497076022,
+            0.012426900584795321
+          ],
+          "resampling_unit": "held-out account pair",
+          "replicates": 4000
+        }
+      }
+    }
+  }
+}

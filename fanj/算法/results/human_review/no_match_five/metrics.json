@@ -1,0 +1,272 @@
+{
+  "dataset": "weibo",
+  "candidates_per_group": 5,
+  "included_groups": 10,
+  "protocol": "frozen original candidate scores and thresholds; fifth candidate CPU inference with archived checkpoint; all five candidates labeled different",
+  "exclusions": {},
+  "metrics": {
+    "baseline": {
+      "groups": 10,
+      "false_output_groups": 0,
+      "rate": 0.0,
+      "new_false_output_groups": 0,
+      "threshold": 0.49687500000000007
+    },
+    "fingerprint": {
+      "groups": 10,
+      "false_output_groups": 1,
+      "rate": 0.1,
+      "new_false_output_groups": 0,
+      "threshold": 0.579874873161316
+    },
+    "soft_rules": {
+      "groups": 10,
+      "false_output_groups": 1,
+      "rate": 0.1,
+      "new_false_output_groups": 0,
+      "threshold": 0.46389989852905283
+    }
+  },
+  "cases": {
+    "FIVE-01": {
+      "original_group": "WEIBO-01",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.28125,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": 0.267017126083374,
+          "fifth_accepted": false,
+          "accepted_candidates": [
+            {
+              "id": "WEIBO-01-A",
+              "score": 0.594855010509491
+            }
+          ],
+          "false_output": true
+        },
+        "soft_rules": {
+          "fifth_score": 0.21361370086669923,
+          "fifth_accepted": false,
+          "accepted_candidates": [
+            {
+              "id": "WEIBO-01-A",
+              "score": 0.4758840084075928
+            }
+          ],
+          "false_output": true
+        }
+      }
+    },
+    "FIVE-02": {
+      "original_group": "WEIBO-02",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.25,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": -0.13099387288093567,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": -0.10479509830474854,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-03": {
+      "original_group": "WEIBO-03",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.3046875,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": 0.0865948498249054,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": 0.06927587985992432,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-04": {
+      "original_group": "WEIBO-04",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.3125,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": 0.010968461632728577,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": 0.008774769306182862,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-05": {
+      "original_group": "WEIBO-05",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.34375,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": -0.28642749786376953,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": -0.22914199829101564,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-06": {
+      "original_group": "WEIBO-06",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.28125,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": 0.12151782959699631,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": 0.09721426367759706,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-07": {
+      "original_group": "WEIBO-07",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.2578125,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": 0.16384825110435486,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": 0.1310786008834839,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-08": {
+      "original_group": "WEIBO-08",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.2890625,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": -0.3405712842941284,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": -0.27245702743530276,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-09": {
+      "original_group": "WEIBO-09",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.28125,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": 0.09597716480493546,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": 0.07678173184394838,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    },
+    "FIVE-10": {
+      "original_group": "WEIBO-10",
+      "methods": {
+        "baseline": {
+          "fifth_score": 0.28125,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "fingerprint": {
+          "fifth_score": -0.11832412332296371,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        },
+        "soft_rules": {
+          "fifth_score": -0.09465929865837097,
+          "fifth_accepted": false,
+          "accepted_candidates": [],
+          "false_output": false
+        }
+      }
+    }
+  }
+}

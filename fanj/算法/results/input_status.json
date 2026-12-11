@@ -1,0 +1,24 @@
+{
+  "local_mapping_rows": 200,
+  "distinct_nonempty": {
+    "创作者编号": 200,
+    "微博主页": 200,
+    "小红书主页": 200
+  },
+  "archive": "/Volumes/Lenovo/fj算法/算法",
+  "archive_available": true,
+  "weibo_xhs": {
+    "candidate_pairs": 200,
+    "referenced_records_found": 390,
+    "accounts": 400,
+    "post_index_rows": 1968
+  },
+  "uil_relation_status": {
+    "只有线索": 3282,
+    "无法确认": 4051
+  },
+  "uil_post_rows": {
+    "帖子归属明细.parquet": 9539463,
+    "帖子归属异常.parquet": 1285696
+  }
+}

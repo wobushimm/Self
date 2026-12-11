@@ -1,0 +1,49 @@
+{
+  "feature": "publication hour in UTC+08:00",
+  "threshold_hours": 2,
+  "threshold_definition": "mean bidirectional nearest circular hour distance",
+  "snapshot_limit": "single archived profile per account; posts only give time history",
+  "weibo": {
+    "records": 190,
+    "posts": 928,
+    "usable_timestamps": 928,
+    "at_least_two": 186,
+    "at_least_four": 184,
+    "nickname_snapshots": 190,
+    "avatar_snapshots": 190
+  },
+  "xiaohongshu": {
+    "records": 200,
+    "posts": 987,
+    "usable_timestamps": 987,
+    "at_least_two": 199,
+    "at_least_four": 197,
+    "nickname_snapshots": 200,
+    "avatar_snapshots": 200
+  },
+  "weibo_split_history": {
+    "positive_pairs": 29,
+    "evaluable_positives": 29,
+    "positive_hits": 13,
+    "alternatives": 812,
+    "evaluable_alternatives": 812,
+    "alternative_hits": 269,
+    "coverage": 0.4482758620689655,
+    "precision": 0.04609929078014184,
+    "positive_hit_rate": 0.4482758620689655,
+    "alternative_hit_rate": 0.3312807881773399
+  },
+  "cross_platform_weak_calibration": {
+    "positive_pairs": 30,
+    "evaluable_positives": 30,
+    "positive_hits": 24,
+    "alternatives": 870,
+    "evaluable_alternatives": 870,
+    "alternative_hits": 648,
+    "coverage": 0.8,
+    "precision": 0.03571428571428571,
+    "positive_hit_rate": 0.8,
+    "alternative_hit_rate": 0.7448275862068966
+  },
+  "selected": false
+}

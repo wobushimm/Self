@@ -1,0 +1,13 @@
+{
+  "model": {
+    "repo": "models/Qwen3-0.6B",
+    "revision": null
+  },
+  "prompt": "Choose candidate rule families for synthetic account matching. The counts below compare each source account with four snapshots of the same account. For each selected family, at least half the observed comparisons must match. Use only the exact family names in the table. Output a JSON object in this format: {\"rules\":[\"name_stem\"],\"evidence\":\"observed counts\"}. The example is format only. The rules array must contain strings. Use the table values in the short evidence string. Counts: {\"name_stem\": {\"matches\": 23, \"observed\": 32}, \"number_suffix\": {\"matches\": 25, \"observed\": 32}, \"avatar\": {\"matches\": 4, \"observed\": 6}}",
+  "response": {
+    "rules": [
+      "name_stem"
+    ],
+    "evidence": "observed counts: name_stem: 23 matches, number_suffix: 25 matches, avatar: 4 matches"
+  }
+}

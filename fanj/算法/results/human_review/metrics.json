@@ -1,0 +1,99 @@
+{
+  "weibo": {
+    "groups": 10,
+    "pair_labels": {
+      "different": 40,
+      "same": 10
+    },
+    "fully_decidable_groups": 10,
+    "confirmed_no_match_groups": 0,
+    "confirmed_match_groups": 10,
+    "groups_with_any_confirmed_match": 10,
+    "common_decidable_top1": {
+      "groups": 10,
+      "hits": {
+        "baseline": 10,
+        "fingerprint": 7,
+        "soft_rules": 7
+      }
+    },
+    "metrics": {
+      "baseline": {
+        "top1_confirmed_same": 10,
+        "top1_decidable": 10,
+        "top1_unresolved": 0,
+        "top1_agreement": 1.0,
+        "accepted_correct_when_present": 10,
+        "false_output_when_absent": 0,
+        "false_output_rate_when_absent": null
+      },
+      "fingerprint": {
+        "top1_confirmed_same": 7,
+        "top1_decidable": 10,
+        "top1_unresolved": 0,
+        "top1_agreement": 0.7,
+        "accepted_correct_when_present": 5,
+        "false_output_when_absent": 0,
+        "false_output_rate_when_absent": null
+      },
+      "soft_rules": {
+        "top1_confirmed_same": 7,
+        "top1_decidable": 10,
+        "top1_unresolved": 0,
+        "top1_agreement": 0.7,
+        "accepted_correct_when_present": 7,
+        "false_output_when_absent": 0,
+        "false_output_rate_when_absent": null
+      }
+    }
+  },
+  "uil": {
+    "groups": 10,
+    "pair_labels": {
+      "different": 24,
+      "same": 9,
+      "uncertain": 17
+    },
+    "fully_decidable_groups": 1,
+    "confirmed_no_match_groups": 0,
+    "confirmed_match_groups": 1,
+    "groups_with_any_confirmed_match": 9,
+    "common_decidable_top1": {
+      "groups": 8,
+      "hits": {
+        "baseline": 7,
+        "fingerprint": 6,
+        "soft_rules": 6
+      }
+    },
+    "metrics": {
+      "baseline": {
+        "top1_confirmed_same": 7,
+        "top1_decidable": 8,
+        "top1_unresolved": 2,
+        "top1_agreement": 0.875,
+        "accepted_correct_when_present": 1,
+        "false_output_when_absent": 0,
+        "false_output_rate_when_absent": null
+      },
+      "fingerprint": {
+        "top1_confirmed_same": 7,
+        "top1_decidable": 9,
+        "top1_unresolved": 1,
+        "top1_agreement": 0.7777777777777778,
+        "accepted_correct_when_present": 1,
+        "false_output_when_absent": 0,
+        "false_output_rate_when_absent": null
+      },
+      "soft_rules": {
+        "top1_confirmed_same": 7,
+        "top1_decidable": 9,
+        "top1_unresolved": 1,
+        "top1_agreement": 0.7777777777777778,
+        "accepted_correct_when_present": 1,
+        "false_output_when_absent": 0,
+        "false_output_rate_when_absent": null
+      }
+    }
+  }
+}

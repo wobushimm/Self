@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跨平台账号人工核验</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;color:#182538;background:#f3f6f9;margin:0}
+main{max-width:1000px;margin:auto;padding:24px}
+section{background:white;padding:18px;margin:20px 0;border-radius:10px;overflow:auto}
+h1,h2{line-height:1.25}table{width:100%;min-width:570px;border-collapse:collapse}
+td,th{text-align:left;padding:8px;border-bottom:1px solid #dbe3eb;vertical-align:top}
+textarea{box-sizing:border-box;width:100%;min-width:180px;font:inherit}select,button{font:inherit;padding:6px}
+button{background:#1c486f;color:white;border:0;border-radius:6px;cursor:pointer}
+</style>
+<main>
+<h1>跨平台账号人工核验</h1>
+<p>每组有一个源账号和五个随机排序的候选。核对公开主页中的明确互链、自我声明或可交叉验证的原创内容。仅昵称或头像相似、网页打不开、找不到证据时，请选「证据不足」。判为「不同人」也应有明确依据。请独立核对，避免查看原始配对清单和模型结果。</p>
+<p>每条判定填写证据链接和简短说明，或记录证据缺失原因。组内可以有零个或多个匹配。可导出未完成的草稿，支持重新载入。</p>
+<button type="button" id="export">导出核验 JSON</button>
+<label> 载入草稿 <input type="file" id="import" accept=".json"></label>
+<!--GROUPS-->
+<button type="button" id="export-bottom">导出核验 JSON</button>
+</main>
+<script>
+const rows = Array.from(document.querySelectorAll('tr[data-id]'));
+function download() {
+  const labels = Object.fromEntries(rows.map(row => [
+    row.dataset.id, {label:row.querySelector('select').value,evidence:row.querySelector('textarea').value.trim()}
+  ]));
+  const missing = Object.entries(labels).find(([, value]) => value.label && !value.evidence);
+  if (missing) { alert('请补充 '+missing[0]+' 的证据或缺失原因'); return; }
+  const url = URL.createObjectURL(new Blob([JSON.stringify(labels,null,2)],{type:'application/json'}));
+  const link = Object.assign(document.createElement('a'),{href:url,download:'human_review_labels.json'});
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+document.querySelector('#export').onclick = download;
+document.querySelector('#export-bottom').onclick = download;
+document.querySelector('#import').onchange = async event => {
+  try {
+    const labels = JSON.parse(await event.target.files[0].text());
+    if (Object.keys(labels).length !== rows.length || rows.some(row => {
+      const v = labels[row.dataset.id];
+      return !v || !['','same','different','uncertain'].includes(v.label) || typeof v.evidence !== 'string';
+    })) throw new Error();
+    for (const row of rows) {
+      row.querySelector('select').value = labels[row.dataset.id].label;
+      row.querySelector('textarea').value = labels[row.dataset.id].evidence;
+    }
+  } catch { alert('无法载入，此文件与当前核验批次不符。'); }
+  event.target.value = '';
+};
+</script>
+</html>

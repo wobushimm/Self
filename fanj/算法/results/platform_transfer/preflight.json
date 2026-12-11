@@ -1,0 +1,56 @@
+{
+  "weibo": {
+    "splits": {
+      "train": 120,
+      "calibration": 30,
+      "test": 40
+    },
+    "selected_rules": [
+      "nickname_stem"
+    ],
+    "baseline": {
+      "hard5": {
+        "queries": 40,
+        "top1": 0.975,
+        "mrr": 0.9875
+      },
+      "random5": {
+        "queries": 40,
+        "top1": 1.0,
+        "mrr": 1.0
+      },
+      "hard20": {
+        "queries": 40,
+        "top1": 0.975,
+        "mrr": 0.9875
+      }
+    }
+  },
+  "uil": {
+    "splits": {
+      "train": 2053,
+      "calibration": 522,
+      "test": 684
+    },
+    "selected_rules": [
+      "nickname_stem"
+    ],
+    "baseline": {
+      "hard5": {
+        "queries": 684,
+        "top1": 0.6929824561403509,
+        "mrr": 0.7895711500974659
+      },
+      "random5": {
+        "queries": 684,
+        "top1": 0.922514619883041,
+        "mrr": 0.9472953216374269
+      },
+      "hard20": {
+        "queries": 684,
+        "top1": 0.695906432748538,
+        "mrr": 0.7710337520782025
+      }
+    }
+  }
+}
