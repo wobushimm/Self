@@ -1,0 +1,9 @@
+Creating new Ultralytics Settings v0.0.6 file  
+View Ultralytics Settings with 'yolo settings' or at 'D:\\\D&B\arduino_integration\smart_home\.runtime\report-model-info\Ultralytics\settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+Could not save font_manager cache [Errno 13] Permission denied: 'C:\\Users\\hjh\\.matplotlib\\fontlist-v3.11.0.json.matplotlib-lock'
+Classes: {0: 'drone', 1: 'fire_extinguisher'}
+Model architecture:
+Model summary: 130 layers, 3,011,238 parameters, 0 gradients, 8.2 GFLOPs
+Checkpoint training metrics: {'metrics/precision(B)': 0.84084, 'metrics/recall(B)': 0.65088, 'metrics/mAP50(B)': 0.75172, 'metrics/mAP50-95(B)': 0.39414, 'val/box_loss': 1.67657, 'val/cls_loss': 1.162, 'val/dfl_loss': 1.94626, 'fitness': 0.39414}
+Model definition: {'nc': 2, 'depth_multiple': 0.33, 'width_multiple': 0.25, 'backbone': [[-1, 1, 'Conv', [64, 3, 2]], [-1, 1, 'Conv', [128, 3, 2]], [-1, 3, 'C2f', [128, True]], [-1, 1, 'Conv', [256, 3, 2]], [-1, 6, 'C2f', [256, True]], [-1, 1, 'Conv', [512, 3, 2]], [-1, 6, 'C2f', [512, True]], [-1, 1, 'Conv', [1024, 3, 2]], [-1, 3, 'C2f', [1024, True]], [-1, 1, 'SPPF', [1024, 5]]], 'head': [[-1, 1, 'nn.Upsample', ['None', 2, 'nearest']], [[-1, 6], 1, 'Concat', [1]], [-1, 3, 'C2f', [512]], [-1, 1, 'nn.Upsample', ['None', 2, 'nearest']], [[-1, 4], 1, 'Concat', [1]], [-1, 3, 'C2f', [256]], [-1, 1, 'Conv', [256, 3, 2]], [[-1, 12], 1, 'Concat', [1]], [-1, 3, 'C2f', [512]], [-1, 1, 'Conv', [512, 3, 2]], [[-1, 9], 1, 'Concat', [1]], [-1, 3, 'C2f', [1024]], [[15, 18, 21], 1, 'Detect', ['nc']]], 'ch': 3, 'channels': 3}

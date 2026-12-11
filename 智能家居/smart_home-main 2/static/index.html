@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>智能家居控制中心</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/static/css/tokens.css" />
+    <link rel="stylesheet" href="/static/css/layout.css" />
+    <link rel="stylesheet" href="/static/css/components.css" />
+    <link rel="stylesheet" href="/static/css/features.css" />
+    <link rel="stylesheet" href="/static/css/mobile.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <div class="brand">
+          <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#home"></use></svg></span>
+          <span class="brand-text"><strong>智能家居</strong><small>控制中心</small></span>
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link" href="#/home" data-route="home" title="家居控制">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#home"></use></svg><span>家居控制</span>
+          </a>
+          <a class="nav-link" href="#/security" data-route="security" title="安防视觉">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#shield"></use></svg><span>安防视觉</span>
+          </a>
+          <a class="nav-link" href="#/people" data-route="people" title="人员门禁">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#users"></use></svg><span>人员门禁</span>
+          </a>
+          <a class="nav-link" href="#/records" data-route="records" title="记录统计">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#chart"></use></svg><span>记录统计</span>
+          </a>
+        </nav>
+        <p class="sidebar-note">PC 后端 · Arduino A/B</p>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div class="page-heading">
+            <h1 id="pageTitle">家居控制</h1>
+            <p id="pageSubtitle">环境状态与设备控制</p>
+          </div>
+          <div class="topbar-tools">
+            <div class="system-status" aria-label="系统连接状态">
+              <span id="statusPc" class="status-chip tone-muted" title="PC 服务"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#server"></use></svg><span>PC 检查中</span></span>
+              <span id="statusA" class="status-chip tone-muted" title="A 板控制"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#chip"></use></svg><span>A 板未知</span></span>
+              <span id="statusB" class="status-chip tone-muted" title="B 板图像"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#video"></use></svg><span>图像未知</span></span>
+            </div>
+            <span id="lastUpdated" class="updated-at" title="最近一次成功读取状态的时间">未更新</span>
+            <button id="refreshBtn" class="icon-button" type="button" title="刷新当前页面" aria-label="刷新当前页面">
+              <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#refresh"></use></svg>
+            </button>
+            <button id="themeBtn" class="icon-button" type="button" title="主题：跟随系统" aria-label="切换主题">
+              <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#monitor"></use></svg>
+            </button>
+          </div>
+        </header>
+
+        <div id="offlineBanner" class="banner tone-danger" role="alert" hidden>
+          <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#alert"></use></svg>
+          <span>无法连接 PC 服务，界面数据可能已过期。恢复连接后会自动刷新。</span>
+        </div>
+
+        <main class="content">
+          <!-- 家居控制 -->
+          <section class="page" data-page="home" aria-labelledby="pageTitle">
+            <div id="homeAlert" class="banner tone-warning" role="status" hidden>
+              <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#info"></use></svg>
+              <span id="homeAlertText"></span>
+            </div>
+            <div class="section-head">
+              <h2>环境概览</h2>
+              <span id="homeAdapter" class="badge tone-muted">适配器未知</span>
+            </div>
+            <div id="metricGrid" class="metric-grid" aria-live="polite"></div>
+
+            <div class="section-head"><h2>设备控制</h2><span class="section-hint">提交成功只代表命令已入队，以反馈为准</span></div>
+            <div class="device-grid">
+              <article class="card device-card" aria-labelledby="lightTitle">
+                <header class="device-head">
+                  <span class="device-icon tone-amber"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#bulb"></use></svg></span>
+                  <div class="device-title"><h3 id="lightTitle">客厅灯</h3><span id="lightMode" class="badge tone-muted">模式未知</span></div>
+                  <span id="lightState" class="state-pill tone-muted">未知</span>
+                </header>
+                <div class="control-row">
+                  <div class="segmented" role="group" aria-label="灯光开关">
+                    <button id="lightOnBtn" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#power"></use></svg>开灯</button>
+                    <button id="lightOffBtn" type="button">关灯</button>
+                  </div>
+                  <button id="lightAutoBtn" class="button ghost" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#sparkle"></use></svg>自动识别亮度</button>
+                </div>
+                <label class="slider-field" for="brightnessInput">
+                  <span>亮度</span>
+                  <input id="brightnessInput" type="range" min="0" max="100" step="1" value="80" />
+                  <output id="brightnessValue" for="brightnessInput">80%</output>
+                </label>
+                <p class="hint">手动操作后保持手动，不受光线与人员检测影响；点击“自动识别亮度”才恢复。</p>
+                <dl id="lightFeedback" class="feedback"></dl>
+              </article>
+
+              <article class="card device-card" aria-labelledby="fanTitle">
+                <header class="device-head">
+                  <span class="device-icon tone-blue"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#fan"></use></svg></span>
+                  <div class="device-title"><h3 id="fanTitle">风扇 / 空调</h3><span id="fanMode" class="badge tone-muted">模式未知</span></div>
+                  <span id="fanState" class="state-pill tone-muted">未知</span>
+                </header>
+                <div class="control-row">
+                  <div class="segmented" role="group" aria-label="风扇开关">
+                    <button id="fanOnBtn" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#power"></use></svg>开启</button>
+                    <button id="fanOffBtn" type="button">关闭</button>
+                  </div>
+                  <button id="fanAutoBtn" class="button ghost" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#sparkle"></use></svg>恢复自动</button>
+                </div>
+                <p class="hint">自动：有人且温度 ≥30℃ 开、≤28℃ 关。手动开关保持 30 秒后由 A 板恢复自动。</p>
+                <dl id="fanFeedback" class="feedback"></dl>
+              </article>
+
+              <article class="card device-card" aria-labelledby="climateTitle">
+                <header class="device-head">
+                  <span class="device-icon tone-rose"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#thermometer"></use></svg></span>
+                  <div class="device-title"><h3 id="climateTitle">演示温度</h3><span id="demoBadge" class="badge tone-muted">真实温控</span></div>
+                </header>
+                <form id="temperatureForm" class="inline-form">
+                  <label class="number-field" for="temperatureInput">
+                    <span class="sr-only">演示温度</span>
+                    <input id="temperatureInput" type="number" min="-20" max="60" step="0.1" value="31" inputmode="decimal" required />
+                    <span class="unit">℃</span>
+                  </label>
+                  <button id="temperatureBtn" class="button primary" type="submit"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#send"></use></svg>提交演示温度</button>
+                </form>
+                <div class="progress" aria-hidden="true"><span id="demoProgress"></span></div>
+                <p id="demoStatus" class="status-line" aria-live="polite">等待硬件状态</p>
+                <p class="hint">A 板确认后用输入温度调节风扇 10 秒，真实传感器继续采集；到期以 A 板遥测为准。</p>
+                <dl id="climateFeedback" class="feedback"></dl>
+              </article>
+
+              <article class="card device-card" aria-labelledby="doorTitle">
+                <header class="device-head">
+                  <span class="device-icon tone-teal"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#door"></use></svg></span>
+                  <div class="device-title"><h3 id="doorTitle">门与门禁</h3><span class="badge tone-muted">舵机指令状态，未验证门位</span></div>
+                  <span id="doorState" class="state-pill tone-muted">未知</span>
+                </header>
+                <div class="control-row">
+                  <div class="segmented" role="group" aria-label="门舵机">
+                    <button id="doorOpenBtn" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#door"></use></svg>开门</button>
+                    <button id="doorCloseBtn" type="button">关门</button>
+                  </div>
+                </div>
+                <p id="doorNote" class="hint">A 板开门约 3 秒后自动关门。</p>
+                <dl id="doorFeedback" class="feedback"></dl>
+                <div class="access-box">
+                  <div class="access-text">
+                    <strong>PC 门禁锁</strong>
+                    <span id="accessState" class="state-pill tone-muted">未知</span>
+                  </div>
+                  <div class="segmented compact" role="group" aria-label="PC 门禁锁">
+                    <button id="accessUnlockBtn" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#unlock"></use></svg>解锁</button>
+                    <button id="accessLockBtn" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#lock"></use></svg>上锁</button>
+                  </div>
+                  <p id="accessNote" class="hint">上锁后 PC 拒绝界面和人脸识别开关门；实体键盘仍可在本地开门。</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 安防视觉 -->
+          <section class="page" data-page="security" hidden>
+            <div class="security-layout">
+              <article class="card live-card">
+                <header class="card-head">
+                  <h2>实时画面</h2>
+                  <span id="liveStatus" class="state-pill tone-muted">未连接</span>
+                </header>
+                <div id="liveStage" class="video-stage">
+                  <img id="liveImage" alt="摄像头实时画面" hidden />
+                  <svg id="liveOverlay" class="detection-overlay" aria-label="最新物体检测框" preserveAspectRatio="xMidYMid meet"></svg>
+                  <div id="livePlaceholder" class="video-placeholder">
+                    <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#video-off"></use></svg>
+                    <span id="livePlaceholderText">正在检查摄像头</span>
+                  </div>
+                </div>
+                <div class="live-meta">
+                  <span id="liveUpdated"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#clock"></use></svg>最近帧：无</span>
+                  <span class="hint">B 板 320×240，约 1 帧/秒以下；时间为 PC 接收时间</span>
+                </div>
+                <div class="toolbar">
+                  <button id="faceRecognizeBtn" class="button primary" type="button" disabled><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#scan-face"></use></svg>人脸识别（可能开门）</button>
+                  <button id="snapshotBtn" class="button" type="button" disabled><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#camera"></use></svg>拍照保存</button>
+                </div>
+              </article>
+
+              <div class="side-stack">
+                <article class="card">
+                  <header class="card-head"><h2>物体检测</h2><span id="detectionStatus" class="badge tone-muted">等待画面</span></header>
+                  <ul id="detectionList" class="detection-list"></ul>
+                  <p class="hint">PC 后台约每秒推理一次；框为最近一次结果，可能略滞后于画面。置信度不是模型准确率。</p>
+                </article>
+
+                <article class="card">
+                  <header class="card-head"><h2>识别结果</h2><span id="recognitionSource" class="badge tone-muted">暂无</span></header>
+                  <div id="recognitionResult" class="result-panel" aria-live="polite"><p class="empty">点击“人脸识别”或上传图片后，在这里查看本次照片对应的结果。</p></div>
+                </article>
+
+                <article id="snapshotCard" class="card" hidden>
+                  <header class="card-head"><h2>已保存照片</h2><span class="badge tone-success">已存到 PC</span></header>
+                  <div class="snapshot">
+                    <button id="snapshotOpen" class="thumb-button" type="button" title="查看大图"><img id="snapshotImage" alt="已保存的照片" /></button>
+                    <div class="snapshot-info">
+                      <p id="snapshotMeta"></p>
+                      <a id="snapshotDownload" class="button small" download><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#download"></use></svg>下载</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <header class="card-head"><h2>本地图片识别</h2></header>
+                  <form id="uploadForm" class="upload-form">
+                    <div class="segmented compact" role="group" aria-label="识别类型">
+                      <button id="uploadModeObject" type="button" class="active" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#cube"></use></svg>物体</button>
+                      <button id="uploadModeFace" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#scan-face"></use></svg>人脸</button>
+                    </div>
+                    <label class="file-drop" for="uploadInput">
+                      <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#upload"></use></svg>
+                      <span id="uploadFileName">选择 JPEG / PNG 图片（≤10 MiB）</span>
+                      <input id="uploadInput" type="file" accept="image/jpeg,image/png" />
+                    </label>
+                    <p id="uploadWarning" class="warning-line" hidden><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#alert"></use></svg>人脸识别通过时可能提交开门指令，不是纯图片预览。</p>
+                    <button id="uploadBtn" class="button" type="submit">上传并识别</button>
+                  </form>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- 人员门禁 -->
+          <section class="page" data-page="people" hidden>
+            <div class="people-layout">
+              <article class="card enroll-card">
+                <header class="card-head"><h2>录入人脸</h2><span id="enrollCameraStatus" class="badge tone-muted">未使用摄像头</span></header>
+                <div class="segmented tabs" role="tablist" aria-label="照片来源">
+                  <button id="enrollSourceCamera" type="button" role="tab" class="active" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#camera"></use></svg>摄像头抓拍</button>
+                  <button id="enrollSourceFile" type="button" role="tab" aria-selected="false"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#image"></use></svg>本地文件</button>
+                </div>
+                <div id="enrollCameraPane" class="enroll-pane">
+                  <div class="video-stage small">
+                    <img id="enrollImage" alt="录入预览画面" hidden />
+                    <div id="enrollPlaceholder" class="video-placeholder">
+                      <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#video-off"></use></svg>
+                      <span id="enrollPlaceholderText">正在连接摄像头</span>
+                    </div>
+                  </div>
+                  <button id="enrollCaptureBtn" class="button" type="button" disabled><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#camera"></use></svg>抓拍</button>
+                </div>
+                <div id="enrollFilePane" class="enroll-pane" hidden>
+                  <label class="file-drop" for="enrollFileInput">
+                    <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#upload"></use></svg>
+                    <span>选择清晰正脸照片（JPEG / PNG）</span>
+                    <input id="enrollFileInput" type="file" accept="image/jpeg,image/png" />
+                  </label>
+                </div>
+                <div id="enrollPhoto" class="pending-photo" hidden>
+                  <img id="enrollPhotoImage" alt="待注册照片" />
+                  <div><strong>待注册照片</strong><p id="enrollPhotoMeta"></p></div>
+                  <button id="enrollPhotoClear" class="icon-button" type="button" title="移除照片" aria-label="移除照片"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#x"></use></svg></button>
+                </div>
+                <form id="enrollForm" class="form-grid">
+                  <label>姓名<input id="personNameInput" type="text" maxlength="60" autocomplete="off" required /></label>
+                  <label>角色<input id="personRoleInput" type="text" maxlength="40" autocomplete="off" placeholder="默认 Resident" /></label>
+                  <button id="registerBtn" class="button primary" type="submit"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#check"></use></svg>注册</button>
+                </form>
+                <p id="enrollResult" class="status-line" aria-live="polite">选择照片来源后填写姓名注册。</p>
+              </article>
+
+              <div class="side-stack">
+                <article class="card">
+                  <header class="card-head">
+                    <h2>已注册人员</h2>
+                    <span id="peopleCount" class="badge tone-muted">加载中</span>
+                    <button id="peopleRefreshBtn" class="icon-button" type="button" title="刷新名单" aria-label="刷新名单"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#refresh"></use></svg></button>
+                  </header>
+                  <ul id="peopleList" class="people-list"></ul>
+                </article>
+
+                <article class="card">
+                  <header class="card-head"><h2>键盘密码</h2><svg class="icon muted" aria-hidden="true"><use href="/static/icons.svg#key"></use></svg></header>
+                  <form id="keypadForm" class="keypad-form" autocomplete="off">
+                    <label>当前密码<input id="keypadOld" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="off" /></label>
+                    <label>新密码<input id="keypadNew" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="new-password" /></label>
+                    <label>确认新密码<input id="keypadConfirm" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="new-password" /></label>
+                    <button id="keypadSubmit" class="button" type="submit" disabled>验证并保存</button>
+                  </form>
+                  <p id="keypadStatus" class="status-line" aria-live="polite">需要连接支持改密的 A 板</p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- 记录统计 -->
+          <section class="page" data-page="records" hidden>
+            <article class="card">
+              <form id="recordsForm" class="records-filter">
+                <div id="rangeButtons" class="chip-group" role="group" aria-label="快捷时间">
+                  <button type="button" data-range="1h">近 1 小时</button>
+                  <button type="button" data-range="today">今天</button>
+                  <button type="button" data-range="7d">近 7 天</button>
+                  <button type="button" data-range="all" class="active">全部</button>
+                </div>
+                <label>开始时间<input id="recordsStart" type="datetime-local" step="1" /></label>
+                <label>结束时间<input id="recordsEnd" type="datetime-local" step="1" /></label>
+                <label>对象
+                  <select id="recordsEntity">
+                    <option value="">全部</option>
+                    <optgroup label="环境">
+                      <option value="sensor.indoor_temperature">温控温度（含演示）</option>
+                      <option value="sensor.indoor_temperature_raw">真实传感器温度</option>
+                      <option value="sensor.indoor_humidity">湿度</option>
+                      <option value="sensor.darkness">环境暗度</option>
+                      <option value="sensor.light_raw">光敏原始值</option>
+                      <option value="binary_sensor.presence">人员在场</option>
+                      <option value="binary_sensor.pir">PIR 原始信号</option>
+                    </optgroup>
+                    <optgroup label="设备">
+                      <option value="light.living_room">客厅灯</option>
+                      <option value="fan.air_conditioner">风扇 / 空调</option>
+                      <option value="lock.front_door">门（舵机）</option>
+                      <option value="lock.door_access">PC 门禁锁</option>
+                    </optgroup>
+                    <optgroup label="事件">
+                      <option value="keypad.password">键盘改密</option>
+                    </optgroup>
+                  </select>
+                </label>
+                <div class="filter-actions">
+                  <button id="recordsSubmit" class="button primary" type="submit">查询</button>
+                  <button id="recordsReset" class="button ghost" type="button">重置</button>
+                </div>
+              </form>
+              <p id="recordsStatus" class="status-line" aria-live="polite">等待查询</p>
+            </article>
+
+            <div class="stat-grid">
+              <div class="stat"><span>状态记录匹配</span><strong id="statMatched">—</strong><small>统计覆盖整个筛选范围</small></div>
+              <div class="stat"><span>温度统计</span><strong id="statTemperature">—</strong><small id="statTemperatureScope">口径：温控温度（含演示）</small></div>
+              <div class="stat"><span>列表显示</span><strong id="statShown">—</strong><small>每类最多 100 条</small></div>
+              <div class="stat"><span>时间显示</span><strong id="statTimezone">—</strong><small>按浏览器本地时区</small></div>
+            </div>
+
+            <article class="card">
+              <header class="card-head"><h2>温度趋势</h2><span id="trendCaption" class="section-hint">最近最多 200 个样本</span></header>
+              <div id="trendChart" class="trend-chart"></div>
+            </article>
+
+            <article class="card">
+              <div id="logTabs" class="segmented tabs" role="tablist" aria-label="记录类型">
+                <button type="button" role="tab" data-tab="history" class="active" aria-selected="true">状态历史 <span id="countHistory" class="count">0</span></button>
+                <button type="button" role="tab" data-tab="commands" aria-selected="false">控制命令 <span id="countCommands" class="count">0</span></button>
+                <button type="button" role="tab" data-tab="faces" aria-selected="false">门禁日志 <span id="countFaces" class="count">0</span></button>
+              </div>
+              <ol id="logList" class="log-list"></ol>
+            </article>
+          </section>
+        </main>
+      </div>
+
+      <nav class="tabbar" aria-label="底部导航">
+        <a class="tab-link" href="#/home" data-route="home"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#home"></use></svg><span>家居</span></a>
+        <a class="tab-link" href="#/security" data-route="security"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#shield"></use></svg><span>安防</span></a>
+        <a class="tab-link" href="#/people" data-route="people"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#users"></use></svg><span>人员</span></a>
+        <a class="tab-link" href="#/records" data-route="records"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#chart"></use></svg><span>记录</span></a>
+      </nav>
+    </div>
+
+    <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+
+    <dialog id="confirmDialog" class="dialog" aria-labelledby="confirmTitle">
+      <form method="dialog" class="dialog-body">
+        <h2 id="confirmTitle">确认操作</h2>
+        <p id="confirmMessage"></p>
+        <div class="dialog-actions">
+          <button id="confirmCancel" class="button ghost" value="cancel" type="submit">取消</button>
+          <button id="confirmOk" class="button danger" value="ok" type="submit">确认</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="imageDialog" class="dialog image-dialog" aria-labelledby="imageDialogTitle">
+      <div class="dialog-body">
+        <header class="card-head"><h2 id="imageDialogTitle">图片预览</h2>
+          <button id="imageDialogClose" class="icon-button" type="button" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#x"></use></svg></button>
+        </header>
+        <img id="imageDialogImg" alt="大图预览" />
+      </div>
+    </dialog>
+
+    <script type="module" src="/static/js/main.js"></script>
+  </body>
+</html>

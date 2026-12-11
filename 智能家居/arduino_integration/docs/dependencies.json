@@ -1,0 +1,61 @@
+{
+  "arduino_cli": "1.6.0",
+  "arduino_avr_boards": "1.8.8",
+  "fqbn": "arduino:avr:uno",
+  "libraries": {
+    "Adafruit_BusIO": {
+      "name": "Adafruit BusIO",
+      "version": "1.17.4",
+      "depends": null
+    },
+    "Adafruit_GFX_Library": {
+      "name": "Adafruit GFX Library",
+      "version": "1.12.6",
+      "depends": "Adafruit BusIO"
+    },
+    "Adafruit_NeoPixel": {
+      "name": "Adafruit NeoPixel",
+      "version": "1.15.5",
+      "depends": null
+    },
+    "Adafruit_Unified_Sensor": {
+      "name": "Adafruit Unified Sensor",
+      "version": "1.1.15",
+      "depends": null
+    },
+    "DHT_sensor_library": {
+      "name": "DHT sensor library",
+      "version": "1.4.7",
+      "depends": "Adafruit Unified Sensor"
+    },
+    "LiveOV7670Library": {
+      "name": null,
+      "version": null,
+      "depends": null,
+      "tree_sha256": "e90fd3cd92b0cab04c0c175c4026eb74cefd33a53fdf2d7237a6d06971102f23"
+    },
+    "Servo": {
+      "name": "Servo",
+      "version": "1.3.0",
+      "depends": null
+    },
+    "U8g2": {
+      "name": "U8g2",
+      "version": "2.36.19",
+      "depends": null
+    }
+  },
+  "python": {
+    "pyserial": "3.5",
+    "fastapi": "0.116.1",
+    "uvicorn": "0.35.0",
+    "pydantic": "2.11.7",
+    "Pillow": "12.2.0",
+    "numpy": "2.4.4",
+    "opencv-python": "4.11.0.86",
+    "ultralytics": "8.4.90"
+  },
+  "source_project_commit": "5b4fa08e7342efe104c51b5ab4948792ac608aaf",
+  "development_python_dependencies": "Local venv with read-only original_dependencies.pth and local pyserial",
+  "handoff_python_dependencies": "Create a fresh Python 3.12 venv using scripts/setup_pc.ps1; no original project required"
+}

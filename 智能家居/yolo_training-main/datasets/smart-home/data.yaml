@@ -1,0 +1,6 @@
+path: datasets/smart-home
+train: images/train
+val: images/val
+
+nc: 2
+names: ['drone', 'fire_extinguisher']

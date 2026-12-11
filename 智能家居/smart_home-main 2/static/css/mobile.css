@@ -1,0 +1,22 @@
+/* Phone-only enhancements; desktop styles and device commands are shared. */
+@media (max-width: 720px) {
+  .app-shell { min-height: 100dvh; }
+  .button, .button.small, .segmented button, .segmented.compact button,
+  .chip-group button { min-height: 44px; touch-action: manipulation; }
+  .icon-button { width: 44px; height: 44px; flex-shrink: 0; }
+  input, select, textarea { font-size: 16px; min-height: 44px; max-width: 100%; }
+  input[type="range"] { min-height: 44px; touch-action: pan-y; }
+  .toolbar { gap: 8px; }
+  .toolbar .button, .filter-actions .button { flex: 1 1 auto; }
+  .card-head { flex-wrap: wrap; }
+  .section-head { flex-wrap: wrap; }
+  .pending-photo { grid-template-columns: 64px minmax(0, 1fr); }
+  .pending-photo img { width: 64px; }
+  .pending-photo .button { grid-column: 1 / -1; width: 100%; }
+  .segmented.tabs { overflow-x: auto; }
+  .segmented.tabs button { flex: 1 0 auto; }
+  .log-item { grid-template-columns: minmax(0, 1fr); }
+  .log-item time { white-space: normal; }
+  .tab-link { min-height: 52px; touch-action: manipulation; }
+  .topbar { padding-top: max(10px, env(safe-area-inset-top)); }
+}

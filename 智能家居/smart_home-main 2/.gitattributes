@@ -1,0 +1,2 @@
+# Keep the unversioned hardware-team camera snapshot byte-identical on every OS.
+firmware/libraries/** -text -whitespace

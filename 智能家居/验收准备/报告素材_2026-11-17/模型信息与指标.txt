@@ -1,0 +1,39 @@
+模型：基于 YOLOv8n 预训练权重进行两类目标检测迁移训练
+类别：0=drone（无人机），1=fire_extinguisher（灭火器）
+部署权重：arduino_integration/smart_home/models/yolo/best.pt
+训练来源：yolo_training/runs/detect/train-2
+部署权重与该训练目录 best.pt 的 SHA-256 一致：
+e10a92b60ee1f081112b70cc92955453507baf6b4c1d0a957f16ee51062563f2
+
+本机实际加载模型的摘要：
+层数：130
+参数量：3,011,238（约 3.01 M）
+模型摘要给出的计算量：8.2 GFLOPs
+
+训练参数（args.yaml）：
+初始权重：yolov8n.pt
+pretrained：true
+epochs：100；results.csv 实际记录 100 轮
+batch：16
+imgsz：640
+seed：0
+训练记录总时间：2498.44 秒，约 41.64 分钟（不是推理延迟）
+
+部署 best.pt 中保存的训练期验证指标：
+Precision：0.84084（84.08%）
+Recall：0.65088（65.09%）
+mAP@0.5：0.75172（75.17%）
+mAP@0.5:0.95：0.39414（39.41%）
+上述数值与 results.csv 的第 85 轮记录一致。
+
+注意不同统计来源：
+1. PR 图显示 all classes mAP@0.5=0.750，无人机 AP=0.842，灭火器 AP=0.658。
+   报告使用该图时应按图注明来源，不把 0.750 改成训练记录中的 0.75172。
+2. 第 100 轮并不是部署 best.pt 的对应轮次；其 Precision=0.80023、Recall=0.68979、
+   mAP@0.5=0.73404、mAP@0.5:0.95=0.38448。不要将该行称为 best.pt 的指标。
+3. 上述是验证集指标，不是 Arduino 摄像头现场实测结果，也不是独立测试集准确率。
+4. 检测框旁的 confidence 是单次检测置信度，不能当作整个模型的准确率。
+5. 人脸部分使用 YuNet/SFace，目录中没有发现本组重新训练这两个人脸网络的训练记录；
+   人脸录入属于登记人员及特征，不等于重新训练网络，不能套用这里的 YOLO 指标。
+
+原始出处：训练参数_args.yaml、逐轮训练指标_results.csv、模型信息_原始输出.txt。

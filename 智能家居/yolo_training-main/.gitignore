@@ -1,0 +1,17 @@
+.venv/
+.venv-labelimg/
+__pycache__/
+*.pyc
+
+runs/*
+!runs/.gitkeep
+
+weights/*
+!weights/.gitkeep
+*.pt
+
+# If the image dataset becomes too large for GitHub, uncomment these lines:
+# raw/images/
+# raw/labels/
+# datasets/smart-home/images/
+# datasets/smart-home/labels/
