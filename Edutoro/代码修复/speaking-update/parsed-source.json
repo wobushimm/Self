@@ -1,0 +1,1556 @@
+[
+  {
+    "title": "Travelling",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 5,
+    "questions": [
+      "What transport do you often use when travelling?",
+      "Do you often ride a bicycle?",
+      "Do you prefer to sit by the window when travelling?",
+      "Did you have a long journey with your family as a child?"
+    ]
+  },
+  {
+    "title": "Rubbish and recycling",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 5,
+    "questions": [
+      "Did you recycle when you were a kid?",
+      "Is waste sorting common in your country?",
+      "How do you recycle things like paper and plastic?",
+      "What do you do when you see rubbish on the street?"
+    ]
+  },
+  {
+    "title": "Tiredness",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 5,
+    "questions": [
+      "What do you do when you feel tired?",
+      "When would you feel tired?",
+      "Do you often feel tired?",
+      "When you feel tired, do you still go out with your friends?"
+    ]
+  },
+  {
+    "title": "Shoes",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 5,
+    "questions": [
+      "Which do you prefer, fashionable shoes or comfortable shoes?",
+      "How much money do you usually spend on shoes?",
+      "Have you ever bought shoes online?",
+      "Do you like buying shoes? How often?"
+    ]
+  },
+  {
+    "title": "Politeness",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 5,
+    "questions": [
+      "What did you do to show your politeness as a child?",
+      "On what occasions should we be polite?",
+      "Do you think being polite is very important?",
+      "How did you learn to be polite as a child?"
+    ]
+  },
+  {
+    "title": "Fruit and vegetables",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 6,
+    "questions": [
+      "Do people in your country like planting vegetables?",
+      "Were there any kind of fruits and vegetables you disliked as a child?",
+      "What kind of fruits and vegetables do you dislike?",
+      "Where do you usually buy fruit and vegetables?",
+      "How often do you eat fruit and vegetables?"
+    ]
+  },
+  {
+    "title": "Advertisement",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 6,
+    "questions": [
+      "Do you often see advertisements when you are on your phone or computer?",
+      "What kind of advertising do you like?",
+      "Do you like advertisements?",
+      "Do you see a lot of advertising on trains or other transport?",
+      "Is there an advertisement that made an impression on you when you were a child?",
+      "Have you ever bought something because of an advertisement?"
+    ]
+  },
+  {
+    "title": "Paper",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 6,
+    "questions": [
+      "Do you carry paper and pens with you when you go out?",
+      "Do people still keep handwritten letters today?",
+      "Do you still write physical letters?",
+      "What did you like to do with paper as a child?",
+      "Have you made any crafts with paper?"
+    ]
+  },
+  {
+    "title": "Secondary school",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 6,
+    "questions": [
+      "Is there anything you miss about your secondary school?",
+      "What was your favourite subject at secondary school?",
+      "Were there any subjects that you found difficult at secondary school?",
+      "Do you remember your first day at secondary school?"
+    ]
+  },
+  {
+    "title": "Name",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 6,
+    "questions": [
+      "Do you often forget people's names?",
+      "How do you feel when people can't remember your name?",
+      "How do you remember people's names?",
+      "Is it easy for you to remember people's names?"
+    ]
+  },
+  {
+    "title": "Opportunities",
+    "part": 1,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 7,
+    "questions": [
+      "Do you often get new opportunities?",
+      "Do you like taking on new opportunities?",
+      "Should people try as many different things as they can?",
+      "Did you have any opportunities to take part in new activities as a child?"
+    ]
+  },
+  {
+    "title": "对结果开心的重要决定",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 7,
+    "cueCard": "Describe a time you made an important decision and were happy with the result\nYou should say:\nWhat the decision was\nWhy you made the decision\nHow easy it was for you to make the decision\nAnd explain why you were happy with the result",
+    "questions": [
+      "Which is better, to make a decision quickly or slowly?",
+      "Do you think most people's decisions are made in their 20s?",
+      "What if people in a group have different opinions on a decision?",
+      "What little decisions do people make every day?",
+      "Do you think it is a good idea to make a small decision every day?",
+      "How can we tell the difference between an important and an easy decision?"
+    ]
+  },
+  {
+    "title": "做困难事情并成功的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 7,
+    "cueCard": "Describe a person you know who did something difficult and was successful\nYou should say:\nWho this person is\nWhat difficult thing this person did\nWhy this person was successful\nAnd explain how you feel about this person",
+    "questions": [
+      "In which sectors are companies more likely to succeed in China?",
+      "Is it easy to start up a company?",
+      "Other than making money, what is more important for a company?",
+      "Does money equal success?",
+      "How can companies help protect the environment?",
+      "Is it difficult to do business in today's world?"
+    ]
+  },
+  {
+    "title": "快乐人士",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 8,
+    "cueCard": "Describe a happy person you know\nYou should say:\nWho this person is\nWhat he/she is like\nHow he/she shows happiness\nAnd explain why you think he/she is a happy person",
+    "questions": [
+      "When do you think people are happiest?",
+      "How can the arts spread positive emotions in society?",
+      "Do you think teachers are able to spot the unhappy children?",
+      "Should teachers know what children are doing all the time?",
+      "What would make a student happy at school?",
+      "Do you think doing a job that you like is more important than other things?"
+    ]
+  },
+  {
+    "title": "看过的名人采访",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 8,
+    "cueCard": "Describe a time you watched a famous person being interviewed\nYou should say:\nWho the famous person was\nWhat the interview was about\nWhen and where you watched the interview\nAnd explain how you felt about the interview",
+    "questions": [
+      "What should people wear to a job interview?",
+      "Why do we need to attend interviews when applying for jobs?",
+      "What should people do to prepare for a job interview?",
+      "Why do some people think interviews are a waste of time?",
+      "Why do some people dislike being interviewed?",
+      "What kinds of people are usually interviewed?"
+    ]
+  },
+  {
+    "title": "有条理的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 9,
+    "cueCard": "Describe a person you know who is very organized\nYou should say:\nWho this person is\nWhat this person usually does to stay organized\nIn what situations you have noticed this quality\nAnd explain why you think being organized is important to him/her",
+    "questions": [
+      "Do you think it is important for managers to be well organized?",
+      "Should parents teach their children to be organized?",
+      "What can people do to become more organized?",
+      "Are organized people more likely to be successful at work or in their studies?",
+      "Do you think children should learn to be organized from a young age?",
+      "Why is it important for people to be organized?"
+    ]
+  },
+  {
+    "title": "嘈杂地",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 9,
+    "cueCard": "Describe a noisy place you have been to\nYou should say:\nWhere it is\nWhen you went there\nWhat you did there\nAnd explain why you feel it’s a noisy place",
+    "questions": [
+      "How can people consider others' feelings when chatting in public?",
+      "How would people usually respond to noises in your country?",
+      "Which area is exposed to noise more, the city or the countryside?",
+      "What kinds of noises are there in our life?",
+      "Should children not be allowed to make noise under any circumstances?",
+      "Do you think it is good for children to make noise?"
+    ]
+  },
+  {
+    "title": "喜欢的城市自然之地",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 10,
+    "cueCard": "Describe a natural place in your city that you enjoy visiting\nYou should say:\nWhere it is\nWhat it is like\nHow often you go there\nWho you often go there with\nAnd explain why you enjoy visiting there",
+    "questions": [
+      "Which is more important, protecting the environment or developing the economy?",
+      "Do you think staying in a natural place would help change people’s mood?",
+      "Do you think there should be many natural places in cities?",
+      "What can governments do to encourage people to spend more time in nature?",
+      "Do you think people should spend more time in nature?",
+      "What kind of people do you think enjoy being in nature?"
+    ]
+  },
+  {
+    "title": "攒钱买特别物品",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 10,
+    "cueCard": "Describe a time when you saved money to buy something special\nYou should say:\nWhat the special thing was\nWhy you wanted to buy it\nHow you saved money for it\nAnd explain how you felt after buying it",
+    "questions": [
+      "Should people spend time on charity, or just money?",
+      "What kind of things do people usually save money for?",
+      "Is it easier to spend money or save money?",
+      "Do you think it is easier to teach teenagers how to manage money when they are around 16 or 17 years old?",
+      "Should parents teach their children to spend money freely or to save money?",
+      "Should schools teach children how to manage money from a young age?"
+    ]
+  },
+  {
+    "title": "小时候学到的新技能",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 11,
+    "cueCard": "Describe a new skill you learned when you were a child\nYou should say:\nWhat the skill was\nWho taught you this skill\nHow you learned it\nAnd explain how you felt about learning the skill",
+    "questions": [
+      "Is it important for everyone to have a specialized skill?",
+      "Can a child learn skills from another child?",
+      "Do you think it is easier for children to learn new skills than for adults?",
+      "What are the differences between the way adults learn and the way children learn?",
+      "What are the differences between learning in a group and learning by yourself?",
+      "What skills should children learn before they go to school?"
+    ]
+  },
+  {
+    "title": "喜欢拍照的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 11,
+    "cueCard": "Describe a person you know who really likes taking photos\nYou should say:\nWho the person is\nWhen and how you got to know him/her\nWhere he/she takes photos\nAnd explain how you feel about him/her",
+    "questions": [
+      "Some people don't mind others walking into their shot when they're taking photos. Why do tourists like taking photos while they are travelling?",
+      "Do you think it’s ok to take photos everywhere?",
+      "What kind of photos do people often take?",
+      "Why are some people keen on taking photos?",
+      "When do people like taking photos?"
+    ]
+  },
+  {
+    "title": "尊敬的比你年长的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 12,
+    "cueCard": "Describe someone who is older than you that you admire\nYou should say:\nWho this person is\nHow you knew this person\nWhat kinds of things you like to do together\nAnd explain how you feel about this person",
+    "questions": [
+      "What kinds of things do the elderly remember for a long time?",
+      "What sports are popular among older people?",
+      "What do old people usually do in their daily life?",
+      "Why is there a generation gap between the young and the old?",
+      "Has old people's life quality improved when compared to the past?",
+      "What can young and old people learn from each other?"
+    ]
+  },
+  {
+    "title": "好的购物服务",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 12,
+    "cueCard": "Describe a time when you received good service in a shop/store/company\nYou should say:\nWhere the shop/store/company is\nWhen you went to the shop/store/company\nWhat service you received from the staff\nAnd explain how you felt about the service",
+    "questions": [
+      "Can consumption drive economic growth?",
+      "What are the advantages and disadvantages of shopping online?",
+      "What are the differences between online shopping and in-store shopping?",
+      "Why do some people not like shopping in small shops?",
+      "What are the advantages and disadvantages of shopping in small shops?",
+      "Why are shopping malls so popular in China?"
+    ]
+  },
+  {
+    "title": "擅长做手工的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 13,
+    "cueCard": "Describe a person who is good at making things by hand\nYou should say:\nWho this person is\nWhat he/she makes\nWhat materials or technologies he/she uses\nAnd why you think this person is good at making things by hand",
+    "questions": [
+      "Does art, like music or theater, have an impact on society?",
+      "Is it good to have creative people in a team?",
+      "What impact can artistic buildings have on society?",
+      "Do children these days still like doing arts and crafts?",
+      "Why do some children enjoy making things by hand?",
+      "Do you think art classes are important for children?"
+    ]
+  },
+  {
+    "title": "和朋友度过的愉快夜晚",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 13,
+    "cueCard": "Describe an enjoyable evening you had with your friends\nYou should say:\nWhen and where it was\nWhat you did\nWho you spent the evening with\nAnd explain why it was enjoyable",
+    "questions": [
+      "Why do people need friends?",
+      "Do older people prefer spending time with family or with friends?",
+      "Do young people prefer spending time with family or with friends?",
+      "What are the differences between young people’s leisure time activities and those of old people?",
+      "What can we do to bring family members closer together?",
+      "How do people get along in a big family?"
+    ]
+  },
+  {
+    "title": "浪费时间的活动",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 14,
+    "cueCard": "Describe an activity you do regularly that you think is a waste of time\nYou should say:\nWhat it is\nWhen you usually do it\nWhy you do it\nAnd explain why you think it is a waste of time",
+    "questions": [
+      "Why do some people refuse to abide by rules?",
+      "What kinds of things make people feel pressured?",
+      "Will you continue doing something when you are aware that it’s a waste of time?",
+      "How do you balance life and work?",
+      "Is it good to have a daily routine?",
+      "Do you think stress is important in people's lives?"
+    ]
+  },
+  {
+    "title": "拥挤地方",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 14,
+    "cueCard": "Describe a crowded place you went to\nYou should say:\nWhere it was\nWhen you went there\nWho you went there with\nWhat you did there",
+    "questions": [
+      "Do you think it is a good trend to have more big cities?",
+      "Do you think there are some people who enjoy crowded places?",
+      "Why do people go to crowded places?",
+      "Will people use bikes more or less in cities in the future?",
+      "Will there be more or less green space in cities in the future?",
+      "Which cities are overcrowded in your country?"
+    ]
+  },
+  {
+    "title": "学习并喜欢历史的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 14,
+    "cueCard": "Describe a person who learns history and loves history\nYou should say:\nWho this person is\nHow he/she learns history\nWhy he/she loves history\nAnd explain how you feel about him/her",
+    "questions": [
+      "Besides big historical events, what else is important when learning history?",
+      "Do you think people should learn ancient history before learning modern history?",
+      "Is it important to learn how people in the past lived their lives?",
+      "How do children learn history before they attend school?",
+      "At what age do you think people should begin to learn history?",
+      "Do you think children should begin learning history from an early age?"
+    ]
+  },
+  {
+    "title": "教你新技能的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 15,
+    "cueCard": "Describe a person who taught you a new skill\nYou should say:\nWho this person was\nWhat the skill was\nHow you learned it\nAnd explain how you felt about this person",
+    "questions": [
+      "Why is self-discipline important when learning a new skill?",
+      "What are the differences between learning from a teacher and learning by oneself?",
+      "How do adults learn a new skill?",
+      "How can parents and teachers teach children new skills?",
+      "Where can children learn new skills?",
+      "Why should children learn new skills?"
+    ]
+  },
+  {
+    "title": "不喜欢的电影",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 15,
+    "cueCard": "Describe a movie/film you don’t like\nYou should say:\nWhen you watched it\nWhere you watched it\nWhat it was about\nAnd explain why don’t like it",
+    "questions": [
+      "Do people’s movie preferences change as they get older?",
+      "Should documentary films be completely truthful?",
+      "Can movies help people better understand the cultural background of a country?",
+      "Are movies more likely to help people become more creative than books?",
+      "What are the differences between watching movies at home and in a cinema?",
+      "What kinds of movies are the most popular in China?"
+    ]
+  },
+  {
+    "title": "不喜欢的短途旅行",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 16,
+    "cueCard": "Describe a short trip you often take but do not like\nYou should say:\nWhere you go\nWhen you go there\nWhy you go there\nAnd explain why you do not like the trip",
+    "questions": [
+      "What problems does it cause for transportation when everyone commutes at the same time?",
+      "What are the benefits of travelling abroad?",
+      "Which is better for knowing more about a country? Travelling or reading books about it?",
+      "How much time do you think people should spend on a trip abroad?",
+      "Who prefers travelling abroad? The young or the old?",
+      "Do Chinese people like travelling abroad?"
+    ]
+  },
+  {
+    "title": "受欢迎的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 16,
+    "cueCard": "Describe a popular person\nYou should say:\nWho this person is\nWhat kind of person he or she is\nWhen you see him/her normally\nAnd explain why you think this person is popular",
+    "questions": [
+      "Why do people want to be popular?",
+      "Is it easier to become popular nowadays?",
+      "What are the qualities of being a good teacher?",
+      "Do you think good teachers are always popular among students?",
+      "Is it important for a teacher to be popular?",
+      "Why are some students popular in school?"
+    ]
+  },
+  {
+    "title": "钦佩的运动员",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 17,
+    "cueCard": "Describe a successful sportsperson you admire\nYou should say:\nWho he/she is\nWhat you know about him/her\nWhat he/she is like in real life\nWhat achievement he/she has made",
+    "questions": [
+      "Why are there so few top athletes?",
+      "What is the most popular sport in your country?",
+      "Is it easy to identify children’s talents?",
+      "Is talent important in sports?",
+      "What qualities should an athlete have?",
+      "Should students have physical education and do sports at school?"
+    ]
+  },
+  {
+    "title": "喜欢的公共建筑",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 17,
+    "cueCard": "Describe a public building you enjoy visiting (e.g. a library, a shopping mall, a sports\nhall, etc.)\nYou should say:\nWhere it is\nHow you knew it\nWhat it looks like\nAnd explain why you enjoy visiting it",
+    "questions": [
+      "Why do people visit historic buildings?",
+      "Should modern buildings replace traditional buildings?",
+      "Is it better to live in an apartment than in a house?",
+      "Is it important to protect historic buildings? Why?",
+      "Why is it hard to protect historic buildings?",
+      "Why do some people prefer to live in the countryside?"
+    ]
+  },
+  {
+    "title": "印象深刻的聚会",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 18,
+    "cueCard": "Describe a party for a special event that impressed you a lot\nYou should say:\nWhen and where it was held\nWhat the party was held for\nHow many people attended it\nAnd explain why it impressed you a lot",
+    "questions": [
+      "When do people like to hold a party?",
+      "Do you think people nowadays prefer attending big parties or small gatherings with close friends? Why?",
+      "Are there any differences between how young people and older people celebrate events with parties?",
+      "What special events are celebrated in your country?",
+      "Do you think it’s a waste of money for governments to celebrate national events?",
+      "What festivals are the most important for people in your country?"
+    ]
+  },
+  {
+    "title": "有健康习惯和作息的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 18,
+    "cueCard": "Describe a person you know who has healthy habits and a healthy daily routine\nYou should say:\nWho this person is\nHow you got to know each other\nWhat he/she does to keep this lifestyle\nAnd explain how you feel about him/her",
+    "questions": [
+      "Does the government play an important role in promoting healthy lifestyles in a community?",
+      "Do you think it is important to live in a community where people have healthy lifestyles?",
+      "How can people relieve stress in daily life?",
+      "What effect does stress have on health?",
+      "Which group pays more attention to health, young people or old people?"
+    ]
+  },
+  {
+    "title": "读起来开心的书",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 19,
+    "cueCard": "Describe a book you enjoyed reading and that made you happy\nYou should say:\nWhat kind of book it was\nWhat it was about\nWhy you read it\nAnd explain why it made you happy",
+    "questions": [
+      "What kinds of books are popular in China?",
+      "Do you think people should read the original book before watching the movie?",
+      "Are success books useful to everyone?",
+      "Do you think people today read less than before? Why?",
+      "Why do some people prefer watching movies to reading books?",
+      "How can parents help children develop a love of reading?"
+    ]
+  },
+  {
+    "title": "帮助他人",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 19,
+    "cueCard": "Describe a time when you helped someone\nYou should say：\nWhere you helped him/her\nWhy you helped\nHow you helped\nAnd explain how you felt about it",
+    "questions": [
+      "Should children be taught to be kind to others?",
+      "Should people be very kind when they help others?",
+      "Can kids provide any help to parents?",
+      "Should parents give children advice? Why?",
+      "What kind of advice should parents give to their children?",
+      "Should parents help their kids with their homework?"
+    ]
+  },
+  {
+    "title": "听不感兴趣的话",
+    "part": 2,
+    "region": "mainland",
+    "status": "new",
+    "sourcePage": 20,
+    "cueCard": "Describe a time when someone talked about something you were not interested in\nbut you kept listening\nYou should say:\nWho the person was\nWhat he/she talked about\nWhy you kept listening\nAnd explain how you felt about the experience",
+    "questions": [
+      "What kind of topics do young people like to talk about today?",
+      "What would happen if the listener didn’t listen carefully?",
+      "How can we tell if a listener is listening carefully?",
+      "How can a teacher tell if students are listening in class?",
+      "What do you think about talking with people who have different opinions?",
+      "Do most young people in your country like to talk with elderly people?"
+    ]
+  },
+  {
+    "title": "Music",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 20,
+    "questions": [
+      "Do you prefer sad or happy music?",
+      "Does happy music make you feel more excited?",
+      "Have you taken any music classes?",
+      "Do you listen to music while doing other things?"
+    ]
+  },
+  {
+    "title": "Teachers",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 21,
+    "questions": [
+      "Do you have a favorite teacher?",
+      "Do you want to be a teacher in the future?",
+      "Do you have a teacher from your past that you still remember?",
+      "Are you still in touch with your primary school teachers?",
+      "In what way has your favourite teacher helped you?",
+      "Do you like your primary school teachers more than your high school teachers?"
+    ]
+  },
+  {
+    "title": "Social media",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 21,
+    "questions": [
+      "Have you ever posted anything on social media?",
+      "When did you start using social media?",
+      "Do you think you spend too much time on social media?",
+      "Do your friends use social media?",
+      "What do people often do on social media?"
+    ]
+  },
+  {
+    "title": "Tidiness",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 21,
+    "questions": [
+      "Do you like to keep things tidy?",
+      "Did you keep your room tidy as a child?",
+      "How do you keep your work or study space tidy?",
+      "Do you think that it is necessary to be tidy?"
+    ]
+  },
+  {
+    "title": "Websites",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 21,
+    "questions": [
+      "What kinds of websites do you often visit?",
+      "What is your favourite website?",
+      "Are there any changes to the websites you often visit?",
+      "What kinds of websites are popular in your country?",
+      "Do you prefer getting information from websites or books?",
+      "Would you like to have your own website?",
+      "What have you learned from websites that help with your life or studies?"
+    ]
+  },
+  {
+    "title": "Watch",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 21,
+    "questions": [
+      "Do you wear a watch?",
+      "Have you ever got a watch as a gift?",
+      "Why do some people wear expensive watches?",
+      "Do you think it is important to wear a watch? Why?"
+    ]
+  },
+  {
+    "title": "Shopping",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 22,
+    "questions": [
+      "Do you like shopping?",
+      "How often do you go shopping?",
+      "Do you prefer online shopping or in-store shopping?",
+      "Have you ever returned anything you bought online?"
+    ]
+  },
+  {
+    "title": "Cars",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 22,
+    "questions": [
+      "Did you enjoy traveling by car when you were a kid?",
+      "What types of cars do you like?",
+      "Do you prefer to be a driver or a passenger?",
+      "What do you usually do when there is a traffic jam?",
+      "Do you think car colours are important?",
+      "Will you buy an expensive car in the future?"
+    ]
+  },
+  {
+    "title": "Public gardens and parks",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 22,
+    "questions": [
+      "Did you like going to parks as a child?",
+      "Do you still like going to parks now?",
+      "Would you like to see more parks in your city?",
+      "Are there any parks you want to go to in the future?",
+      "Would you prefer to play in a personal garden or public garden？",
+      "How are the parks today different from those you visited as a kid?",
+      "What do you like to do when visiting a park？",
+      "Would you like to play in a public garden or park？"
+    ]
+  },
+  {
+    "title": "Science",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 22,
+    "questions": [
+      "Do you like science?",
+      "When did you start to learn about science?",
+      "Which science subject is interesting to you?",
+      "What kinds of interesting things have you done with science?",
+      "Do you like watching science TV programs?",
+      "Do Chinese people often visit science museums?"
+    ]
+  },
+  {
+    "title": "Mirrors",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 22,
+    "questions": [
+      "Do you like looking at yourself in the mirror? How often?",
+      "Have you ever bought mirrors?",
+      "Do you usually take a mirror with you？",
+      "Would you use mirrors to decorate your room?"
+    ]
+  },
+  {
+    "title": "Outer space and stars",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 23,
+    "questions": [
+      "Have you ever learnt about outer space and stars?",
+      "Do you like science fiction movies? Why?",
+      "Do you want to know more about outer space?",
+      "Do you want to go into outer space in the future?"
+    ]
+  },
+  {
+    "title": "Singing",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 23,
+    "questions": [
+      "Do you like singing? Why?",
+      "Have you ever learnt how to sing?",
+      "Who do you want to sing for?",
+      "Do you think singing can bring happiness to people?",
+      "Do you like listening to others singing?",
+      "Have you ever taken a singing class?"
+    ]
+  },
+  {
+    "title": "Clothing",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 23,
+    "questions": [
+      "What kind of clothes do you like to wear?",
+      "Do you prefer to wear comfortable and casual clothes or smart clothes?",
+      "Do you like wearing T-shirts?",
+      "Do you spend a lot of time choosing clothes?",
+      "Do you wear different styles of clothes on weekdays and weekends?",
+      "What colour clothes do you like?"
+    ]
+  },
+  {
+    "title": "Jokes & Comedies",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 23,
+    "questions": [
+      "Are you good at telling jokes?",
+      "Do your friends like to tell jokes?",
+      "Do you like to watch comedies?",
+      "Have you ever watched a live show?",
+      "Are comedy shows popular in your country?"
+    ]
+  },
+  {
+    "title": "Headphones",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 23,
+    "questions": [
+      "Do you use headphones?",
+      "What type of headphones do you use?",
+      "When would you use headphones?",
+      "In what conditions would you not use headphones?",
+      "Is wearing headphones comfortable?"
+    ]
+  },
+  {
+    "title": "Morning time",
+    "part": 1,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 24,
+    "questions": [
+      "Do you spend your mornings doing the same things on both weekends and weekdays? Why?",
+      "Are there any differences between what you do in the morning now and what you did in the past?",
+      "What did you do in the morning when you were little? Why?",
+      "What do you usually do in the morning?",
+      "Do you like getting up early in the morning?"
+    ]
+  },
+  {
+    "title": "Work or studies",
+    "part": 1,
+    "region": "mainland",
+    "status": "evergreen",
+    "sourcePage": 24,
+    "questions": [
+      "What subjects are you studying?",
+      "Do you like your subject?",
+      "Why did you choose to study that subject?",
+      "Do you think that your subject is popular in your country?",
+      "Do you have any plans for your studies in the next five years?",
+      "What are the benefits of being your age?",
+      "Do you want to change your major?",
+      "Do you prefer to study in the mornings or in the afternoons?",
+      "How much time do you spend on your studies each week?",
+      "Are you looking forward to working?",
+      "What technology do you use when you study?",
+      "What changes would you like to see in your school?",
+      "What work do you do?",
+      "Why did you choose to do that type of work (or that job)?",
+      "Do you like your job?",
+      "What requirements did you need to meet to get your current job?",
+      "Do you have any plans for your work in the next five years?",
+      "What do you think is the most important at the moment?",
+      "Do you want to change to another job?",
+      "Do you miss being a student?",
+      "What technology do you use at work?",
+      "Who helps you the most? And how?"
+    ]
+  },
+  {
+    "title": "Home/accommodation",
+    "part": 1,
+    "region": "mainland",
+    "status": "evergreen",
+    "sourcePage": 25,
+    "questions": [
+      "What kind of house or apartment do you want to live in in the future?",
+      "Are the transport facilities to your home very good?",
+      "Do you prefer living in a house or an apartment?",
+      "Please describe the room you live in. What part of your home do you like the most?",
+      "How long have you lived there?",
+      "Do you plan to live there for a long time?",
+      "What’s the difference between where you are living now and where you have lived in the past?",
+      "Can you describe the place where you live?",
+      "What room does your family spend most of the time in?",
+      "What's your favorite room in your apartment or house？",
+      "What makes you feel pleasant in your home？",
+      "Do you think it is important to live in a comfortable environment？",
+      "Do you live in an apartment or a house?",
+      "Who do you live with?",
+      "What do you usually do in your apartment?",
+      "What kinds of accommodation do you live in?"
+    ]
+  },
+  {
+    "title": "Hometown",
+    "part": 1,
+    "region": "mainland",
+    "status": "evergreen",
+    "sourcePage": 25,
+    "questions": [
+      "Where is your hometown?",
+      "Is that a big city or a small place?",
+      "Please describe your hometown a little. How long have you been living there?",
+      "Do you think you will continue living there for a long time?",
+      "Do you like your hometown?",
+      "Do you like living there?",
+      "What do you like (most) about your hometown?",
+      "Is there anything you dislike about it?",
+      "What's your hometown famous for？",
+      "Did you learn about the history of your hometown at school？",
+      "Are there many young people in your hometown?",
+      "Is your hometown a good place for young people to pursue their careers?",
+      "Have you learned anything about the history of your hometown?",
+      "Did you learn about the culture of your hometown in your childhood?"
+    ]
+  },
+  {
+    "title": "The area you live in",
+    "part": 1,
+    "region": "mainland",
+    "status": "evergreen",
+    "sourcePage": 26,
+    "questions": [
+      "Do you like the area that you live in?",
+      "Where do you like to go in that area?",
+      "Do you know any famous people in your area?",
+      "What are some changes in the area recently?",
+      "Do you know any of your neighbors?",
+      "Are the people in your neighborhood nice and friendly?",
+      "Do you live in a noisy or a quiet area?"
+    ]
+  },
+  {
+    "title": "The city you live in",
+    "part": 1,
+    "region": "mainland",
+    "status": "evergreen",
+    "sourcePage": 26,
+    "questions": [
+      "What city do you live in?",
+      "Do you like this city? Why?",
+      "How long have you lived in this city?",
+      "Are there big changes in this city?",
+      "Is this city your permanent residence?",
+      "Are there people of different ages living in this city?",
+      "Are the people friendly in the city?",
+      "Is the city friendly to children and old people?",
+      "Do you often see your neighbors?",
+      "What's the weather like where you live?",
+      "Would you recommend your city to others?"
+    ]
+  },
+  {
+    "title": "喜欢或不喜欢的高建筑",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 26,
+    "cueCard": "Describe a tall building you like or dislike\nYou should say:\nWhat it is used for\nWhere it is\nWhat it looks like\nAnd explain why you like/dislike it",
+    "questions": [
+      "Are there many tall buildings in your country?",
+      "What are the differences between those tall buildings in your country?",
+      "Why are different places laid out and designed differently?",
+      "What are the advantages of living in tall buildings?",
+      "Why do some people like to remodel and decorate their homes themselves?",
+      "What kind of interior design style do most people like?"
+    ]
+  },
+  {
+    "title": "有趣视频",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 27,
+    "cueCard": "Describe an interesting video\nYou should say:\nWhen and where you watched it\nWhat it is about\nWhy you watched it\nAnd explain how you feel about it",
+    "questions": [
+      "What kind of videos do people in your country like to watch?",
+      "Which is more helpful, watching videos or reading books?",
+      "What skills can people learn from watching videos?",
+      "Are there any differences between the videos that young people and old people like to watch?",
+      "Are there any differences between the videos that young men and young women like to watch?",
+      "What makes a video go viral online?"
+    ]
+  },
+  {
+    "title": "去过的无聊地方",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 27,
+    "cueCard": "Describe a boring place\nYou should say:\nWhere it is\nWho you went there with\nWhat you did there\nAnd explain why you think it is a boring place",
+    "questions": [
+      "Why do most children think education is boring?",
+      "Why aren’t young people willing to listen to the experiences of older people?",
+      "What can people do when they feel bored?",
+      "Why are some teachers’ classes boring? Are there any solutions?",
+      "Why do some young people feel bored when talking with old people?",
+      "Do most people think news about celebrities is boring?"
+    ]
+  },
+  {
+    "title": "早起经历",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 28,
+    "cueCard": "Describe a time when you got up early\nYou should say:\nWhen it was\nWhat you did\nWhy you got up early\nAnd how you felt about it",
+    "questions": [
+      "Do you know anyone who likes to get up early?",
+      "Why do people get up early?",
+      "What kinds of occasions need people to arrive early?",
+      "Why do some people like to stay up late?",
+      "Is it good to arrive early in any situation?",
+      "What kind of people like getting up early?"
+    ]
+  },
+  {
+    "title": "喜欢在家/花园种菜的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 28,
+    "cueCard": "Describe a person who loves to grow plants (e.g. vegetables, flowers) at home or in\nthe garden\nYou should say:\nWho this person is\nWhat plants he/she grows\nHow he/she grows the plants\nAnd explain why he/she loves growing plants",
+    "questions": [
+      "What are the advantages of growing vegetables or flowers at home?",
+      "Do many people grow vegetables or flowers at home in your country?",
+      "Is it easy to grow plants at home?",
+      "Why do some people like to grow plants?",
+      "Why do some people prefer to grow their own fruits and vegetables instead of buying them from the market?",
+      "Do you think students should learn to grow plant?"
+    ]
+  },
+  {
+    "title": "想颁布的新法律",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 29,
+    "cueCard": "Describe a new law you would like to introduce in your country\nYou should say:\nWhat law it is\nWhat changes this law brings\nWhether this new law will be popular\nHow you came up with the new law\nAnd explain how you feel about this new law",
+    "questions": [
+      "What rules should students follow at school?",
+      "Do people in your country usually obey the law?",
+      "What kinds of behavior are considered as good behavior?",
+      "Do you think children can learn about the law outside of school?",
+      "What are the benefits for people to obey rules?",
+      "How can parents teach children to obey rules?"
+    ]
+  },
+  {
+    "title": "发小",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 29,
+    "cueCard": "Describe a friend from your childhood\nYou should say:\nWho he/she is\nWhere and how you met each other\nWhat you often did together\nAnd explain what made you like him/her",
+    "questions": [
+      "Do you still keep in touch with your friends from childhood? Why or why not?",
+      "How important is childhood friendship to children?",
+      "What do you think of communicating via social media?",
+      "Do you think online communication through social media will replace face-to-face communication?",
+      "What's the difference between having younger friends and older friends?",
+      "Has technology changed people's friendships? How?"
+    ]
+  },
+  {
+    "title": "想从事医疗行业的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 30,
+    "cueCard": "Describe a person you know who would like to choose a career in the medical field\n(e.g. a doctor, a nurse)\nYou should say:\nWhen you knew him/her\nWhen he/she started to think about that\nWhat he/she would like to do\nAnd explain why he/she would like to choose this career",
+    "questions": [
+      "Do you think being a doctor is easy or difficult?",
+      "Do you think learning biology is interesting for children?",
+      "Why do some children want to become doctors?",
+      "Do you think governments should put a large amount of money into medical research?",
+      "Why is some doctors’ pay high and others’ low?",
+      "Do you think doctors should be paid more?"
+    ]
+  },
+  {
+    "title": "拥有成功商业的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 30,
+    "cueCard": "Describe a person you know who has a successful business\nYou should say:\nWho this person is\nHow you got to know him/her\nWhy and how he/she started the business\nWhat business he/she does\nAnd explain why you think the business is successful",
+    "questions": [
+      "Why do some people start their own business?",
+      "Should governments provide financial support to start-ups?",
+      "Do most people prefer shopping at big stores or small stores?",
+      "What makes a business successful?",
+      "What makes a business fail?",
+      "Is it easy to set up a new business in your country?"
+    ]
+  },
+  {
+    "title": "近期改变的计划",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 31,
+    "cueCard": "Describe a plan that you had to change recently\nYou should say:\nWhen this happened\nWhat made you change the plan\nWhat the new plan was\nAnd how you felt about the change",
+    "questions": [
+      "Do people often change their plans?",
+      "Would you tell others if you change your plan?",
+      "Why do you think parents still make plans for their children nowadays?",
+      "How does technology help people make plans?",
+      "What kind of plans do people often make?",
+      "Do you think people like the process of making plans more, or the moment of carrying them out?"
+    ]
+  },
+  {
+    "title": "在团队中工作",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 31,
+    "cueCard": "Describe a time when you worked in a group\nYou should say:\nWhat you did\nWho you worked with\nWhat problems you faced\nAnd explain why you worked in the group",
+    "questions": [
+      "Why do some people prefer to work by themselves?",
+      "What should a leader do to make team members want to follow him or her?",
+      "Should students learn to do group work?",
+      "What group tasks are there in schools?",
+      "What advantages are there for students experiencing teamwork at school?",
+      "How can you tell if a person is a good leader?"
+    ]
+  },
+  {
+    "title": "重要决定",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 32,
+    "cueCard": "Describe an important decision that you made\nYou should say:\nWhat the decision was\nHow you made your decision\nWhat the results of the decision were\nAnd explain why it was important",
+    "questions": [
+      "Do you think children sometimes have to make important decisions?",
+      "What important decisions do teenagers need to make after graduation?",
+      "Who can children turn to for help when making a decision?",
+      "Do you think advertisements can influence our decisions when shopping?",
+      "Do you think the influence of advertising is good?",
+      "How do people usually make important decisions?"
+    ]
+  },
+  {
+    "title": "喜欢的现场体育赛事",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 32,
+    "cueCard": "Describe a live sports event you watched and liked\nYou should say:\nWhat it was\nWhen and where you watched it\nWho you watched it with\nAnd explain why you liked it",
+    "questions": [
+      "Why do some people like to watch sports events?",
+      "Where do people normally watch sports events?",
+      "What are the advantages of watching sports events online?",
+      "What sports matches are suitable for children to attend?",
+      "Why do some people spend a lot going to other countries to watch sports events?",
+      "What sports games are popular in your country?"
+    ]
+  },
+  {
+    "title": "特别场合的食物",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 33,
+    "cueCard": "Describe a food that people eat on special occasions/events\nYou should say:\nWhat it is\nWhat the special event/occasion is\nHow it is cooked/made\nAnd explain why people eat it on that special occasion/event",
+    "questions": [
+      "Why are there special foods on special occasions or events?",
+      "What are the differences between everyday food and festival food?",
+      "Are there any differences between the food people eat today and the food people ate in the past?",
+      "Do people today prefer eating at home or in a restaurant?"
+    ]
+  },
+  {
+    "title": "擅长学习和说语言的人",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 33,
+    "cueCard": "Describe a person who is good at learning and speaking new languages\nYou should say:\nHow you got to know him/her\nHow he/she learns a new language\nWhat languages he/she can speak\nAnd explain how you feel about him/her",
+    "questions": [
+      "Are there many people who can speak foreign languages in your country?",
+      "Does speaking other languages help at work?",
+      "Do people learn any languages other than English?",
+      "Why is it easier for children to learn new things than for adults?",
+      "How do people learn new things?",
+      "What is the most important thing for learning a language well?"
+    ]
+  },
+  {
+    "title": "遇到的科技问题",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 34,
+    "cueCard": "Describe a challenging technological problem you faced\nYou should say:\nWhat the problem was\nWhen and where you faced it\nHow challenging it was\nAnd explain how you solved it",
+    "questions": [
+      "What are the advantages and disadvantages of AI?",
+      "Do you think people today should learn about AI technology?",
+      "Should children learn to use AI?",
+      "How can AI help in our lives?",
+      "Do you think students are overly reliant on AI?",
+      "What can teachers do to stop students from relying too much on AI?"
+    ]
+  },
+  {
+    "title": "名人出演的广告",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 34,
+    "cueCard": "Describe an advertisement with a famous person in it\nYou should say:\nWho the person is\nWhere you can see it\nWhat the advertisement is about\nAnd explain how you feel about the advertisement",
+    "questions": [
+      "What are the advantages and disadvantages of advertisements?",
+      "Why are many advertisements endorsed by celebrities? How useful are they?",
+      "What is the most important factor in an advertisement?",
+      "Why are some advertisements boring?",
+      "Is advertising important for a company? Why?",
+      "Which is more effective, online advertising or offline advertising?"
+    ]
+  },
+  {
+    "title": "推荐旅行过的地方",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 35,
+    "cueCard": "Describe a place you have travelled to that you would like to recommend to\nothers\nYou should say:\nWhat it is\nWhere it is\nWhat you saw and did there\nAnd explain why you would like to recommend it to others",
+    "questions": [
+      "Where do people in your country often go for holidays?",
+      "What is the ideal length for a holiday?",
+      "How do people usually plan holidays?",
+      "Is it important to plan a holiday ahead?",
+      "Why do many countries try to attract people to visit?",
+      "How do people decide when to travel?"
+    ]
+  },
+  {
+    "title": "喜欢拜访但不想住的家",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 35,
+    "cueCard": "Describe a home that you like to visit but do not want to live in\nYou should say:\nWhere it is\nWhat it is like\nWhy you like to visit it\nAnd explain why you would not like to live there",
+    "questions": [
+      "Do Chinese people like to visit others’ homes?",
+      "What do Chinese people do when they visit others?",
+      "What kind of place do people in your country like to live in?",
+      "What's the difference between homes in cities and those in the countryside?",
+      "What kind of gifts do people usually bring when they visit others?",
+      "How often do you visit your relatives or friends?"
+    ]
+  },
+  {
+    "title": "包含动物的故事或书",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 36,
+    "cueCard": "Describe a story/book with animals in it\nYou should say:\nWhat animals are in it\nWhat the story/book is about\nWhy you read the story/book\nAnd explain what you think of this story/book",
+    "questions": [
+      "Should schools teach children about animals?",
+      "Some people think pets should not be kept in cities. What do you think?",
+      "Many people regard pets as members of their family. What do you think?",
+      "Do many people keep pets in your country?",
+      "What are the advantages of keeping a pet?",
+      "Why do people always tell children stories with animals?"
+    ]
+  },
+  {
+    "title": "保护环境的法律",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 36,
+    "cueCard": "Describe a law on environmental protection\nYou should say:\nWhat it is\nHow you first learned about it\nWho benefits from it\nAnd explain how you feel about this law",
+    "questions": [
+      "What kinds of rules do schools in China have?",
+      "Do you think school rules are important?",
+      "Are children unhappy with the school rules?",
+      "How can parents and teachers help children understand and follow rules?",
+      "What are the rules people should obey at work?",
+      "What is the purpose of punishment?"
+    ]
+  },
+  {
+    "title": "很久没收到回复的信息",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 37,
+    "cueCard": "Describe a time when you sent a message or an email to someone but received no\nreply for a long time\nYou should say:\nWho you sent it to\nWhat the message/email was about\nWhether you finally received the reply\nAnd explain how you felt about the experience",
+    "questions": [
+      "In what situations do people spend a long time responding to others’ messages?",
+      "In what situations do people not respond to messages at all?",
+      "What would you do if you did not receive a reply after sending out a message?",
+      "Why do some people prefer sending a message instead of making a call?",
+      "How do you show your respect in your messages?",
+      "Why do some people feel angry when others don’t reply to their message?"
+    ]
+  },
+  {
+    "title": "长久目标/抱负",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 37,
+    "cueCard": "Describe a long-term goal/ambition you would like to achieve\nYou should say:\nHow long you have had this goal/ambition\nWhat it is\nHow you will achieve it\nAnd explain why you set it",
+    "questions": [
+      "Why should children have ambitions?",
+      "What do you think of people going after high positions?",
+      "Why are some young people keen on being fans of superstars?",
+      "Is it good for a person to be ambitious?",
+      "Do you think it is necessary to be ambitious when working in a team in a company?",
+      "Should parents support their children in pursuing their ambitions?"
+    ]
+  },
+  {
+    "title": "改变重要想法",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 38,
+    "cueCard": "Describe a time when you changed an important opinion of yours\nYou should say:\nWhen you changed your opinion\nWhat the original opinion was\nWhy you changed it\nAnd explain how you felt about the experience",
+    "questions": [
+      "When do most children begin to have their own opinions?",
+      "Whose opinions are more important to children, their parents' or teachers'?",
+      "Do children communicate more with teachers or with parents?",
+      "Who do young people like to share opinions with?"
+    ]
+  },
+  {
+    "title": "想要颁布的环保法律",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 38,
+    "cueCard": "Describe an environmental law you would like your country to introduce\nYou should say:\nWhat law it should be\nWhy people should follow the law\nWhether the law will be popular\nAnd explain how you feel about this law",
+    "questions": [
+      "How does technology affect the law?",
+      "What kinds of rules do schools in China have?",
+      "Will there be a law that is universally accepted?",
+      "What environmental laws does your country already have?"
+    ]
+  },
+  {
+    "title": "当地新闻",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 38,
+    "cueCard": "Describe a piece of local news that people are interested in\nYou should say:\nWhat it was about\nWhere you saw/heard it\nWho was involved\nAnd explain why people were interested in it",
+    "questions": [
+      "Do people read the newspaper where you live?",
+      "Do people prefer local or international news?",
+      "Do you think it's important to have a national identity?",
+      "How can people develop their national identity?"
+    ]
+  },
+  {
+    "title": "近期改变",
+    "part": 2,
+    "region": "mainland",
+    "status": "retained",
+    "sourcePage": 39,
+    "cueCard": "Describe a change that you made recently\nYou should say:\nWhat the change was\nWhat caused the change\nWhat you did for the change\nAnd explain how you feel about the change",
+    "questions": [
+      "Do you think it is good to change one’s daily routine?",
+      "Do you think it is good to change jobs?",
+      "Is it good for people to get a job promotion?",
+      "Do people often make plans around their regular routines?",
+      "Who tend to change their daily routine more, young people or old people?"
+    ]
+  },
+  {
+    "title": "Lost and found",
+    "part": 1,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 39,
+    "questions": [
+      "Have you ever lost your keys?",
+      "Will you post on social media if you lose your item?",
+      "Have you ever lost things?",
+      "Do you report to the police when finding something lost by others? Why?",
+      "What will you do if you find something lost by others?"
+    ]
+  },
+  {
+    "title": "Computers/tablets",
+    "part": 1,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 40,
+    "questions": [
+      "Would you like to use a computer or tablet?",
+      "In what conditions would you use a computer or tablet?",
+      "When was the first time you used a computer or tablet?",
+      "What would your life be like without computers or tablets?",
+      "In what conditions would it be difficult for you to use a computer or tablet?"
+    ]
+  },
+  {
+    "title": "Collecting things",
+    "part": 1,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 40,
+    "questions": [
+      "Do you collect things?",
+      "Where do you usually keep things you need?",
+      "Would you keep old things for a long time? Why?",
+      "Are there any things you have kept from your childhood?"
+    ]
+  },
+  {
+    "title": "Street market",
+    "part": 1,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 40,
+    "questions": [
+      "Are there many street markets in China?",
+      "When was the last time you went to a street market?",
+      "Do you prefer to go shopping in the shopping mall or on the street market?",
+      "What do people usually buy on the street market?"
+    ]
+  },
+  {
+    "title": "Feeling bored",
+    "part": 1,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 40,
+    "questions": [
+      "Do you think childhood is boring or adulthood is boring?",
+      "What do you do when you feel bored?",
+      "When would you feel bored?",
+      "Do you often feel bored?"
+    ]
+  },
+  {
+    "title": "Friends",
+    "part": 1,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 40,
+    "questions": [
+      "Would you invite friends to your home?",
+      "Do you prefer to spend time with one friend or with a group of friends?",
+      "Do you have a friend you have known for a long time?",
+      "What do you usually do with your friends?",
+      "Where do you often meet each other?",
+      "Do you often go out with your friends?",
+      "How important are friends to you?",
+      "Why are some places suitable for meeting while others are not?",
+      "Is there a difference between where you meet friends now and where you used to meet them in the past?"
+    ]
+  },
+  {
+    "title": "印象深刻的课程",
+    "part": 2,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 41,
+    "cueCard": "Describe a course that impressed you a lot\nYou should say:\nWhat the course was about\nWhere you took the course\nWhat you did during the course\nAnd explain why it impressed you a lot",
+    "questions": [
+      "What can we learn from history?",
+      "What do people need to remember in their daily lives?",
+      "Can technology help people remember things better? How?",
+      "Which can help people remember things better, words or photos?",
+      "Do people like things of memorial significance?",
+      "Why do some people have a better memory than others?"
+    ]
+  },
+  {
+    "title": "想再去一次的城市",
+    "part": 2,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 41,
+    "cueCard": "Describe a city that you have been to and would like to visit again\nYou should say:\nWhen you visited it\nWhat you did there\nWhat it was like\nAnd explain why you would like to visit it again",
+    "questions": [
+      "What should the government do to improve citizens' safety?",
+      "Are there any changes in your city?",
+      "Do you think people in the countryside are friendlier than people in the city?",
+      "Do you think it is possible that all of the population move to cities?",
+      "Some people say large cities are suitable for old people. What do you think?",
+      "What's the difference between the city and the countryside?"
+    ]
+  },
+  {
+    "title": "一见且想继续了解的人",
+    "part": 2,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 42,
+    "cueCard": "Describe a person you only met once recently and want to know more about\nYou should say:\nWho he/she is\nWhen you met him/her\nWhy you want to know more about him/her\nAnd explain how you feel about him/her",
+    "questions": [
+      "What should we not talk about when we meet a person for the first time?",
+      "What can we do to leave a good impression on people we meet for the first time?",
+      "What qualities make true friends?",
+      "Is it important to have the same hobbies and interests when making friends?",
+      "On what occasions do people like to make friends?",
+      "How do people make friends in China?"
+    ]
+  },
+  {
+    "title": "送朋友的礼物",
+    "part": 2,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 42,
+    "cueCard": "Describe a gift you would like to buy for your friend\nYou should say:\nHow you knew your friend\nHow long you have known him/her\nHow you would choose a gift for him/her\nAnd explain why you would choose that gift for him/her",
+    "questions": [
+      "Are there any unlucky things that people should not buy as gifts in your country?",
+      "What do people usually consider when buying gifts?",
+      "Which do people give on traditional festivals, red envelopes or other kinds of gifts?",
+      "Will people feel happy when receiving an expensive gift?",
+      "Is it hard to choose a gift?",
+      "When do people normally send gifts to others?"
+    ]
+  },
+  {
+    "title": "公共场所丢物品",
+    "part": 2,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 43,
+    "cueCard": "Describe an occasion that you lost something in public\nYou should say:\nWhat you lost\nWhen and where you lost it\nWhat you did to find it\nAnd explain how you felt about it",
+    "questions": [
+      "What do people often feel after losing things?",
+      "What can we do to reduce the possibility of losing things?",
+      "What kinds of people may lose things often?",
+      "Is it effective to offer rewards to find lost things?",
+      "What will people do when losing things?",
+      "What kinds of things do people usually lose?"
+    ]
+  },
+  {
+    "title": "节约时间的方法/改变",
+    "part": 2,
+    "region": "international",
+    "status": "new",
+    "sourcePage": 43,
+    "cueCard": "Describe a way/change that helps you save a lot of time\nYou should say:\nWhat it is\nHow you implement it\nHow difficult it is\nAnd explain how you feel about the way/change",
+    "questions": [
+      "What can people do to save time?",
+      "Does technology help people save time? How and why?",
+      "Do you think parents should be responsible for teaching children to save time?",
+      "Do people who can manage time well become successful more easily?",
+      "Is it necessary for children to learn time management?",
+      "What can schools do to help students learn time management?"
+    ]
+  }
+]

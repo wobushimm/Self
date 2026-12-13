@@ -1,0 +1,80 @@
+{
+  "version": "040671e1c3b0",
+  "baseEntry": "/assets/index-feedback-87b7b3c622e0.js",
+  "entry": "/assets/index-feedback-040671e1c3b0.js",
+  "authUnchanged": true,
+  "originalCasesPreserved": false,
+  "archiveCount": 4,
+  "feedbackCount": 37,
+  "teacherExchangeCount": 10,
+  "excluded": "Duplicated student feedback crops removed",
+  "baseHash": "632e36407720fd4c93afc273478f7d0efe546ce5a38ec6bcad9964c7d3bc6422",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "before": "f5a84b3d4223f90f95e2cb8bf292c3e8f450ec480b59db82d724b2c705b42056",
+      "after": "d440653839b8fcddd37613fdab53ce33a7522bbbc2e4fd7ded27c78ef08a07be"
+    },
+    {
+      "path": "dist/assets/index-feedback-040671e1c3b0.js",
+      "before": null,
+      "after": "4906b70d1421229c09c4dd3170dfac7ba6411c5666d21c5e5cd04f28a1c86951"
+    },
+    {
+      "path": "dist/assets/feedback-040671e1c3b0/feedback.js",
+      "before": null,
+      "after": "116005e4de82fe7065c2dbb211c14a1320b7e7bb1c729ca40a229fc10851faf8"
+    },
+    {
+      "path": "dist/assets/feedback-040671e1c3b0/feedback.css",
+      "before": null,
+      "after": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1"
+    },
+    {
+      "path": "dist/testimonials/case-stories/z-1.png",
+      "before": null,
+      "after": "ec419555c2203a824c776db035ba954b66df08b28d55f152c722bc9aac198428"
+    },
+    {
+      "path": "dist/testimonials/case-stories/m-1.png",
+      "before": null,
+      "after": "868daff55dabcef16086997e672644be5d14721822ab022e83fb74a2f3629147"
+    },
+    {
+      "path": "dist/testimonials/case-stories/m-2.png",
+      "before": null,
+      "after": "cd21dd7a3f3be7ba8fff0e7a6dc5d592458ed28e196a47b85824980ff4057f15"
+    },
+    {
+      "path": "dist/testimonials/case-stories/k-1.png",
+      "before": null,
+      "after": "4faa5b580cb216b5dcbb4743bac93b6fea825f2a2f7792c500dfb716ae86241f"
+    },
+    {
+      "path": "dist/testimonials/case-stories/k-2.png",
+      "before": null,
+      "after": "0d46f168cfe2c729babafb76bac1c6cfcce2e52c8a610603c3f37079a426fcd9"
+    },
+    {
+      "path": "dist/testimonials/case-stories/h-1.png",
+      "before": null,
+      "after": "0bcf672dbd706ee595adb986b6ff81bac97c1e498cbabff0021779e948c88472"
+    },
+    {
+      "path": "dist/supervision/accompaniment-services-20261023.png",
+      "before": null,
+      "after": "bfa52fb4c1b11f86d831a941642fe2efd8a9ed315478e4010ba07fe4c24ed056"
+    }
+  ],
+  "proof": {
+    "counts": {
+      "caseStories": 4,
+      "serviceSteps": 5,
+      "verificationChanges": 0
+    },
+    "authFunctionHash": "6e0b72c4c7e58fe86f34f31140d217b0d616a19b23e44b5bf9eee193aee2c31c",
+    "authUnchanged": true,
+    "verificationModuleExcluded": true,
+    "otherFunctionsPreserved": true
+  }
+}

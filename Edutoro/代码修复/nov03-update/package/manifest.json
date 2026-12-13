@@ -1,0 +1,76 @@
+{
+  "entry": "/assets/index-nov03-6e5a095c29fa.js",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "sha256": "c5607cc503191d6c2166be2b7469ea4502f879cd23f8e36bd499022a39769066"
+    },
+    {
+      "path": "dist/iris-support-qr.png",
+      "sha256": "9760129c5033c0746adb38a8801792de02975118e42bc765e1542173aa49013d"
+    },
+    {
+      "path": "src/components/Navbar.tsx",
+      "sha256": "c124eaa8f3407a19bceb70ea8c67d75dd79b4b7147ebd24c52cc73a903f2042d"
+    },
+    {
+      "path": "src/components/CreditPacksModal.tsx",
+      "sha256": "68b6846f1f323ee885b9a6f8f372dcf64b39e101b7b40286ef64b901d1ac97bd"
+    },
+    {
+      "path": "dist/assets/index-nov03-6e5a095c29fa.js",
+      "sha256": "8fe1a9b7128b8ef570f598dd42623d671736f5b8630127514ad11e33cdabdc2c"
+    },
+    {
+      "path": "dist/assets/credit-packs-utilities.css",
+      "sha256": "13f6bc317c56283469863b1ea28804859b0bc5bb1df80a0ee7686e67b6d1aeae"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/components/ui.js",
+      "sha256": "4926633a31db4e29ffb77754d4cd111bae0fd159d9abeb7d02ce921e19283654"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/login/login.css",
+      "sha256": "16f6d4e4177f91a8a53a393a274d5b44fea24b7a0344719d64f013d24c979cad"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/login/login.js",
+      "sha256": "4bfb6a16f381994886671c28bf0cdfe5d36053e8e0e0ba2f7b96059d010c6d27"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/shared/recalls.js",
+      "sha256": "aed87d82eed7fd9a93b4670912c98b65f2c9feae9f788342441fbbec813afa58"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/shared/detail.css",
+      "sha256": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/shared/writing-bridge.js",
+      "sha256": "9b5490ffa653d8975ef04c74862d2e94c796414420b04f6cb37b33d3e9cb7240"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/shared/recalls.css",
+      "sha256": "98fbd0758f3cbeea69fe32bba93cc06ff0b22369ca1a995f9a237c27a131c3c8"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/shared/report.js",
+      "sha256": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/shared/detail.js",
+      "sha256": "69c3fb8cd7d0e7daca544d11c544306a0ee6a81a4986589e41bfa857f5d0411c"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/feedback/feedback.js",
+      "sha256": "53f03ed020477172e1ec3068a5ce2947b8f09133392be60a08111630e0c52e1c"
+    },
+    {
+      "path": "dist/assets/nov03-6e5a095c29fa/existing/existing/feedback/feedback.css",
+      "sha256": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1"
+    }
+  ],
+  "baseline": "40b4c5cacb72034bb025d556f7c2b00229503ce9cd08edb9779a61e4f06f4edb",
+  "oldEntry": "/assets/index-nov03-1bd91ba5fa48.js",
+  "htmlBefore": "689ec5b1e0080740654a70f5b93192edc7c0ff75e851782bb75c1376a11b6bde"
+}

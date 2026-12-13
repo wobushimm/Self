@@ -1,0 +1,115 @@
+{
+  "version": "6346d56f2f2d",
+  "entry": "/assets/index-recalls-6346d56f2f2d.js",
+  "folder": "/assets/recalls-6346d56f2f2d",
+  "baseEntry": "/assets/index-speaking-d0e289895f70.js",
+  "baseHash": "668fe5ef10ce6738a309cfc7cc655b8476261ef46e5739c5544b00510782f01d",
+  "files": [
+    {
+      "path": "src/App.tsx",
+      "before": "84f4408457e5623cc170c6defabf664a0d38ccfb602677acf630221243a8dc4f",
+      "after": "fa16dfc02debc825af81b5735a942f045353becb2f3f2057415ab43783f80663"
+    },
+    {
+      "path": "src/components/Navbar.tsx",
+      "before": "d94126f42ec272a059fd4e7da1ea37cb50ad368963f96b328aea6f9b52115a90",
+      "after": "68ba51e06655ca7dfab4364a523dd8cb67039c61028a7e7e522f8998024b0976"
+    },
+    {
+      "path": "src/data/site.ts",
+      "before": "8cc8f8510e0b7efd8744ad729067fbaa95f1695fe89c184c42fc3ed3720f0418",
+      "after": "45f8fa99fc9d967749cb17afee8b801746640144b21723ebd7ebfb1095fa5a50"
+    },
+    {
+      "path": "src/types/index.ts",
+      "before": "7bffaf059d5becff5f66cf930a6acc5ced7b4d5100d01b2bf02409292e326542",
+      "after": "72a28f2f20934442cd4883ed181b2f470e91f07f5b4c28e2515592691946dd3a"
+    },
+    {
+      "path": "src/data/recalls.json",
+      "before": "6d1502fda880af929fabfa92424d15a10a3edcbab6791cf7b34cc2b6444fbb1f",
+      "after": "0df05ca80487b2efe7f7089667ba0f90bd22e445b824f18c45d353e6bbbf2a20"
+    },
+    {
+      "path": "src/sections/RecallsSection.tsx",
+      "before": "c327e06e02a2a228d104d2d6b6ef2c96b98a3ac69f48cca1058596fc4522c328",
+      "after": "2a29ae3a2f860ba5a2e00cf79ee7a079cd12bbdfd838d1fc7896fb5529ce78a7"
+    },
+    {
+      "path": "src/sections/ExamRecallCards.tsx",
+      "before": null,
+      "after": "e3f3e267a165ba9c16e7b54149238b8fa14e712d4db41c40a21ab8ba4dcde168"
+    },
+    {
+      "path": "src/sections/Speaking/SpeakingRecalls.tsx",
+      "before": null,
+      "after": "3f6e375b08a0436a3d742a7d21c6a348d6c18e801e99fba2769bc9fa4135dbbe"
+    },
+    {
+      "path": "src/sections/Speaking/SpeakingSection.tsx",
+      "before": "f4e9700335ec12c780ea053efe2011f9e3c5ad2d1365ca93f04665c621575e1c",
+      "after": "59a59b0327b6a4a7d7b8e3a15619d3cb2b039161e38b23b5a8ecea4907729bfc"
+    },
+    {
+      "path": "dist/index.html",
+      "before": "5fcfa19f7fe556a7554c1606dc782b68e69c61a2b4c4ec2b9c808e9f15ba63b2",
+      "after": "7119e68019c5f0e269ff52d37e233df971105ae5877ec6e957fd723e4f2c9d4a"
+    },
+    {
+      "path": "dist/assets/index-recalls-6346d56f2f2d.js",
+      "before": null,
+      "after": "5189245c143b23993c80e3105cdae85979dc75ba3be72ad498d10f951a241a5e"
+    },
+    {
+      "path": "dist/assets/recalls-6346d56f2f2d/detail.css",
+      "before": null,
+      "after": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716"
+    },
+    {
+      "path": "dist/assets/recalls-6346d56f2f2d/detail.js",
+      "before": null,
+      "after": "1f9558d66fc3a11ff7469faa3c68672a8f137f6084f0d2eac86b873760d53ce0"
+    },
+    {
+      "path": "dist/assets/recalls-6346d56f2f2d/recalls.css",
+      "before": null,
+      "after": "98fbd0758f3cbeea69fe32bba93cc06ff0b22369ca1a995f9a237c27a131c3c8"
+    },
+    {
+      "path": "dist/assets/recalls-6346d56f2f2d/recalls.js",
+      "before": null,
+      "after": "1fb4926c96b7c71a61bffb051cfb1198a8e29981f3a5a1f1a60d5e1ed5d9f566"
+    },
+    {
+      "path": "dist/assets/recalls-6346d56f2f2d/report.js",
+      "before": null,
+      "after": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/recalls-6346d56f2f2d/writing-bridge.js",
+      "before": null,
+      "after": "168a051ae0317f26f089750132e804d605573e6ea4a0ac99348d37a753b5cdcb"
+    }
+  ],
+  "proof": {
+    "patches": [
+      "recalls route",
+      "route whitelist",
+      "remove embedded recalls",
+      "mobile navigation",
+      "navigation"
+    ],
+    "existingRuntimePreserved": true,
+    "counts": {
+      "speaking": 116,
+      "computer": 89,
+      "paper": 50
+    }
+  },
+  "dependencyHashes": {
+    "dist/assets/speaking-d0e289895f70/detail.css": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716",
+    "dist/assets/speaking-d0e289895f70/writing-bridge.js": "9020de942755e4de75f1780b429ced8afa88d4a6b0bfd3a2a8f6689fdb1ed7f2",
+    "dist/assets/speaking-d0e289895f70/report.js": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416",
+    "dist/assets/speaking-d0e289895f70/detail.js": "3f33f90916364828b8d5302a1ab4b81d6c9889d9194ce3eaf84a89bda02c729c"
+  }
+}

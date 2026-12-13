@@ -1,0 +1,68 @@
+{
+  "entry": "/assets/index-nov03-1bd91ba5fa48.js",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "sha256": "689ec5b1e0080740654a70f5b93192edc7c0ff75e851782bb75c1376a11b6bde"
+    },
+    {
+      "path": "src/sections/Hero.tsx",
+      "sha256": "8079c92599bbdd1fd6e0bec4a23d0bd57154a2a757cb42b678c5cc1ded511b78"
+    },
+    {
+      "path": "src/components/Navbar.tsx",
+      "sha256": "515bff1f66cae9b5deb52109d2401b4060585de88092031b24b19196de0047d8"
+    },
+    {
+      "path": "dist/assets/index-nov03-1bd91ba5fa48.js",
+      "sha256": "40b4c5cacb72034bb025d556f7c2b00229503ce9cd08edb9779a61e4f06f4edb"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/components/ui.js",
+      "sha256": "fc07f26df200a2bac0f94f64acecb92b5d1a093af407e52b3638e5e5863b2703"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/login/login.css",
+      "sha256": "16f6d4e4177f91a8a53a393a274d5b44fea24b7a0344719d64f013d24c979cad"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/login/login.js",
+      "sha256": "02c6b438abe89d9832045d04ec7b9ebc4d7355fd6c1fa150cb7804449d0a4abc"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/shared/recalls.js",
+      "sha256": "99042b69f947b0a199d17155c30d40503d7052056432da005efc7070cd10aeca"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/shared/detail.css",
+      "sha256": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/shared/writing-bridge.js",
+      "sha256": "20c44a65d359a19958bd08d5eae1ebd6e8bf6e5980e9c6fc876e3a636629a842"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/shared/recalls.css",
+      "sha256": "98fbd0758f3cbeea69fe32bba93cc06ff0b22369ca1a995f9a237c27a131c3c8"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/shared/report.js",
+      "sha256": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/shared/detail.js",
+      "sha256": "2cf2f0c80835b17209a0ec43954c10492f4e12e88b924df7027ed7eeb171bc77"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/feedback/feedback.js",
+      "sha256": "b9b283fbdb912a4965e5148556351c7b5532e0439ebf28c99fa359aba93995fe"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/existing/existing/feedback/feedback.css",
+      "sha256": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1"
+    }
+  ],
+  "baseline": "e1b412e6d142109fbc3965519bbaef34095ccbecb84de1125865e2a07260b4fd",
+  "oldEntry": "/assets/index-nov03-79ec3db3904b-fix1.js",
+  "htmlBefore": "3abfb5a95b9452456dcaf932cae7230ae6deb2cb719b935e59773e55c3a553e3"
+}

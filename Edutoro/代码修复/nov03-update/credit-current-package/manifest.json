@@ -1,0 +1,28 @@
+{
+  "entry": "/assets/index-nov03-1bd91ba5fa48.js",
+  "oldEntry": "/assets/index-nov03-1bd91ba5fa48.js",
+  "baseline": "e4837e332f82c31b1d1358e7425bd79ce2ec195aaea6755c8de810505dee230a",
+  "htmlBefore": "5a941b01222a1b75c26e4cfd31cada638750afcb0dd723bde1ea3b827b994fde",
+  "files": [
+    {
+      "path": "dist/assets/index-nov03-1bd91ba5fa48.js",
+      "sha256": "6ded0ff5cdd8f9d3269d360a2d4b3564e171dc3ea49bb658d072adf19ac70060"
+    },
+    {
+      "path": "dist/assets/nov03-1bd91ba5fa48/components/ui-credit-packs-v1.js",
+      "sha256": "307feba96c1fb8d666628505e91a54f59679365e9955f7341838e0cf8ef06b5c"
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "67005158a14bb56d62978701ec81babe2a921e0a7b38abcda645e1d11326aed4"
+    },
+    {
+      "path": "dist/assets/credit-packs-utilities.css",
+      "sha256": "13f6bc317c56283469863b1ea28804859b0bc5bb1df80a0ee7686e67b6d1aeae"
+    },
+    {
+      "path": "dist/iris-support-qr.png",
+      "sha256": "9760129c5033c0746adb38a8801792de02975118e42bc765e1542173aa49013d"
+    }
+  ]
+}

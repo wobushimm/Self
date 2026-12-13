@@ -1,0 +1,65 @@
+{
+  "version": "cad64339b8b0",
+  "baseEntry": "/assets/index-runtimefix-ed158aa26232.js",
+  "baseHash": "5a7c699ab6d8ca33313f2d542e7cada0185a84539e59170bd531c8f6c902f31d",
+  "entry": "/assets/index-recalls-clean-cad64339b8b0.js",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "before": "97dba96e79e5082ae24020205dd56a3e8ef449a7d58f5b0a5058fd3088514c59",
+      "after": "d5d389d9588bc955430e8af672d0f4b7642e7e31b61c09d5fa24f269d631a019"
+    },
+    {
+      "path": "dist/assets/index-recalls-clean-cad64339b8b0.js",
+      "before": null,
+      "after": "568cc78d5484c82acbb0bf9bebcada8b7fee561d19f96cc93d57bb7901605625"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/shared/detail.css",
+      "before": null,
+      "after": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/shared/detail.js",
+      "before": null,
+      "after": "6fdc31444b7636c6436d698d6cea074f7e1e398d743f6889d3e0bc0f73a4b405"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/shared/recalls.css",
+      "before": null,
+      "after": "98fbd0758f3cbeea69fe32bba93cc06ff0b22369ca1a995f9a237c27a131c3c8"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/shared/recalls.js",
+      "before": null,
+      "after": "5c64c6d6d3597d0e22f8d9ffe0ccf618cf240bee6ce7428bf564a1a4ee004442"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/shared/report.js",
+      "before": null,
+      "after": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/shared/writing-bridge.js",
+      "before": null,
+      "after": "f814464c4f3b97c290268310b337ef584e53df061628bffcf7f386bfb8455a1e"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/feedback/feedback.css",
+      "before": null,
+      "after": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1"
+    },
+    {
+      "path": "dist/assets/recalls-clean-cad64339b8b0/feedback/feedback.js",
+      "before": null,
+      "after": "692540306d4ba2db43c49b7c300432b88dc85fdaf70d80ecf8ffb94d2739baea"
+    }
+  ],
+  "proof": {
+    "counts": {
+      "sourceRowRemoved": 1,
+      "imageLinksRemoved": 1,
+      "textRecallsRetained": 1
+    }
+  }
+}

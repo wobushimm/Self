@@ -1,0 +1,121 @@
+{
+  "version": "7cc1d82a3d95",
+  "entry": "/assets/index-recalls-7cc1d82a3d95.js",
+  "folder": "/assets/recalls-7cc1d82a3d95",
+  "baseEntry": "/assets/index-speaking-d0e289895f70.js",
+  "baseHash": "668fe5ef10ce6738a309cfc7cc655b8476261ef46e5739c5544b00510782f01d",
+  "files": [
+    {
+      "path": "src/App.tsx",
+      "before": "fa16dfc02debc825af81b5735a942f045353becb2f3f2057415ab43783f80663",
+      "after": "fa16dfc02debc825af81b5735a942f045353becb2f3f2057415ab43783f80663"
+    },
+    {
+      "path": "src/components/Navbar.tsx",
+      "before": "68ba51e06655ca7dfab4364a523dd8cb67039c61028a7e7e522f8998024b0976",
+      "after": "68ba51e06655ca7dfab4364a523dd8cb67039c61028a7e7e522f8998024b0976"
+    },
+    {
+      "path": "src/data/site.ts",
+      "before": "45f8fa99fc9d967749cb17afee8b801746640144b21723ebd7ebfb1095fa5a50",
+      "after": "45f8fa99fc9d967749cb17afee8b801746640144b21723ebd7ebfb1095fa5a50"
+    },
+    {
+      "path": "src/types/index.ts",
+      "before": "72a28f2f20934442cd4883ed181b2f470e91f07f5b4c28e2515592691946dd3a",
+      "after": "72a28f2f20934442cd4883ed181b2f470e91f07f5b4c28e2515592691946dd3a"
+    },
+    {
+      "path": "src/data/recalls.json",
+      "before": "0df05ca80487b2efe7f7089667ba0f90bd22e445b824f18c45d353e6bbbf2a20",
+      "after": "0df05ca80487b2efe7f7089667ba0f90bd22e445b824f18c45d353e6bbbf2a20"
+    },
+    {
+      "path": "src/sections/RecallsSection.tsx",
+      "before": "2a29ae3a2f860ba5a2e00cf79ee7a079cd12bbdfd838d1fc7896fb5529ce78a7",
+      "after": "b2b28ba1ca69e178de67543bb73c57f0818d189f2211031883a974f6dbdc1f83"
+    },
+    {
+      "path": "src/sections/ExamRecallCards.tsx",
+      "before": "e3f3e267a165ba9c16e7b54149238b8fa14e712d4db41c40a21ab8ba4dcde168",
+      "after": "e3f3e267a165ba9c16e7b54149238b8fa14e712d4db41c40a21ab8ba4dcde168"
+    },
+    {
+      "path": "src/sections/Speaking/SpeakingRecalls.tsx",
+      "before": "3f6e375b08a0436a3d742a7d21c6a348d6c18e801e99fba2769bc9fa4135dbbe",
+      "after": "3f6e375b08a0436a3d742a7d21c6a348d6c18e801e99fba2769bc9fa4135dbbe"
+    },
+    {
+      "path": "src/sections/Speaking/SpeakingSection.tsx",
+      "before": "59a59b0327b6a4a7d7b8e3a15619d3cb2b039161e38b23b5a8ecea4907729bfc",
+      "after": "59a59b0327b6a4a7d7b8e3a15619d3cb2b039161e38b23b5a8ecea4907729bfc"
+    },
+    {
+      "path": "dist/index.html",
+      "before": "7119e68019c5f0e269ff52d37e233df971105ae5877ec6e957fd723e4f2c9d4a",
+      "after": "ca0ff1a4e7c91e47469b41a0442d85458250f3026c5fadea6bbffdf385daedd2"
+    },
+    {
+      "path": "dist/assets/index-recalls-7cc1d82a3d95.js",
+      "before": null,
+      "after": "48c9d62e813cf98a1e5e292485f77482fac39ec56e95459f61c4da7402a267d2"
+    },
+    {
+      "path": "dist/assets/recalls-7cc1d82a3d95/detail.css",
+      "before": null,
+      "after": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716"
+    },
+    {
+      "path": "dist/assets/recalls-7cc1d82a3d95/detail.js",
+      "before": null,
+      "after": "52e73ac152e478ad2e5e4fd287fa043f912eeb0bf6f0cc484f956c6581a6c749"
+    },
+    {
+      "path": "dist/assets/recalls-7cc1d82a3d95/recalls.css",
+      "before": null,
+      "after": "98fbd0758f3cbeea69fe32bba93cc06ff0b22369ca1a995f9a237c27a131c3c8"
+    },
+    {
+      "path": "dist/assets/recalls-7cc1d82a3d95/recalls.js",
+      "before": null,
+      "after": "8c674d2bf47d57149272af153de6f9d18e0370a480428bbe84fe26113557e720"
+    },
+    {
+      "path": "dist/assets/recalls-7cc1d82a3d95/report.js",
+      "before": null,
+      "after": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/recalls-7cc1d82a3d95/writing-bridge.js",
+      "before": null,
+      "after": "f4d7fb952bab99ee576e325333939ae189a675efe490d35688b6740a112237e7"
+    }
+  ],
+  "proof": {
+    "patches": [
+      "recalls route",
+      "route whitelist",
+      "remove embedded recalls",
+      "mobile navigation",
+      "navigation"
+    ],
+    "existingRuntimePreserved": true,
+    "counts": {
+      "speaking": 116,
+      "computer": 89,
+      "paper": 50
+    },
+    "visibleCounts": {
+      "speaking": 116,
+      "computer": 89
+    },
+    "paperHidden": true
+  },
+  "dependencyHashes": {
+    "dist/assets/speaking-d0e289895f70/detail.css": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716",
+    "dist/assets/speaking-d0e289895f70/writing-bridge.js": "9020de942755e4de75f1780b429ced8afa88d4a6b0bfd3a2a8f6689fdb1ed7f2",
+    "dist/assets/speaking-d0e289895f70/report.js": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416",
+    "dist/assets/speaking-d0e289895f70/detail.js": "3f33f90916364828b8d5302a1ab4b81d6c9889d9194ce3eaf84a89bda02c729c"
+  },
+  "previousVersion": "6346d56f2f2d"
+}

@@ -1,0 +1,9 @@
+{
+  "collectedAt": "2026-10-21T15:13:42.332052+00:00",
+  "fetched": 50,
+  "newRecords": 50,
+  "previousSpeaking": 66,
+  "currentSpeaking": 116,
+  "dateOrder": "oralExamDate descending, falling back to examDate; all old and new records merged",
+  "sourceUrl": "https://hcp-server.ieltsbro.com/hcp/base/oralMemory/oralMemoryListV3"
+}

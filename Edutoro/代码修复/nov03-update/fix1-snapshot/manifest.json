@@ -1,0 +1,120 @@
+{
+  "entry": "/assets/index-nov03-79ec3db3904b-fix1.js",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "sha256": "3abfb5a95b9452456dcaf932cae7230ae6deb2cb719b935e59773e55c3a553e3"
+    },
+    {
+      "path": "src/sections/Hero.tsx",
+      "sha256": "34cfa59d4242aad434e94459b348337daae3484a5870f5eee9b7a49699ed8c60"
+    },
+    {
+      "path": "src/sections/TeachersSection.tsx",
+      "sha256": "cdccd196dd0886d74eec116a691c67d94cc0be59fcf93ce14aef6cc96b4e273e"
+    },
+    {
+      "path": "src/sections/ExamRecallCards.tsx",
+      "sha256": "ef2b68c7a841001f3fd236965e3e9334cd218b8675b71e69ca696569d04abfd7"
+    },
+    {
+      "path": "src/types/index.ts",
+      "sha256": "62fa132fd86356a118fc9ac1bead9a2291d96c6bdcef3a816d815ce39ce797ad"
+    },
+    {
+      "path": "src/components/Navbar.tsx",
+      "sha256": "347cd4692dc580093b38f220d1421decae270da3b9dca4e2a94dbf714e02e59c"
+    },
+    {
+      "path": "src/data/teachers.json",
+      "sha256": "59c7196daaae8fdede7ce09ce66f921a0485c422f1898c9b1aa5b815a3cc6ea6"
+    },
+    {
+      "path": "public/teachers/doris.jpg",
+      "sha256": "1c0b7980815950cf7851922e6f6b21d64ac61bf1be0e774e6ac40bfcfcadd6e8"
+    },
+    {
+      "path": "public/teachers/sophia.jpg",
+      "sha256": "6085d398f6548d1bcb48c23751a3f967e4ef85b5419ca2d7474b0052c0aba5ad"
+    },
+    {
+      "path": "public/teachers/zoey.jpg",
+      "sha256": "a02bfa35fac84a144bc20ee7885f3cba5fb76f2c5c588144bd147baa2db4afbe"
+    },
+    {
+      "path": "public/teachers/zoe.jpg",
+      "sha256": "35f0d1c6d5ae53a00f2c83f176a3b10a63d0cdfc2b453a6252409790ca7616cc"
+    },
+    {
+      "path": "dist/teachers/doris.jpg",
+      "sha256": "1c0b7980815950cf7851922e6f6b21d64ac61bf1be0e774e6ac40bfcfcadd6e8"
+    },
+    {
+      "path": "dist/teachers/sophia.jpg",
+      "sha256": "6085d398f6548d1bcb48c23751a3f967e4ef85b5419ca2d7474b0052c0aba5ad"
+    },
+    {
+      "path": "dist/teachers/zoey.jpg",
+      "sha256": "a02bfa35fac84a144bc20ee7885f3cba5fb76f2c5c588144bd147baa2db4afbe"
+    },
+    {
+      "path": "dist/teachers/zoe.jpg",
+      "sha256": "35f0d1c6d5ae53a00f2c83f176a3b10a63d0cdfc2b453a6252409790ca7616cc"
+    },
+    {
+      "path": "dist/assets/nov03-utilities.css",
+      "sha256": "86f25fb3982dd04077be957bb0a71bbd022a38fb6843546ee517f68424d366b6"
+    },
+    {
+      "path": "dist/assets/index-nov03-79ec3db3904b-fix1.js",
+      "sha256": "e1b412e6d142109fbc3965519bbaef34095ccbecb84de1125865e2a07260b4fd"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/components/ui.js",
+      "sha256": "199d55c54b68c11f096bf60c611b1af26b28512df970aba4bc5070031343b1fd"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/login/login.css",
+      "sha256": "16f6d4e4177f91a8a53a393a274d5b44fea24b7a0344719d64f013d24c979cad"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/login/login.js",
+      "sha256": "ecd5fcb94fe72b04ee4980681ce04a37b35939081b072a0f055372476262974a"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/shared/recalls.js",
+      "sha256": "6e199437e229e456c664f0c31e7ba75e275f49507c4da8f2bbab3e94f3554baf"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/shared/detail.css",
+      "sha256": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/shared/writing-bridge.js",
+      "sha256": "10a5bad02a972b4bd3d471839dbdadbd9dd4928c69eb293549c87e398cf46d9b"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/shared/recalls.css",
+      "sha256": "98fbd0758f3cbeea69fe32bba93cc06ff0b22369ca1a995f9a237c27a131c3c8"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/shared/report.js",
+      "sha256": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/shared/detail.js",
+      "sha256": "7f80c76e6afea52836cd7587301ca5c7bf7addc309353450653145b0f6ed4706"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/feedback/feedback.js",
+      "sha256": "5e8ca8f6071668f7c52df21f78fafd106e9aa80b2e34cf348d91aba89ad58cd6"
+    },
+    {
+      "path": "dist/assets/nov03-79ec3db3904b-fix1/existing/existing/feedback/feedback.css",
+      "sha256": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1"
+    }
+  ],
+  "baseline": "c3cc5c2cec929ee1df83411975270386003f6e631770402c9f3eac988753affa",
+  "oldEntry": "/assets/index-sms-959c2ee352de.js",
+  "htmlBefore": "2cc05e90339317aa79ff0a2e889922323d809ed8d6edc8ed09da81ad3293ee0d"
+}

@@ -1,0 +1,1672 @@
+import { WritingDocumentUpload } from './WritingDocumentUpload'
+import { cleanWritingInput, feedbackCategory, sortWritingAnnotations } from './writing-feedback'
+import { readWritingJob, startWritingJob, waitForWritingJob, WritingRequestError, type WritingJob } from './writing-review-client'
+import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent, type ReactNode } from 'react'
+import {
+  AlertCircle,
+  ArrowLeft,
+  BarChart3,
+  BookMarked,
+  Brain,
+  CheckCircle2,
+  ClipboardCheck,
+  Download,
+  History,
+  ImagePlus,
+  Layers3,
+  Lightbulb,
+  ListChecks,
+  Loader2,
+  PenLine,
+  Save,
+  Sparkles,
+  Trash2,
+  Upload,
+  Wand2,
+  X,
+  XCircle,
+} from 'lucide-react'
+import { buildBrandedWritingReport } from './writing-report'
+import { AUTH_TOKEN_STORAGE_KEY, useWritingAuth, type WritingUser } from '../auth/WritingAuthContext'
+import { WritingCreditsModal } from '../components/WritingCreditsModal'
+
+type TaskType = 'Task 2' | 'Task 1'
+type CheckStatus = 'good' | 'warn' | 'bad'
+type Criterion = { band: number; comment: string }
+type Annotation = { original: string; revision: string; issueType: string; severity: string; reason: string }
+type SentenceStats = { words: number; sentences: number; paragraphs: number; averageSentenceLength: number }
+type IssueStats = { task: number; coherence: number; vocabulary: number; grammar: number; style: number }
+type VocabularyUpgrade = { original: string; upgrade: string; context: string; reason: string }
+type Collocation = { phrase: string; example: string; useCase?: string }
+type ImprovementItem = { title: string; priority: string; detail: string }
+type EssayOutline = { questionType: string; position: string; bodyLogic: string }
+export type ReviewResult = {
+  summary: string
+  overallBand: number
+  taskPromptUsed?: string
+  criteria: Record<string, Criterion>
+  annotations?: Annotation[]
+  recommendations?: string[]
+  warnings?: string[]
+  polishedEssay?: string
+  calibrationReference?: Record<string, { label: string; band: number }> | { unavailable: true; reason: string } | null
+  cleanedWordCount?: number
+  fallback?: boolean
+  sentenceStats?: SentenceStats
+  issueStats?: IssueStats
+  vocabularyUpgrades?: VocabularyUpgrade[]
+  collocations?: Collocation[]
+  improvementPlan?: ImprovementItem[]
+  essayOutline?: EssayOutline
+}
+type ReviewHistoryItem = { id: string; createdAt: string; taskType: TaskType; prompt: string; essay: string; chartContext?: string; result: ReviewResult }
+type CompletedReview = ReviewResult & { user?: WritingUser; workspace?: Pick<WritingWorkspace, 'history'> }
+type SavedVocabulary = VocabularyUpgrade & { id: string; savedAt: string }
+type SavedTraining = ImprovementItem & { id: string; savedAt: string; completed?: boolean }
+type EssayCheck = { label: string; detail: string; status: CheckStatus }
+type ChartExtractionPayload = { chartContext?: string; taskPrompt?: string; confidence?: number; warnings?: string[]; error?: string }
+type WritingWorkspace = { history: ReviewHistoryItem[]; vocabulary: SavedVocabulary[]; training: SavedTraining[] }
+type AnnotationMatch = { id: string; cardId: string; start: number; end: number; annotation: Annotation; index: number }
+
+const taskOptions: TaskType[] = ['Task 2', 'Task 1']
+const creditsByTask: Record<TaskType, number> = { 'Task 1': 3, 'Task 2': 5 }
+const HISTORY_STORAGE_KEY = 'edutoro-writing-review-history-v2'
+const VOCAB_STORAGE_KEY = 'edutoro-writing-vocabulary-v1'
+const TRAINING_STORAGE_KEY = 'edutoro-writing-training-v1'
+
+function accountStorageKey(base: string, userId: string) {
+  return `${base}:${userId}`
+}
+
+const criteriaLabels: Record<string, string> = {
+  taskResponse: '任务回应',
+  taskAchievement: '任务完成度',
+  coherenceCohesion: '连贯与衔接',
+  lexicalResource: '词汇资源',
+  grammar: '语法多样性与准确性',
+}
+
+const issueLabels: Record<keyof IssueStats, string> = {
+  task: '任务回应',
+  coherence: '结构连贯',
+  vocabulary: '词汇表达',
+  grammar: '语法准确',
+  style: '表达自然',
+}
+
+const issueColors: Record<string, string> = {
+  'Task Response': 'bg-[var(--yellow-soft)] text-[var(--ink)]',
+  'Task Achievement': 'bg-[var(--yellow-soft)] text-[var(--ink)]',
+  Coherence: 'bg-[var(--teal-soft)] text-[var(--teal)]',
+  Vocabulary: 'bg-blue-50 text-[var(--blue)]',
+  Grammar: 'bg-red-50 text-[var(--red)]',
+  Style: 'bg-neutral-100 text-[var(--ink-2)]',
+}
+
+const severityLabels: Record<string, string> = { high: '优先修改', medium: '建议修改', low: '可优化' }
+const priorityLabels: Record<string, string> = { high: '高优先级', medium: '中优先级', low: '低优先级' }
+
+const fallbackVocabularyRules = [
+  { pattern: /\bimportant\b/i, original: 'important', upgrade: 'significant / essential', context: '强调影响、原因或必要性时', reason: '比 important 更具体，适合 IELTS 议论文。' },
+  { pattern: /\bgood\b/i, original: 'good', upgrade: 'beneficial / effective', context: '描述积极影响或方法效果时', reason: '避免口语化，让评价更准确。' },
+  { pattern: /\bbad\b/i, original: 'bad', upgrade: 'harmful / problematic', context: '描述负面影响或社会问题时', reason: '比 bad 更正式，也更能说明问题性质。' },
+  { pattern: /\bthings?\b/i, original: 'things', upgrade: 'factors / issues / aspects', context: '概括原因、问题或方面时', reason: 'thing 语义太宽，换成具体名词能提高准确度。' },
+  { pattern: /\bmany people\b/i, original: 'many people', upgrade: 'a growing number of people', context: '描述社会趋势或人群变化时', reason: '表达更自然，也能体现趋势感。' },
+  { pattern: /\bhelp\b/i, original: 'help', upgrade: 'enable / encourage / support', context: '说明措施如何产生作用时', reason: '根据语境选择更精确的动词，比 help 更有区分度。' },
+]
+
+const fallbackCollocationItems: Collocation[] = [
+  { phrase: 'provide concrete evidence', example: 'Writers should provide concrete evidence rather than relying only on general claims.', useCase: '主体段展开观点，补足例子或数据支持。' },
+  { phrase: 'address the root cause', example: 'Governments need to address the root cause of this problem instead of offering short-term fixes.', useCase: '原因方案题，说明解决问题要抓核心原因。' },
+  { phrase: 'have a long-term impact on', example: 'This trend may have a long-term impact on young people’s career choices.', useCase: '社会趋势、教育、科技和工作类话题。' },
+]
+
+const task2Samples = [
+  {
+    label: '观点讨论',
+    prompt: 'Some people believe that university students should pay the full cost of their own education because they benefit the most from it. To what extent do you agree or disagree?',
+  },
+  {
+    label: '双边讨论',
+    prompt: 'Some people like to try new things, for example, places to visit and types of food. Other people prefer to keep doing things they are familiar with. Discuss both these attitudes and give your own opinion.',
+  },
+  {
+    label: '利弊分析',
+    prompt: 'In many countries, more people are choosing to live alone than in the past. Do the advantages of this trend outweigh the disadvantages?',
+  },
+  {
+    label: '原因方案',
+    prompt: 'Many young people today spend less time reading books than previous generations. Why is this happening, and what can be done to encourage them to read more?',
+  },
+]
+
+const emptyIssueStats: IssueStats = { task: 0, coherence: 0, vocabulary: 0, grammar: 0, style: 0 }
+
+function cleanInputText(value: string) {
+  return cleanWritingInput(value)
+}
+
+function countWords(value: string) {
+  return (value.match(/[A-Za-z]+(?:[-'][A-Za-z]+)*/g) || []).length
+}
+
+function countSentences(value: string) {
+  return value.split(/[.!?]+/).map((item) => item.trim()).filter((item) => item.length > 8).length
+}
+
+function countParagraphs(value: string) {
+  return value.split(/\n{2,}/).map((item) => item.trim()).filter(Boolean).length || (value.trim() ? 1 : 0)
+}
+
+function calculateSentenceStats(value: string): SentenceStats {
+  const words = countWords(value)
+  const sentences = countSentences(value)
+  const paragraphs = countParagraphs(value)
+  return { words, sentences, paragraphs, averageSentenceLength: sentences ? Math.round((words / sentences) * 10) / 10 : 0 }
+}
+
+function safeReadStorage<T>(key: string, fallback: T): T {
+  try {
+    const raw = window.localStorage.getItem(key)
+    return raw ? JSON.parse(raw) as T : fallback
+  } catch {
+    return fallback
+  }
+}
+
+function loadAccountWorkspace(userId: string): WritingWorkspace {
+  const workspace = {
+    history: safeReadStorage<ReviewHistoryItem[]>(accountStorageKey(HISTORY_STORAGE_KEY, userId), []),
+    vocabulary: safeReadStorage<SavedVocabulary[]>(accountStorageKey(VOCAB_STORAGE_KEY, userId), []),
+    training: safeReadStorage<SavedTraining[]>(accountStorageKey(TRAINING_STORAGE_KEY, userId), []),
+  }
+  // Legacy keys are unrelated to the current account; storage restrictions must not block reports.
+  try {
+    window.localStorage.removeItem(HISTORY_STORAGE_KEY)
+    window.localStorage.removeItem(VOCAB_STORAGE_KEY)
+    window.localStorage.removeItem(TRAINING_STORAGE_KEY)
+  } catch { /* Cloud records remain available. */ }
+  return workspace
+}
+
+function cacheAccountWorkspace(userId: string, workspace: WritingWorkspace) {
+  try {
+    window.localStorage.setItem(accountStorageKey(HISTORY_STORAGE_KEY, userId), JSON.stringify(workspace.history || []))
+    window.localStorage.setItem(accountStorageKey(VOCAB_STORAGE_KEY, userId), JSON.stringify(workspace.vocabulary || []))
+    window.localStorage.setItem(accountStorageKey(TRAINING_STORAGE_KEY, userId), JSON.stringify(workspace.training || []))
+  } catch {
+    console.warn('作文本地缓存不可用，继续展示报告并保存云端记录。')
+  }
+}
+
+function authToken() {
+  return window.localStorage.getItem(AUTH_TOKEN_STORAGE_KEY) || ''
+}
+
+function authHeaders(extra: Record<string, string> = {}) {
+  const token = authToken()
+  return {
+    ...extra,
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+  }
+}
+
+async function fetchWritingWorkspace(): Promise<WritingWorkspace> {
+  const response = await fetch('/api/writing-workspace', { headers: authHeaders() })
+  const payload = parseApiPayload<WritingWorkspace>(await response.text())
+  if (!response.ok) throw new Error(payload.error || '读取云端记录失败。')
+  return {
+    history: Array.isArray(payload.history) ? payload.history : [],
+    vocabulary: Array.isArray(payload.vocabulary) ? payload.vocabulary : [],
+    training: Array.isArray(payload.training) ? payload.training : [],
+  }
+}
+
+async function saveWritingWorkspace(workspace: Partial<WritingWorkspace>) {
+  const token = authToken()
+  const response = await fetch('/api/writing-workspace', {
+    method: 'PUT',
+    headers: authHeaders({ 'Content-Type': 'application/json' }),
+    body: JSON.stringify({ authToken: token, ...workspace }),
+  })
+  const payload = parseApiPayload<WritingWorkspace>(await response.text())
+  if (!response.ok) throw new Error(payload.error || '保存云端记录失败。')
+  return {
+    history: Array.isArray(payload.history) ? payload.history : workspace.history || [],
+    vocabulary: Array.isArray(payload.vocabulary) ? payload.vocabulary : workspace.vocabulary || [],
+    training: Array.isArray(payload.training) ? payload.training : workspace.training || [],
+  }
+}
+
+function makeId(prefix: string) {
+  return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
+}
+
+function parseApiPayload<T = ReviewResult>(raw: string) {
+  const text = raw.trim()
+  if (!text) {
+    throw new Error('批改服务没有返回内容，请确认本地批改 API 已启动。')
+  }
+  try {
+    return JSON.parse(text) as T & { error?: string }
+  } catch {
+    throw new Error(`批改服务返回了无法解析的内容：${text.slice(0, 120)}`)
+  }
+}
+
+async function fileToDataUrl(file: File) {
+  return await new Promise<string>((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(String(reader.result || ''))
+    reader.onerror = () => reject(new Error('读取图片失败，请重试。'))
+    reader.readAsDataURL(file)
+  })
+}
+
+function normalizeIssueStats(result: ReviewResult): IssueStats {
+  if (result.issueStats) return { ...emptyIssueStats, ...result.issueStats }
+  return (result.annotations || []).reduce<IssueStats>((stats, item) => {
+    if (item.issueType.includes('Task')) stats.task += 1
+    else if (item.issueType === 'Coherence') stats.coherence += 1
+    else if (item.issueType === 'Vocabulary') stats.vocabulary += 1
+    else if (item.issueType === 'Grammar') stats.grammar += 1
+    else stats.style += 1
+    return stats
+  }, { ...emptyIssueStats })
+}
+
+function buildChecks(taskType: TaskType, prompt: string, essay: string, chartContext: string, chartConfirmed: boolean): EssayCheck[] {
+  const cleanedPrompt = cleanInputText(prompt)
+  const cleanedEssay = cleanInputText(essay)
+  const stats = calculateSentenceStats(cleanedEssay)
+  const targetWords = taskType === 'Task 2' ? 250 : 150
+  const minimumWords = taskType === 'Task 2' ? 120 : 90
+  const hasChinese = /[\u4e00-\u9fff]/.test(cleanedEssay)
+  const hasPunctuation = /[.!?]/.test(cleanedEssay)
+  const checks: EssayCheck[] = [
+    {
+      label: '题目是否完整',
+      detail: cleanedPrompt.length >= 20 ? '完整' : '不完整，请粘贴完整题目',
+      status: cleanedPrompt.length >= 20 ? 'good' : 'bad',
+    },
+    {
+      label: '字数是否足够',
+      detail: stats.words >= targetWords ? `已达到要求 ${targetWords} words` : `未达到要求，当前约 ${stats.words} words，需达到 ${targetWords} words`,
+      status: stats.words >= targetWords ? 'good' : stats.words >= minimumWords ? 'warn' : 'bad',
+    },
+    {
+      label: '段落是否清楚',
+      detail: stats.paragraphs >= 3 ? `检测到 ${stats.paragraphs} 个段落` : '建议至少拆成引言、主体段和结论',
+      status: stats.paragraphs >= 3 ? 'good' : stats.words > 0 ? 'warn' : 'bad',
+    },
+    {
+      label: '内容是否展开',
+      detail: stats.sentences >= 8 ? `约 ${stats.sentences} 个句子，平均 ${stats.averageSentenceLength} words` : '句子数量偏少，论证可能展开不足',
+      status: stats.sentences >= 8 ? 'good' : stats.sentences >= 4 ? 'warn' : 'bad',
+    },
+    {
+      label: '是否混入中文',
+      detail: hasChinese ? '原文包含中文字符，请确认是否误粘贴说明' : '未检测到明显中文混入',
+      status: hasChinese ? 'warn' : 'good',
+    },
+    {
+      label: '标点是否完整',
+      detail: hasPunctuation ? '句末标点正常' : '缺少明显英文句末标点',
+      status: hasPunctuation ? 'good' : 'warn',
+    },
+  ]
+  if (taskType === 'Task 1') {
+    const contextLength = cleanInputText(chartContext).length
+    checks.push({
+      label: '图表信息是否确认',
+      detail: chartConfirmed ? '已填写并确认，将以确认框内容判断作文的数据准确性' : contextLength > 40 ? '已填写，待确认标题、单位、数据和趋势' : '未填写，请上传图片识别或在确认框中补充图表信息',
+      status: chartConfirmed ? 'good' : contextLength > 40 ? 'warn' : 'bad',
+    })
+  }
+  return checks
+}
+
+function buildIdeaNotes(prompt: string) {
+  const lower = prompt.toLowerCase()
+  if (!prompt.trim()) return '先粘贴题目，我会根据题型拆立场、主体段和例子方向。'
+  if (lower.includes('discuss both')) return '题型：双边讨论。建议结构：第一主体段解释保守选择的安全感和效率，第二主体段解释尝试新事物带来的成长，结论给出你的倾向。'
+  if (lower.includes('advantages') || lower.includes('disadvantages')) return '题型：利弊分析。建议先判断哪一边更强，再让两个主体段分别承接好处和代价，结论不要写成五五开。'
+  if (lower.includes('why') || lower.includes('reasons') || lower.includes('solutions')) return '题型：原因 / 方案。主体段一集中解释成因，主体段二给可执行方案，避免每段同时塞多个未展开观点。'
+  return '题型：观点表达。建议先确定同意程度，再用两个主体段证明同一个立场；每段用 topic sentence + explanation + example 收住。'
+}
+
+function annotationMarkId(index: number) {
+  return `writing-annotation-mark-${index}`
+}
+
+function annotationCardId(index: number) {
+  return `writing-annotation-card-${index}`
+}
+
+function rangesOverlap(start: number, end: number, ranges: { start: number; end: number }[]) {
+  return ranges.some((range) => start < range.end && end > range.start)
+}
+
+function findAnnotationMatches(essay: string, annotations: Annotation[]) {
+  const usedRanges: { start: number; end: number }[] = []
+  return annotations.map((annotation, index) => {
+    const original = annotation.original.trim()
+    if (!original) return null
+    let start = essay.indexOf(original)
+    while (start >= 0 && rangesOverlap(start, start + original.length, usedRanges)) {
+      start = essay.indexOf(original, start + 1)
+    }
+    if (start < 0) return null
+    const end = start + original.length
+    usedRanges.push({ start, end })
+    return { id: annotationMarkId(index), cardId: annotationCardId(index), start, end, annotation, index }
+  }).filter((item): item is AnnotationMatch => Boolean(item)).sort((a, b) => a.start - b.start)
+}
+
+function renderAnnotatedEssay(matches: AnnotationMatch[], essay: string, activeAnnotationIndex: number | null, onSelect: (index: number) => void) {
+  const nodes: ReactNode[] = []
+  let cursor = 0
+  for (const match of matches) {
+    if (match.start < cursor) continue
+    if (match.start > cursor) nodes.push(<span key={`text-${cursor}`}>{essay.slice(cursor, match.start)}</span>)
+    const isActive = activeAnnotationIndex === match.index
+    nodes.push(
+      <button
+        key={`mark-${match.start}-${match.index}`}
+        id={match.id}
+        type="button"
+        onClick={() => onSelect(match.index)}
+        className={`inline rounded-[4px] px-1 py-0.5 text-left text-[var(--ink)] ring-1 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--teal)] ${isActive ? 'bg-[var(--yellow)] ring-[var(--teal)]' : 'bg-[var(--yellow-soft)] ring-yellow-300/70 hover:bg-[var(--yellow)]'}`}
+        title={`${match.annotation.issueType}: ${match.annotation.revision}`}
+        aria-label={`查看第 ${match.index + 1} 条批注`}
+      >
+        {essay.slice(match.start, match.end)}
+      </button>,
+    )
+    cursor = match.end
+  }
+  if (cursor < essay.length) nodes.push(<span key={`text-${cursor}`}>{essay.slice(cursor)}</span>)
+  return nodes.length ? nodes : essay
+}
+
+function buildFallbackVocabularyUpgrades(annotations: Annotation[], essay: string): VocabularyUpgrade[] {
+  const upgrades: VocabularyUpgrade[] = []
+  const seen = new Set<string>()
+  for (const annotation of annotations) {
+    if (!/Vocabulary|Style|Lexical/i.test(annotation.issueType)) continue
+    const original = cleanInputText(annotation.original).slice(0, 140)
+    const revision = cleanInputText(annotation.revision).slice(0, 180)
+    if (!original || !revision || original === revision) continue
+    const key = `${original}->${revision}`.toLowerCase()
+    if (seen.has(key)) continue
+    seen.add(key)
+    upgrades.push({ original, upgrade: revision, context: '来自逐句批注中的表达修改', reason: annotation.reason || '这处表达可以更准确、更自然，适合在同类题目中复用。' })
+    if (upgrades.length >= 4) return upgrades
+  }
+  for (const item of fallbackVocabularyRules) {
+    if (!item.pattern.test(essay)) continue
+    const key = item.original.toLowerCase()
+    if (seen.has(key)) continue
+    seen.add(key)
+    upgrades.push({ original: item.original, upgrade: item.upgrade, context: item.context, reason: item.reason })
+    if (upgrades.length >= 4) break
+  }
+  return upgrades.length ? upgrades : [
+    { original: 'general claims', upgrade: 'specific evidence-based arguments', context: '主体段展开观点时', reason: '把笼统判断改成有证据支撑的表达，论证会更像高分作文。' },
+    { original: 'solve the problem', upgrade: 'address the underlying issue', context: '原因方案题或社会问题类题目', reason: '表达更正式，也更强调解决深层原因。' },
+    { original: 'make people know', upgrade: 'raise public awareness of', context: '讨论教育、环保、健康等公共议题时', reason: '这是更自然的学术写作搭配。' },
+  ]
+}
+
+function buildFallbackCollocations(vocabularyUpgrades: VocabularyUpgrade[]): Collocation[] {
+  const fromUpgrades = vocabularyUpgrades.slice(0, 2).map((item) => ({
+    phrase: item.upgrade,
+    example: `This expression can make the argument more precise: ${item.upgrade}.`,
+    useCase: item.context || item.reason || '适合替换原文中较笼统的表达。',
+  }))
+  const seen = new Set<string>()
+  return [...fromUpgrades, ...fallbackCollocationItems].filter((item) => {
+    const key = item.phrase.toLowerCase()
+    if (!item.phrase || seen.has(key)) return false
+    seen.add(key)
+    return true
+  }).slice(0, 4)
+}
+
+async function buildReportDocx(prompt: string, essay: string, result: ReviewResult) {
+  const stats = result.sentenceStats || calculateSentenceStats(essay)
+  const issueStats = normalizeIssueStats(result)
+  const plan = result.improvementPlan || (result.recommendations || []).map((item) => ({ title: item, priority: 'medium', detail: item }))
+  return buildBrandedWritingReport(prompt, essay, { ...result, sentenceStats: stats, issueStats, improvementPlan: plan })
+}
+
+export function WritingReviewSection() {
+  const [taskType, setTaskType] = useState<TaskType>('Task 2')
+  const [prompt, setPrompt] = useState('')
+  const [essay, setEssay] = useState('')
+  const [chartContext, setChartContext] = useState('')
+  const [chartConfirmed, setChartConfirmed] = useState(false)
+  const [chartPreview, setChartPreview] = useState('')
+  const [chartNotice, setChartNotice] = useState('')
+  const [ideaNotes, setIdeaNotes] = useState('')
+  const [result, setResult] = useState<ReviewResult | null>(null)
+  const [loading, setLoading] = useState(false)
+  const [jobStatus, setJobStatus] = useState('')
+  const reviewController = useRef<AbortController | null>(null)
+  const submitting = useRef(false)
+  const chartRun = useRef(0)
+  const currentAccount = useRef<string | undefined>(undefined)
+  const workspaceVersion = useRef(0)
+  const previousAccount = useRef<string | undefined>(undefined)
+  const [extractingChart, setExtractingChart] = useState(false)
+  const { currentUser, logout, openAuth, authNotice, setCurrentUser } = useWritingAuth()
+  currentAccount.current = currentUser?.id
+  const [quotaModalOpen, setQuotaModalOpen] = useState(false)
+  const [error, setError] = useState('')
+  const [reportUrl, setReportUrl] = useState('')
+  const [reportExportError, setReportExportError] = useState('')
+  const [exportAttempt, setExportAttempt] = useState(0)
+  const [view, setView] = useState<'form' | 'report'>('form')
+  const [history, setHistory] = useState<ReviewHistoryItem[]>([])
+  const [savedVocabulary, setSavedVocabulary] = useState<SavedVocabulary[]>([])
+  const [savedTraining, setSavedTraining] = useState<SavedTraining[]>([])
+  const [sidePanel, setSidePanel] = useState<'history' | 'vocab' | 'training'>('history')
+  const [drawerOpen, setDrawerOpen] = useState(false)
+
+  const liveStats = useMemo(() => calculateSentenceStats(essay), [essay])
+  const checks = useMemo(() => buildChecks(taskType, prompt, essay, chartContext, chartConfirmed), [chartConfirmed, chartContext, essay, prompt, taskType])
+  const highRiskCount = checks.filter((item) => item.status === 'bad').length
+
+  useEffect(() => {
+    if (previousAccount.current && previousAccount.current !== currentUser?.id) {
+      setPrompt('')
+      setEssay('')
+      setChartContext('')
+      setChartPreview('')
+      setChartNotice('')
+      setChartConfirmed(false)
+      setIdeaNotes('')
+      setError('')
+      setResult(null)
+      setView('form')
+    }
+    previousAccount.current = currentUser?.id
+    if (!currentUser) {
+      setHistory([])
+      setSavedVocabulary([])
+      setSavedTraining([])
+      setResult(null)
+      setView('form')
+      setDrawerOpen(false)
+      setReportUrl('')
+      return
+    }
+
+    const version = workspaceVersion.current
+    const local = loadAccountWorkspace(currentUser.id)
+    setHistory(local.history)
+    setSavedVocabulary(local.vocabulary)
+    setSavedTraining(local.training)
+
+    let cancelled = false
+    fetchWritingWorkspace()
+      .then(async (cloud) => {
+        const workspace = cloud
+        if (!cancelled && workspaceVersion.current === version) {
+          setHistory(workspace.history)
+          setSavedVocabulary(workspace.vocabulary)
+          setSavedTraining(workspace.training)
+          cacheAccountWorkspace(currentUser.id, workspace)
+        }
+
+      })
+      .catch(() => {
+        if (!cancelled && workspaceVersion.current === version) {
+          setHistory(local.history)
+          setSavedVocabulary(local.vocabulary)
+          setSavedTraining(local.training)
+        }
+      })
+
+    return () => {
+      cancelled = true
+    }
+  }, [currentUser?.id])
+
+  const pendingKey = (userId: string) => `edutoro-writing-pending:${userId}`
+  const rememberJob = (userId: string, id: string) => {
+    try {
+      if (id) window.localStorage.setItem(pendingKey(userId), id)
+      else window.localStorage.removeItem(pendingKey(userId))
+    } catch { /* The server also exposes the account's active task. */ }
+  }
+  const acceptJob = (job: WritingJob<CompletedReview>, userId: string) => {
+    if (currentAccount.current !== userId) return
+    if (job.status === 'failed') {
+      rememberJob(userId, '')
+      throw new Error(job.error || '批改失败，请重试。')
+    }
+    if (!job.result) throw new Error('报告尚未生成。')
+    const payload = job.result
+    const normalized = { ...payload, sentenceStats: payload.sentenceStats || calculateSentenceStats(job.input.essay) }
+    // Transport metadata must never be nested inside cached history results.
+    delete normalized.user
+    delete normalized.workspace
+    workspaceVersion.current += 1
+    setTaskType(job.input.taskType)
+    setPrompt(job.input.prompt)
+    setEssay(job.input.essay)
+    setChartContext(job.input.chartContext || '')
+    setChartConfirmed(false)
+    setResult(normalized)
+    if (payload.user) setCurrentUser(payload.user)
+    setHistory(payload.workspace?.history || [])
+    rememberJob(userId, '')
+    setView('report')
+    setJobStatus('')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+  const statusText = (status: WritingJob<CompletedReview>['status']) => setJobStatus(
+    status === 'queued' ? '已提交，正在排队，请勿重复提交。' : status === 'committing' ? '批改完成，正在保存报告。' : '正在评分并生成完整报告，可稍后返回查看。',
+  )
+  const handleReviewError = (error: unknown) => {
+    if (error instanceof WritingRequestError && error.status === 401) {
+      logout()
+      openAuth('login', 'writing')
+    }
+    if (error instanceof WritingRequestError && error.status === 402) setQuotaModalOpen(true)
+    setError(error instanceof Error ? error.message : '批改失败，请稍后重试。')
+  }
+
+  useEffect(() => {
+    const controller = new AbortController()
+    reviewController.current = controller
+    submitting.current = false
+    setLoading(false)
+    setExtractingChart(false)
+    setJobStatus('')
+    const userId = currentUser?.id
+    if (userId) {
+      const token = authToken()
+      void (async () => {
+        let savedId = ''
+        let ownsLoading = false
+        try { savedId = window.localStorage.getItem(pendingKey(userId)) || '' } catch { /* Use server state. */ }
+        try {
+          const job = await readWritingJob<CompletedReview>(savedId || 'active', token, controller.signal)
+          if (!job || controller.signal.aborted || submitting.current) return
+          ownsLoading = true
+          submitting.current = true
+          setLoading(true)
+          rememberJob(userId, job.jobId)
+          const done = await waitForWritingJob(job, token, controller.signal, statusText)
+          if (!controller.signal.aborted) acceptJob(done, userId)
+        } catch (error) {
+          if (!controller.signal.aborted) {
+            if (error instanceof WritingRequestError && error.status === 404) rememberJob(userId, '')
+            handleReviewError(error)
+          }
+        } finally {
+          if (ownsLoading && !controller.signal.aborted) { submitting.current = false; setLoading(false) }
+        }
+      })()
+    }
+    return () => { controller.abort(); chartRun.current += 1 }
+  }, [currentUser?.id])
+
+  useEffect(() => {
+    if (!drawerOpen) return undefined
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setDrawerOpen(false)
+    }
+    window.addEventListener('keydown', closeOnEscape)
+    return () => window.removeEventListener('keydown', closeOnEscape)
+  }, [drawerOpen])
+
+  useEffect(() => {
+    setReportUrl('')
+    setReportExportError('')
+    if (!result) return undefined
+    let cancelled = false
+    let objectUrl = ''
+    buildReportDocx(prompt, essay, result).then((blob) => {
+      if (cancelled) return
+      objectUrl = URL.createObjectURL(blob)
+      setReportUrl(objectUrl)
+    }).catch(() => {
+      if (!cancelled) setReportExportError('Word 文件生成失败，可点击重试；网页报告仍可查看。')
+    })
+    return () => {
+      cancelled = true
+      if (objectUrl) URL.revokeObjectURL(objectUrl)
+    }
+  }, [essay, prompt, result, exportAttempt])
+
+  const persistWorkspace = (workspace: WritingWorkspace, patch: Partial<WritingWorkspace>) => {
+    setHistory(workspace.history)
+    setSavedVocabulary(workspace.vocabulary)
+    setSavedTraining(workspace.training)
+    if (!currentUser) return
+    cacheAccountWorkspace(currentUser.id, workspace)
+    void saveWritingWorkspace(patch).catch((syncError) => {
+      console.error(syncError)
+    })
+  }
+
+  const persistHistory = (items: ReviewHistoryItem[]) => {
+    persistWorkspace({ history: items, vocabulary: savedVocabulary, training: savedTraining }, { history: items })
+  }
+
+  const persistVocabulary = (items: SavedVocabulary[]) => {
+    persistWorkspace({ history, vocabulary: items, training: savedTraining }, { vocabulary: items })
+  }
+
+  const persistTraining = (items: SavedTraining[]) => {
+    persistWorkspace({ history, vocabulary: savedVocabulary, training: items }, { training: items })
+  }
+
+  const handleChartFile = async (file: File) => {
+    if (!currentUser) {
+      setError('请先点击右上角登录，再识别图表。')
+      return
+    }
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+      setError('请上传 JPG、PNG 或 WebP 图表图片。')
+      return
+    }
+    if (file.size > 10 * 1024 * 1024) {
+      setError('图片不能超过 10 MB，请压缩后重试。')
+      return
+    }
+    const run = ++chartRun.current
+    const userId = currentUser.id
+    const token = authToken()
+    setPrompt('')
+    setChartPreview('')
+    setChartNotice('')
+    setError('')
+    setChartConfirmed(false)
+    setChartContext('')
+    setExtractingChart(true)
+    try {
+      const imageDataUrl = await fileToDataUrl(file)
+      if (run !== chartRun.current || currentAccount.current !== userId) return
+      setChartPreview(imageDataUrl)
+      const response = await fetch('/api/task1/extract-chart', {
+        signal: AbortSignal.timeout(75_000),
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ imageDataUrl, prompt: '' }),
+      })
+      const payload = parseApiPayload(await response.text()) as ChartExtractionPayload
+      if (run !== chartRun.current || currentAccount.current !== userId) return
+      if (response.status === 401) {
+        logout()
+        openAuth('login', 'writing')
+        throw new Error(payload.error || '请先登录，再识别图表。')
+      }
+      if (!response.ok) throw new Error(payload.error || '图表识别失败，请稍后重试。')
+      if (payload.chartContext) setChartContext(payload.chartContext)
+      if (payload.taskPrompt) setPrompt(payload.taskPrompt)
+      setChartNotice([...(payload.warnings || []), ...(Number(payload.confidence || 0) < 0.75 ? ['识别可信度较低，请对照原图仔细核对题目、标签和数据。'] : [])].join('；'))
+    } catch (uploadError) {
+      if (run !== chartRun.current || currentAccount.current !== userId) return
+      const timedOut = uploadError instanceof Error && ['TimeoutError', 'AbortError'].includes(uploadError.name)
+      setError(timedOut ? '图表识别超时，请重试，或手动填写题目与图表信息。' : uploadError instanceof Error ? uploadError.message : '图表识别失败，请稍后重试。')
+    } finally {
+      if (run === chartRun.current) setExtractingChart(false)
+    }
+  }
+
+  const readUploadedFile = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0]
+    if (!file) return
+    if (!/\.(txt|md)$/i.test(file.name)) {
+      setError('目前支持上传 txt 或 md 文本文件。')
+      return
+    }
+    setError('')
+    setEssay(cleanInputText(await file.text()))
+  }
+
+  const submit = async (event: FormEvent) => {
+    event.preventDefault()
+    if (submitting.current || extractingChart) return
+    const cleanedPrompt = cleanInputText(prompt)
+    const cleanedEssay = cleanInputText(essay)
+    if (!currentUser) {
+      openAuth('register', 'writing')
+      return
+    }
+    const requiredCredits = creditsByTask[taskType]
+    if (currentUser.writingCredits < requiredCredits) {
+      setQuotaModalOpen(true)
+      return
+    }
+    if (cleanedEssay.length < 80) {
+      setError('请至少提交 80 个字符以上的英文作文原文。')
+      return
+    }
+    if (cleanedPrompt.length < 20) {
+      setError('请先粘贴完整题目，批改需要题目作为任务回应的依据。')
+      return
+    }
+    if (taskType === 'Task 2' && countWords(cleanedEssay) < 120) {
+      setError(`当前约 ${countWords(cleanedEssay)} words，Task 2 内容过短，无法稳定分析。`)
+      return
+    }
+    if (taskType === 'Task 1' && cleanInputText(chartContext).length < 40) {
+      setError('请先上传图表识别，或在图表信息确认框中补充完整内容。')
+      return
+    }
+    if (taskType === 'Task 1' && !chartConfirmed) {
+      setError('请核对图表信息，并勾选“我已核对以上信息”。')
+      return
+    }
+
+    submitting.current = true
+    setLoading(true)
+    setError('')
+    const userId = currentUser.id
+    const token = authToken()
+    const controller = reviewController.current || new AbortController()
+    try {
+      const job = await startWritingJob<CompletedReview>({
+        async: true, taskType, prompt: cleanedPrompt, essay: cleanedEssay,
+        chartContext: taskType === 'Task 1' ? cleanInputText(chartContext) : '',
+      }, token, controller.signal)
+      if (controller.signal.aborted || currentAccount.current !== userId) return
+      rememberJob(userId, job.jobId)
+      const done = await waitForWritingJob(job, token, controller.signal, statusText)
+      if (!controller.signal.aborted) acceptJob(done, userId)
+    } catch (requestError) {
+      if (!controller.signal.aborted && currentAccount.current === userId) handleReviewError(requestError)
+    } finally {
+      if (!controller.signal.aborted && currentAccount.current === userId) {
+        submitting.current = false
+        setLoading(false)
+      }
+    }
+  }
+
+  const loadHistoryItem = (item: ReviewHistoryItem) => {
+    setTaskType(item.taskType)
+    setPrompt(item.prompt)
+    setEssay(item.essay)
+    setChartContext(item.chartContext || '')
+    setChartPreview('')
+    setChartNotice('')
+    setChartConfirmed(false)
+    setResult(item.result)
+    setDrawerOpen(false)
+    setView('report')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const clearHistory = () => persistHistory([])
+
+  const saveVocabulary = (item: VocabularyUpgrade) => {
+    if (savedVocabulary.some((saved) => saved.original === item.original && saved.upgrade === item.upgrade)) return
+    persistVocabulary([{ ...item, id: makeId('vocab'), savedAt: new Date().toISOString() }, ...savedVocabulary].slice(0, 30))
+  }
+
+  const saveTraining = (item: ImprovementItem) => {
+    if (savedTraining.some((saved) => saved.title === item.title)) return
+    persistTraining([{ ...item, id: makeId('training'), savedAt: new Date().toISOString() }, ...savedTraining].slice(0, 30))
+  }
+
+  const openUtilityPanel = (panel: 'history' | 'vocab' | 'training') => {
+    setSidePanel(panel)
+    setDrawerOpen(true)
+  }
+
+  if (view === 'report' && result) {
+    return (
+      <section className="relative scroll-mt-24 bg-[#fffdf8] py-8 md:py-12">
+        <div className="shell">
+          <ReportHeader
+            historyCount={history.length}
+            reportUrl={reportUrl}
+            reportExportError={reportExportError}
+            onRetryExport={() => setExportAttempt((attempt) => attempt + 1)}
+            result={result}
+            savedTrainingCount={savedTraining.length}
+            savedVocabularyCount={savedVocabulary.length}
+            onBack={() => setView('form')}
+            onOpenUtility={openUtilityPanel}
+          />
+          {result.fallback && <p role="status" className="mb-4 rounded-[6px] bg-[var(--yellow-soft)] p-4 text-sm font-bold">评分已完成，但详细报告未完整生成，本次未扣积分。请稍后重试。</p>}
+          <ReviewReport
+            essay={essay}
+            prompt={prompt}
+            result={result}
+            savedTraining={savedTraining}
+            savedVocabulary={savedVocabulary}
+            onSaveTraining={saveTraining}
+            onSaveVocabulary={saveVocabulary}
+          />
+        </div>
+        <SavedItemsDrawer
+          history={history}
+          open={drawerOpen}
+          panel={sidePanel}
+          savedTraining={savedTraining}
+          savedVocabulary={savedVocabulary}
+          onClearHistory={clearHistory}
+          onClose={() => setDrawerOpen(false)}
+          onLoadHistory={loadHistoryItem}
+          onPanelChange={setSidePanel}
+        />
+      </section>
+    )
+  }
+
+  return (
+    <section className="relative scroll-mt-24 bg-[#f7f3e8] py-6 md:py-10">
+      <div className="shell">
+        <div className="mb-4 flex flex-col gap-4 border border-black/10 bg-white px-4 py-3 shadow-[var(--shadow-sm)] md:flex-row md:items-center md:justify-between">
+          <div>
+            <p className="text-xs font-black uppercase text-[var(--teal)]">IELTS Writing Practice</p>
+            <h1 className="mt-1 text-2xl font-black leading-tight text-[var(--ink)]">作文在线练习与批改</h1>
+            {authNotice ? <p className="mt-2 text-sm font-black text-[var(--teal)]">{authNotice}</p> : null}
+          </div>
+          <UtilityToolbar
+            historyCount={history.length}
+            savedTrainingCount={savedTraining.length}
+            savedVocabularyCount={savedVocabulary.length}
+            onOpen={openUtilityPanel}
+          />
+        </div>
+
+        <form onSubmit={submit} className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_330px]">
+          <div className="min-w-0 border border-black/10 bg-white shadow-[var(--shadow-sm)]">
+            <div className="grid border-b border-black/10 md:grid-cols-[220px_minmax(0,1fr)]">
+              <div className="border-b border-black/10 bg-[#fbf7e8] p-4 md:border-b-0 md:border-r">
+                <p className="text-xs font-black text-[var(--ink-3)]">写作任务</p>
+                <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-1">
+                  {taskOptions.map((option) => (
+                    <button
+                      key={option}
+                      type="button"
+                      disabled={loading || extractingChart}
+                      onClick={() => {
+                        if (option === taskType) return
+                        setTaskType(option)
+                        setPrompt('')
+                        setEssay('')
+                        setIdeaNotes('')
+                        setChartContext('')
+                        setChartConfirmed(false)
+                        setChartPreview('')
+                        setResult(null)
+                        setView('form')
+                        setError('')
+                      }}
+                      className={`flex min-h-11 items-center justify-between rounded-[6px] px-3 text-sm font-black transition ${taskType === option ? 'bg-[var(--yellow)] text-[var(--ink)] shadow-sm' : 'bg-white text-[var(--ink-2)] ring-1 ring-black/10 hover:bg-[var(--yellow-soft)]'}`}
+                    >
+                      {option}
+                      <span className="text-[11px]">{option === 'Task 2' ? '250+ · 5 积分' : '150+ · 3 积分'}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="p-4 md:p-5">
+                {taskType === 'Task 2' && (
+                  <TaskPromptPanel
+                    ideaNotes={ideaNotes}
+                    prompt={prompt}
+                    taskType={taskType}
+                    onGenerateIdeas={() => setIdeaNotes(buildIdeaNotes(prompt))}
+                    onPromptChange={setPrompt}
+                    onSample={(samplePrompt) => {
+                      setPrompt(samplePrompt)
+                      setIdeaNotes('')
+                    }}
+                  />
+                )}
+                {taskType === 'Task 1' && (
+                  <>
+                    <ChartFactsPanel
+                      chartContext={chartContext}
+                      chartConfirmed={chartConfirmed}
+                      chartPreview={chartPreview}
+                      extractingChart={extractingChart}
+                      onChange={(value) => {
+                        setChartContext(value)
+                        setChartConfirmed(false)
+                      }}
+                      onConfirm={setChartConfirmed}
+                      onFile={handleChartFile}
+                    />
+                    {chartNotice && <p role="status" className="mt-3 text-sm font-bold leading-6 text-[var(--ink-3)]">{chartNotice}</p>}
+                    <TaskPromptPanel
+                      ideaNotes={ideaNotes}
+                      prompt={prompt}
+                      taskType={taskType}
+                      onGenerateIdeas={() => setIdeaNotes(buildIdeaNotes(prompt))}
+                      onPromptChange={setPrompt}
+                      onSample={(samplePrompt) => {
+                        setPrompt(samplePrompt)
+                        setIdeaNotes('')
+                      }}
+                    />
+                  </>
+                )}
+              </div>
+            </div>
+
+            <div className="p-4 md:p-5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <label className="text-base font-black text-[var(--ink)]" htmlFor="writing-essay">作文内容</label>
+                <div className="flex flex-wrap gap-2">
+                  <label className="inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-[6px] border border-[var(--teal)]/35 bg-white px-3 text-sm font-black text-[var(--teal)] transition hover:bg-[var(--teal-soft)]">
+                    <Upload size={17} />上传文本
+                    <input type="file" accept=".txt,.md,text/plain,text/markdown" className="hidden" onChange={readUploadedFile} />
+                  </label>
+                </div>
+              </div>
+              <textarea
+                id="writing-essay"
+                value={essay}
+                onChange={(event) => setEssay(event.target.value)}
+                placeholder={taskType === 'Task 1' ? '在这里粘贴至少 150 words 的小作文。' : '在这里粘贴至少 250 words 的大作文。'}
+                className="mt-3 min-h-[460px] w-full resize-y rounded-[6px] border border-black/10 bg-[#fffef8] p-4 font-mono text-[15px] leading-7 outline-none transition focus:border-[var(--teal)] focus:bg-white focus:ring-2 focus:ring-[var(--teal-soft)]"
+                required
+              />
+              <div className="mt-3 grid gap-2 sm:grid-cols-4">
+                <StatPill label="words" value={liveStats.words} />
+                <StatPill label="sentences" value={liveStats.sentences} />
+                <StatPill label="paragraphs" value={liveStats.paragraphs} />
+                <StatPill label="avg / sentence" value={liveStats.averageSentenceLength} />
+              </div>
+              {jobStatus && <p role="status" className="mt-4 text-sm font-bold text-[var(--teal)]">{jobStatus}</p>}
+              {error && <div className="mt-4 flex items-start gap-2 rounded-[6px] bg-red-50 p-3 text-sm font-bold leading-6 text-[var(--red)]"><AlertCircle size={18} className="mt-0.5 shrink-0" /><span>{error}</span></div>}
+              <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+                <button type="submit" disabled={loading || extractingChart} className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-[6px] bg-[var(--yellow)] px-5 text-sm font-black text-[var(--ink)] transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-60">
+                  {loading ? <Loader2 size={18} className="animate-spin" /> : <Sparkles size={18} />}
+                  {loading ? '正在批改...' : `开始批改（${creditsByTask[taskType]} 积分）`}
+                </button>
+                {result && <button type="button" onClick={() => setView('report')} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-[6px] border border-[var(--teal)]/40 bg-white px-4 text-sm font-black text-[var(--teal)] transition hover:bg-[var(--teal-soft)]"><History size={17} />查看上一份报告</button>}
+              </div>
+            </div>
+          </div>
+
+          <ControlPanel
+            checks={checks}
+            highRiskCount={highRiskCount}
+            taskType={taskType}
+          />
+        </form>
+      </div>
+      <SavedItemsDrawer
+        history={history}
+        open={drawerOpen}
+        panel={sidePanel}
+        savedTraining={savedTraining}
+        savedVocabulary={savedVocabulary}
+        onClearHistory={clearHistory}
+        onClose={() => setDrawerOpen(false)}
+        onLoadHistory={loadHistoryItem}
+        onPanelChange={setSidePanel}
+      />
+      <WritingCreditsModal
+        mode={quotaModalOpen ? 'insufficient' : null}
+        remainingCredits={currentUser?.writingCredits || 0}
+        requiredCredits={creditsByTask[taskType]}
+        onClose={() => setQuotaModalOpen(false)}
+      />
+    </section>
+  )
+}
+
+function UtilityToolbar({ historyCount, savedVocabularyCount, savedTrainingCount, onOpen }: {
+  historyCount: number
+  savedVocabularyCount: number
+  savedTrainingCount: number
+  onOpen: (panel: 'history' | 'vocab' | 'training') => void
+}) {
+  return (
+    <div className="flex items-center gap-2">
+      {([
+        { id: 'history', label: '历史记录', count: historyCount, icon: History },
+        { id: 'vocab', label: '词汇本', count: savedVocabularyCount, icon: BookMarked },
+        { id: 'training', label: '提分指南', count: savedTrainingCount, icon: ListChecks },
+      ].map(({ id, label, count, icon: Icon }) => (
+        <button
+          key={id}
+          type="button"
+          onClick={() => onOpen(id as 'history' | 'vocab' | 'training')}
+          className="relative flex h-10 w-10 items-center justify-center rounded-[6px] border border-black/10 bg-white text-[var(--ink-2)] transition hover:border-[var(--teal)]/40 hover:bg-[var(--teal-soft)] hover:text-[var(--teal)]"
+          aria-label={label}
+          title={label}
+        >
+          <Icon size={18} />
+          {count > 0 && <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--yellow)] px-1 text-[9px] font-black text-[var(--ink)]">{count}</span>}
+        </button>
+      )) as ReactNode[])}
+    </div>
+  )
+}
+
+function TaskPromptPanel({ taskType, prompt, ideaNotes, onPromptChange, onSample, onGenerateIdeas }: {
+  taskType: TaskType
+  prompt: string
+  ideaNotes: string
+  onPromptChange: (value: string) => void
+  onSample: (value: string) => void
+  onGenerateIdeas: () => void
+}) {
+  return (
+    <div className={taskType === 'Task 1' ? 'mt-5 border-t border-black/10 pt-5' : ''}>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <label className="text-base font-black text-[var(--ink)]" htmlFor="writing-prompt">{taskType === 'Task 1' ? '题目要求（可编辑）' : '作文题目'}</label>
+        {taskType === 'Task 2' && (
+          <div className="flex flex-wrap gap-2">
+            <button type="button" onClick={() => onSample(task2Samples[Math.floor(Math.random() * task2Samples.length)].prompt)} className="inline-flex min-h-9 items-center gap-2 rounded-[6px] border border-black/10 bg-white px-3 text-xs font-black text-[var(--ink-2)] transition hover:bg-[var(--yellow-soft)]">
+              <Sparkles size={15} />随机题目
+            </button>
+            <button type="button" onClick={onGenerateIdeas} className="inline-flex min-h-9 items-center gap-2 rounded-[6px] border border-[var(--teal)]/35 bg-white px-3 text-xs font-black text-[var(--teal)] transition hover:bg-[var(--teal-soft)]">
+              <Wand2 size={15} />观点提示
+            </button>
+          </div>
+        )}
+      </div>
+      <WritingDocumentUpload key={taskType} onText={onPromptChange} />
+      <textarea
+        id="writing-prompt"
+        value={prompt}
+        onChange={(event) => onPromptChange(event.target.value)}
+        placeholder={taskType === 'Task 1' ? '上传题图后，系统会自动填入完整题目；识别有误时可在这里修改。' : '粘贴完整 Task 2 题目，或点击随机题目开始。'}
+        className={`mt-3 w-full resize-y rounded-[6px] border border-black/10 bg-[#fffef8] p-4 text-[15px] leading-7 outline-none transition focus:border-[var(--teal)] focus:bg-white focus:ring-2 focus:ring-[var(--teal-soft)] ${taskType === 'Task 1' ? 'min-h-[92px]' : 'min-h-[116px]'}`}
+      />
+      {taskType === 'Task 2' && (
+        <div className="mt-3 flex flex-wrap gap-2">
+          {task2Samples.map((sample) => (
+            <button key={sample.label} type="button" onClick={() => onSample(sample.prompt)} className="rounded-full border border-black/10 bg-white px-3 py-1.5 text-xs font-black text-[var(--ink-2)] transition hover:bg-[var(--yellow-soft)]">
+              {sample.label}
+            </button>
+          ))}
+        </div>
+      )}
+      {ideaNotes && <div className="mt-3 rounded-[6px] bg-[var(--teal-soft)] px-4 py-3 text-sm font-bold leading-7 text-[var(--ink-2)]">{ideaNotes}</div>}
+    </div>
+  )
+}
+
+function ChartFactsPanel({ chartContext, chartConfirmed, chartPreview, extractingChart, onChange, onConfirm, onFile }: {
+  chartContext: string
+  chartConfirmed: boolean
+  chartPreview: string
+  extractingChart: boolean
+  onChange: (value: string) => void
+  onConfirm: (value: boolean) => void
+  onFile: (file: File) => void
+}) {
+  const pickImage = (files: FileList | null) => {
+    const file = files?.[0]
+    if (file) onFile(file)
+  }
+  return (
+    <section className="mt-5 border-t border-black/10 pt-5">
+      <div className="flex items-center gap-3 text-sm font-black text-[var(--ink)]">
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[6px] bg-white text-[var(--teal)]"><BarChart3 size={18} /></span>
+        上传并识别图表
+        <span className={`ml-auto text-xs font-black ${chartConfirmed ? 'text-[var(--teal)]' : 'text-[var(--ink-3)]'}`}>{chartConfirmed ? '已确认' : '待确认'}</span>
+      </div>
+      <label
+        className="mt-4 flex min-h-28 cursor-pointer flex-col items-center justify-center gap-2 rounded-[6px] border border-dashed border-[var(--teal)]/45 bg-[var(--teal-soft)] px-4 py-5 text-center text-sm font-black text-[var(--teal)] transition hover:border-[var(--teal)] hover:bg-white"
+        onDragOver={(event) => event.preventDefault()}
+        onDrop={(event) => {
+          event.preventDefault()
+          if (!extractingChart) pickImage(event.dataTransfer.files)
+        }}
+        onPaste={(event) => {
+          const image = Array.from(event.clipboardData.files).find((file) => file.type.startsWith('image/'))
+          if (image && !extractingChart) {
+            event.preventDefault()
+            onFile(image)
+          }
+        }}
+        tabIndex={0}
+      >
+        {extractingChart ? <Loader2 size={22} className="animate-spin" /> : <ImagePlus size={22} />}
+        <span>{extractingChart ? '正在读取图表信息...' : chartPreview ? '重新上传、拖入或粘贴图片' : '上传图片（支持拖入或粘贴）'}</span>
+        <span className="text-xs font-bold text-[var(--ink-3)]">支持 JPG、PNG、WebP</span>
+        <input
+          type="file"
+          accept="image/jpeg,image/png,image/webp"
+          className="hidden"
+          onChange={(event) => {
+            pickImage(event.target.files)
+            event.target.value = ''
+          }}
+          disabled={extractingChart}
+        />
+      </label>
+      {chartPreview && <img src={chartPreview} alt="Task 1 图表预览" className="mt-3 max-h-52 w-full rounded-[6px] bg-white object-contain ring-1 ring-black/10" />}
+      <div className="mt-4">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <label className="text-sm font-black text-[var(--ink)]" htmlFor="task1-chart-context">图表信息（请核对）</label>
+        </div>
+        <textarea
+          id="task1-chart-context"
+          value={chartContext}
+          onChange={(event) => onChange(event.target.value)}
+          placeholder={'上传后自动识别，也可手动填写图表信息。'}
+          className="mt-2 min-h-64 w-full resize-y rounded-[6px] border border-black/10 bg-[#fffef8] p-4 text-sm font-medium leading-7 outline-none transition focus:border-[var(--teal)] focus:bg-white focus:ring-2 focus:ring-[var(--teal-soft)]"
+        />
+      </div>
+      <div className="mt-3 rounded-[6px] border border-yellow-300/70 bg-[var(--yellow-soft)] px-4 py-3 text-sm font-bold leading-6 text-[var(--ink-2)]">
+        AI 批改会以此确认框中的内容判断作文是否准确覆盖题目。图片识别可能有误，请重点核对标题、单位、数值和关键趋势。
+      </div>
+      <label className="mt-3 flex cursor-pointer items-start gap-3 rounded-[6px] border border-black/10 bg-white px-4 py-3 text-sm font-black text-[var(--ink)]">
+        <input
+          type="checkbox"
+          checked={chartConfirmed}
+          onChange={(event) => onConfirm(event.target.checked)}
+          disabled={cleanInputText(chartContext).length < 40}
+          className="mt-0.5 h-4 w-4 accent-[var(--teal)]"
+        />
+        <span>我已核对以上图表信息，可以作为本次批改的评分依据</span>
+      </label>
+    </section>
+  )
+}
+
+function ControlPanel({ checks, highRiskCount, taskType }: {
+  checks: EssayCheck[]
+  highRiskCount: number
+  taskType: TaskType
+}) {
+  const [showAllChecks, setShowAllChecks] = useState(false)
+  const primaryLabels = taskType === 'Task 1'
+    ? ['题目是否完整', '字数是否足够', '段落是否清楚', '图表信息是否确认']
+    : ['题目是否完整', '字数是否足够', '段落是否清楚', '标点是否完整']
+  const primaryChecks = primaryLabels.map((label) => checks.find((item) => item.label === label)).filter((item): item is EssayCheck => Boolean(item))
+  const secondaryChecks = checks.filter((item) => !primaryLabels.includes(item.label))
+  const highlights = [
+    { title: '四项评分', text: '任务回应、连贯、词汇、语法分别判断', icon: ClipboardCheck },
+    { title: '逐句批注', text: '定位原句并给出可替换表达', icon: PenLine },
+    { title: 'Word 报告', text: '批改完成后可下载复盘文档', icon: Download },
+  ]
+  return (
+    <aside className="space-y-3 lg:sticky lg:top-24 lg:self-start">
+      <div className="border border-black/10 bg-white p-5 shadow-[var(--shadow-sm)]">
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <p className="text-xs font-black text-[var(--teal)]">提交前确认</p>
+            <h2 className="mt-1 text-2xl font-black text-[var(--ink)]">批改前检查</h2>
+          </div>
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[6px] bg-[var(--yellow)] text-[var(--ink)]"><ClipboardCheck size={22} /></span>
+        </div>
+        <div className={`mt-4 rounded-[6px] px-4 py-3 text-sm font-black ${highRiskCount ? 'bg-[var(--yellow-soft)] text-[var(--ink)]' : 'bg-[var(--teal-soft)] text-[var(--teal)]'}`}>
+          {highRiskCount ? `还需补充 ${highRiskCount} 项` : '可以提交'}
+        </div>
+        <div className="mt-4"><CheckList checks={primaryChecks} /></div>
+        {secondaryChecks.length > 0 && (
+          <div className="mt-3 border-t border-black/10 pt-3">
+            <button type="button" onClick={() => setShowAllChecks((value) => !value)} className="inline-flex min-h-9 items-center text-xs font-black text-[var(--teal)] hover:underline">{showAllChecks ? '收起其他检查' : `查看其他 ${secondaryChecks.length} 项检查`}</button>
+            {showAllChecks && <div className="mt-2"><CheckList checks={secondaryChecks} /></div>}
+          </div>
+        )}
+      </div>
+      {highlights.map(({ title, text, icon: Icon }) => (
+        <div key={title} className="flex items-start gap-3 border border-black/10 bg-white p-4 shadow-[var(--shadow-sm)]">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[6px] bg-[var(--teal-soft)] text-[var(--teal)]"><Icon size={19} /></span>
+          <div className="min-w-0">
+            <p className="text-sm font-black text-[var(--ink)]">{title}</p>
+            <p className="mt-1 text-xs font-bold leading-5 text-[var(--ink-3)]">{text}</p>
+          </div>
+        </div>
+      ))}
+    </aside>
+  )
+}
+
+function SavedItemsDrawer({ open, panel, history, savedVocabulary, savedTraining, onClose, onPanelChange, onLoadHistory, onClearHistory }: {
+  open: boolean
+  panel: 'history' | 'vocab' | 'training'
+  history: ReviewHistoryItem[]
+  savedVocabulary: SavedVocabulary[]
+  savedTraining: SavedTraining[]
+  onClose: () => void
+  onPanelChange: (panel: 'history' | 'vocab' | 'training') => void
+  onLoadHistory: (item: ReviewHistoryItem) => void
+  onClearHistory: () => void
+}) {
+  if (!open) return null
+  const tabs = [
+    { id: 'history' as const, label: '历史记录', icon: History },
+    { id: 'vocab' as const, label: '词汇本', icon: BookMarked },
+    { id: 'training' as const, label: '提分指南', icon: ListChecks },
+  ]
+  const activeTab = tabs.find((item) => item.id === panel) || tabs[0]
+  const ActiveIcon = activeTab.icon
+  return (
+    <div className="fixed inset-0 z-[80]">
+      <button type="button" className="absolute inset-0 bg-black/20" onClick={onClose} aria-label="关闭侧边栏" />
+      <aside role="dialog" aria-modal="true" aria-label={activeTab.label} className="absolute inset-y-0 right-0 flex w-full max-w-[390px] flex-col border-l border-black/10 bg-white shadow-2xl">
+        <div className="flex items-center justify-between border-b border-black/10 px-5 py-4">
+          <div className="flex items-center gap-3">
+            <span className="flex h-10 w-10 items-center justify-center rounded-[6px] bg-[var(--teal-soft)] text-[var(--teal)]"><ActiveIcon size={19} /></span>
+            <h2 className="text-lg font-black text-[var(--ink)]">{activeTab.label}</h2>
+          </div>
+          <button type="button" onClick={onClose} className="flex h-10 w-10 items-center justify-center rounded-[6px] border border-black/10 text-[var(--ink-2)] transition hover:bg-[var(--bg)]" aria-label="关闭" title="关闭"><X size={19} /></button>
+        </div>
+        <div className="grid grid-cols-3 gap-2 border-b border-black/10 p-3">
+          {tabs.map(({ id, label, icon: Icon }) => (
+            <button key={id} type="button" onClick={() => onPanelChange(id)} className={`flex min-h-10 items-center justify-center gap-1.5 rounded-[6px] px-2 text-xs font-black transition ${panel === id ? 'bg-[var(--yellow)] text-[var(--ink)]' : 'bg-[var(--bg)] text-[var(--ink-2)] hover:bg-[var(--yellow-soft)]'}`}><Icon size={15} />{label}</button>
+          ))}
+        </div>
+        <div className="min-h-0 flex-1 overflow-y-auto p-5">
+          {panel === 'history' && <HistoryPanel history={history} onClearHistory={onClearHistory} onLoadHistory={onLoadHistory} />}
+          {panel === 'vocab' && <SavedVocabularyPanel items={savedVocabulary} />}
+          {panel === 'training' && <SavedTrainingPanel items={savedTraining} />}
+        </div>
+      </aside>
+    </div>
+  )
+}
+
+function CheckList({ checks }: { checks: EssayCheck[] }) {
+  return <div className="space-y-3">{checks.map((item) => {
+    const Icon = item.status === 'good' ? CheckCircle2 : item.status === 'warn' ? AlertCircle : XCircle
+    const color = item.status === 'good' ? 'text-[var(--teal)] bg-[var(--teal-soft)]' : item.status === 'warn' ? 'text-[var(--ink)] bg-[var(--yellow-soft)]' : 'text-[var(--red)] bg-red-50'
+    return <div key={item.label} className="flex items-start gap-3 rounded-[6px] bg-[var(--bg)] p-3">
+      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-[6px] ${color}`}><Icon size={18} /></span>
+      <div>
+        <p className="text-sm font-black text-[var(--ink)]">{item.label}</p>
+        <p className="mt-1 text-xs font-bold leading-6 text-[var(--ink-3)]">{item.detail}</p>
+      </div>
+    </div>
+  })}</div>
+}
+
+function HistoryPanel({ history, onLoadHistory, onClearHistory }: { history: ReviewHistoryItem[]; onLoadHistory: (item: ReviewHistoryItem) => void; onClearHistory: () => void }) {
+  const { currentUser } = useWritingAuth()
+  if (!currentUser) return <EmptyPanel icon={History} title="还没有批改记录" text="登录后才会显示该账号的批改记录。退出登录后，记录不会留在页面上。" />
+  if (!history.length) return <EmptyPanel icon={History} title="还没有批改记录" text="生成报告后，最近 8 份会保存在你的账号。换设备登录也能继续查看。" />
+  return <div className="space-y-3">
+    {history.map((item) => (
+      <button key={item.id} type="button" onClick={() => onLoadHistory(item)} className="block w-full rounded-[6px] border border-black/10 bg-white p-3 text-left transition hover:bg-[var(--bg)]">
+        <div className="flex items-center justify-between gap-2">
+          <span className="rounded-full bg-[var(--yellow-soft)] px-2.5 py-1 text-xs font-black text-[var(--ink)]">{item.taskType}</span>
+          <span className="text-xs font-bold text-[var(--ink-3)]">{new Date(item.createdAt).toLocaleDateString()}</span>
+        </div>
+        <p className="mt-2 line-clamp-2 text-sm font-black leading-6 text-[var(--ink)]">{item.prompt}</p>
+        <p className="mt-1 text-xs font-bold text-[var(--teal)]">Band {item.result.overallBand}</p>
+      </button>
+    ))}
+    <button type="button" onClick={onClearHistory} className="inline-flex min-h-10 items-center gap-2 rounded-[6px] px-2 text-xs font-black text-[var(--red)] transition hover:bg-red-50"><Trash2 size={14} />清空账号记录</button>
+  </div>
+}
+
+function SavedVocabularyPanel({ items }: { items: SavedVocabulary[] }) {
+  if (!items.length) return <EmptyPanel icon={BookMarked} title="词汇本为空" text="在报告里的高分词替换处点击保存，就会收进这里。" />
+  return <div className="space-y-3">{items.map((item) => (
+    <div key={item.id} className="rounded-[6px] bg-[var(--bg)] p-3">
+      <p className="text-sm font-black text-[var(--ink)]">{item.original} {'->'} <span className="text-[var(--teal)]">{item.upgrade}</span></p>
+      <p className="mt-1 text-xs font-bold leading-6 text-[var(--ink-3)]">{item.reason || item.context}</p>
+    </div>
+  ))}</div>
+}
+
+function SavedTrainingPanel({ items }: { items: SavedTraining[] }) {
+  if (!items.length) return <EmptyPanel icon={ListChecks} title="提分指南为空" text="在报告里的提分指南中点击保存，就会成为复盘待办。" />
+  return <div className="space-y-3">{items.map((item) => (
+    <div key={item.id} className="rounded-[6px] bg-[var(--bg)] p-3">
+      <span className="rounded-full bg-white px-2.5 py-1 text-xs font-black text-[var(--teal)] ring-1 ring-black/10">{item.priority}</span>
+      <p className="mt-2 text-sm font-black text-[var(--ink)]">{item.title}</p>
+      <p className="mt-1 text-xs font-bold leading-6 text-[var(--ink-3)]">{item.detail}</p>
+    </div>
+  ))}</div>
+}
+
+function EmptyPanel({ icon: Icon, title, text }: { icon: typeof History; title: string; text: string }) {
+  return <div className="rounded-[6px] bg-[var(--bg)] p-5 text-center">
+    <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-[6px] bg-white text-[var(--teal)] ring-1 ring-black/10"><Icon size={22} /></span>
+    <p className="mt-3 font-black text-[var(--ink)]">{title}</p>
+    <p className="mt-1 text-sm font-bold leading-6 text-[var(--ink-3)]">{text}</p>
+  </div>
+}
+
+function ReportHeader({ reportUrl, reportExportError, onRetryExport, onBack, result, historyCount, savedVocabularyCount, savedTrainingCount, onOpenUtility }: {
+  reportUrl: string
+  reportExportError: string
+  onRetryExport: () => void
+  onBack: () => void
+  result: ReviewResult
+  historyCount: number
+  savedVocabularyCount: number
+  savedTrainingCount: number
+  onOpenUtility: (panel: 'history' | 'vocab' | 'training') => void
+}) {
+  const words = result.sentenceStats?.words || result.cleanedWordCount
+  return (
+    <div className="mb-6 border border-black/10 bg-white p-4 shadow-[var(--shadow-sm)] md:px-5">
+      <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-wrap items-center gap-3">
+          <button type="button" onClick={onBack} className="inline-flex h-10 items-center gap-2 rounded-[6px] border border-[var(--teal)]/35 bg-white px-3 text-sm font-black text-[var(--teal)] transition hover:bg-[var(--teal-soft)]"><ArrowLeft size={17} />返回修改</button>
+          <span className="h-6 w-px bg-black/10" />
+          <div>
+            <p className="text-sm font-black text-[var(--ink)]">作文批改报告</p>
+            <p className="mt-0.5 text-xs font-bold text-[var(--ink-3)]">AI 批改报告{words ? ` · ${words} words` : ''}</p>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <UtilityToolbar historyCount={historyCount} savedTrainingCount={savedTrainingCount} savedVocabularyCount={savedVocabularyCount} onOpen={onOpenUtility} />
+          {reportUrl ? <a href={reportUrl} download="edutoro-writing-report.docx" className="inline-flex h-10 items-center gap-2 rounded-[6px] bg-[var(--yellow)] px-4 text-sm font-black text-[var(--ink)] transition hover:brightness-95"><Download size={17} />下载 Word</a> : reportExportError ? <button type="button" onClick={onRetryExport} title={reportExportError} className="rounded-[6px] bg-red-50 px-3 py-2 text-sm font-bold text-[var(--red)]">Word 生成失败，点击重试</button> : <span className="inline-flex h-10 items-center rounded-[6px] bg-[var(--bg)] px-3 text-xs font-bold text-[var(--ink-3)]">正在准备文件...</span>}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function ReviewReport({ result, prompt, essay, savedVocabulary, savedTraining, onSaveVocabulary, onSaveTraining }: {
+  result: ReviewResult
+  prompt: string
+  essay: string
+  savedVocabulary: SavedVocabulary[]
+  savedTraining: SavedTraining[]
+  onSaveVocabulary: (item: VocabularyUpgrade) => void
+  onSaveTraining: (item: ImprovementItem) => void
+}) {
+  const stats = result.sentenceStats || calculateSentenceStats(essay)
+  const issueStats = normalizeIssueStats(result)
+  const plan = result.improvementPlan || (result.recommendations || []).map((item) => ({ title: item, priority: 'medium', detail: item }))
+  const maxIssueCount = Math.max(1, ...Object.values(issueStats))
+  const [activeAnnotationIndex, setActiveAnnotationIndex] = useState<number | null>(null)
+  const annotations = useMemo(() => sortWritingAnnotations(result.annotations || []), [result.annotations])
+  const annotationMatches = useMemo(() => findAnnotationMatches(essay, annotations), [essay, annotations])
+  const matchedAnnotationIndexes = useMemo(() => new Set(annotationMatches.map((item) => item.index)), [annotationMatches])
+  const vocabularyItems = useMemo(() => result.vocabularyUpgrades?.length ? result.vocabularyUpgrades : buildFallbackVocabularyUpgrades(result.annotations || [], essay), [essay, result.annotations, result.vocabularyUpgrades])
+  const collocationItems = useMemo(() => result.collocations?.length ? result.collocations : buildFallbackCollocations(vocabularyItems), [result.collocations, vocabularyItems])
+  const overviewResult = useMemo(() => ({ ...result, vocabularyUpgrades: vocabularyItems, collocations: collocationItems }), [collocationItems, result, vocabularyItems])
+  const scrollToOriginalAnnotation = (index: number) => {
+    setActiveAnnotationIndex(index)
+    const target = document.getElementById(annotationMarkId(index)) || document.getElementById('writing-annotated-essay')
+    target?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    window.setTimeout(() => {
+      if (target instanceof HTMLElement) target.focus({ preventScroll: true })
+    }, 350)
+  }
+  const scrollToAnnotationCard = (index: number) => {
+    setActiveAnnotationIndex(index)
+    const target = document.getElementById(annotationCardId(index))
+    target?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }
+  const [activeReportSection, setActiveReportSection] = useState('report-score')
+  const reportSections = [
+    { id: 'report-score', label: '评分总览', detail: `${result.overallBand} 分` },
+    { id: 'report-diagnosis', label: '核心诊断', detail: `${Object.values(issueStats).reduce((total, value) => total + value, 0)} 个重点` },
+    { id: 'report-annotations', label: '逐句批注', detail: `${result.annotations?.length || 0} 条` },
+    { id: 'report-language', label: '表达升级', detail: `${vocabularyItems.length + collocationItems.length} 项` },
+    { id: 'report-training', label: '提分指南', detail: `${plan.length} 项` },
+    { id: 'report-rewrite', label: '高分改写', detail: '参考版' },
+  ]
+  const scrollToReportSection = (id: string) => {
+    setActiveReportSection(id)
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+  return <div className="space-y-6">
+    <nav className="sticky top-3 z-20 border-y border-black/10 bg-[#fffdf8]/95 backdrop-blur" aria-label="作文报告导航">
+      <div className="flex items-center gap-3 overflow-x-auto px-3 py-2">
+        <span className="shrink-0 text-xs font-black text-[var(--ink-3)]">报告目录</span>
+        <div className="flex min-w-max items-center gap-1">
+          {reportSections.map(({ id, label, detail }) => {
+            const active = activeReportSection === id
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => scrollToReportSection(id)}
+                className={`relative flex h-9 items-center gap-2 rounded-[6px] px-3 text-sm font-black transition ${active ? 'bg-[var(--yellow-soft)] text-[var(--ink)]' : 'text-[var(--ink-3)] hover:bg-white hover:text-[var(--ink)]'}`}
+              >
+                <span>{label}</span>
+                <span className={`text-xs font-black ${active ? 'text-[var(--teal)]' : 'text-[var(--ink-3)]'}`}>{detail}</span>
+                {active && <span className="absolute inset-x-3 -bottom-2 h-0.5 rounded-full bg-[var(--teal)]" />}
+              </button>
+            )
+          })}
+        </div>
+      </div>
+    </nav>
+
+    <section id="report-score" className="scroll-mt-28">
+      <ReportSectionTitle icon={BarChart3} eyebrow="Score Overview" title="评分总览" />
+      <div className="mt-4 grid items-start gap-6 md:grid-cols-[minmax(280px,0.84fr)_minmax(0,1.16fr)]">
+      <aside>
+        <div className="border border-black/10 bg-white p-5 shadow-[var(--shadow-sm)] md:p-6">
+          <p className="text-xs font-black text-[var(--ink-3)]">批改结果</p>
+          <p className="mt-3 text-7xl font-black leading-none text-[var(--teal)]">{result.overallBand}</p>
+          <p className="mt-2 text-xs font-bold text-[var(--ink-3)]">AI 分数判断</p>
+          <p className="mt-4 rounded-[6px] bg-[var(--yellow-soft)] px-3 py-2 text-xs font-bold leading-5 text-[var(--ink-2)]">评分仅供参考。</p>
+          <div className="mt-5 border-t border-black/10 pt-5">
+            <p className="text-sm font-black text-[var(--ink)]">四项评分</p>
+            <div className="mt-4 space-y-4">{Object.entries(result.criteria || {}).map(([key, item]) => <ScoreBar key={key} label={criteriaLabels[key] || key} band={item.band} />)}</div>
+          </div>
+          <div className="mt-5 grid grid-cols-3 gap-2 text-center">
+            <MiniStat label="words" value={stats.words} />
+            <MiniStat label="sentences" value={stats.sentences} />
+            <MiniStat label="paras" value={stats.paragraphs} />
+          </div>
+        </div>
+      </aside>
+      <DetailedFeedbackOverview result={overviewResult} />
+      </div>
+    </section>
+
+    <div className="min-w-0 space-y-5">
+      {result.fallback ? <div className="rounded-[6px] bg-[var(--yellow-soft)] p-4 text-sm font-bold leading-7 text-[var(--ink-2)]">当前为快速批改报告：本次结果以结构、字数、表达和任务完成度的基础分析为主；稍后可重新提交获取更完整的逐句精批。</div> : null}
+      <section id="report-diagnosis" className="scroll-mt-28 border border-black/10 bg-white p-5 md:p-7">
+        <ReportSectionTitle icon={CheckCircle2} eyebrow="Key Diagnosis" title="核心诊断" />
+        <p className="mt-4 text-[16px] leading-8 text-[var(--ink-2)]">{result.summary}</p>
+        {result.essayOutline && <div className="mt-5 grid gap-3 md:grid-cols-3">
+          <ReportFact icon={Brain} label="题型" value={result.essayOutline.questionType} />
+          <ReportFact icon={Lightbulb} label="立场" value={result.essayOutline.position} />
+          <ReportFact icon={Layers3} label="主体逻辑" value={result.essayOutline.bodyLogic} />
+        </div>}
+        <div className="mt-5 rounded-[6px] bg-[var(--bg)] p-4 text-sm leading-7 text-[var(--ink-2)]">
+          <p className="font-black text-[var(--ink)]">本次题目</p>
+          <p className="mt-1 whitespace-pre-wrap">{result.taskPromptUsed || prompt}</p>
+        </div>
+      </section>
+
+      {result.warnings?.length ? <div className="rounded-[6px] bg-[var(--yellow-soft)] p-4 text-sm font-bold leading-7 text-[var(--ink-2)]">{result.warnings.join('；')}</div> : null}
+
+      <section className="border border-black/10 bg-white p-5 md:p-7">
+        <h2 className="text-xl font-black">问题优先级</h2>
+        <p className="mt-2 text-sm font-bold leading-7 text-[var(--ink-3)]">问题越多的部分越值得先处理，以下数字表示对应问题条数。</p>
+        <div className="mt-5 grid gap-3 sm:grid-cols-5">
+          {(Object.entries(issueStats) as [keyof IssueStats, number][]).map(([key, value]) => (
+            <div key={key} className="rounded-[6px] bg-[var(--bg)] p-3">
+              <p className="text-xs font-black text-[var(--ink-3)]">{issueLabels[key]}</p>
+              <p className="mt-2 text-3xl font-black text-[var(--ink)]">{value}<span className="ml-1 text-sm font-bold text-[var(--ink-3)]">条</span></p>
+              <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white">
+                <div className="h-full rounded-full bg-[var(--teal)]" style={{ width: `${(value / maxIssueCount) * 100}%` }} />
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="border border-black/10 bg-white p-5 md:p-7">
+        <h2 className="text-xl font-black">四项评分拆解</h2>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2">{Object.entries(result.criteria || {}).map(([key, item]) => <div key={key} className="rounded-[6px] bg-[var(--bg)] p-4"><div className="flex items-center justify-between gap-3"><h3 className="text-sm font-black">{criteriaLabels[key] || key}</h3><span className="rounded-full bg-[var(--yellow)] px-3 py-1 text-sm font-black">{item.band}</span></div><p className="mt-3 text-sm leading-7 text-[var(--ink-2)]">{item.comment}</p></div>)}</div>
+      </section>
+
+      <section id="report-annotations" className="scroll-mt-28 border border-black/10 bg-white p-5 md:p-7">
+        <ReportSectionTitle icon={PenLine} eyebrow="Sentence Notes" title="逐句定位批注" />
+        <div id="writing-annotated-essay" tabIndex={-1} className="mt-4 whitespace-pre-wrap rounded-[6px] bg-[var(--bg)] p-4 text-[15px] leading-8 outline-none">{renderAnnotatedEssay(annotationMatches, essay, activeAnnotationIndex, scrollToAnnotationCard)}</div>
+        {annotations.length ? <div className="mt-5 grid gap-3">{annotations.map((item, index) => {
+          const isActive = activeAnnotationIndex === index
+          const hasOriginalMatch = matchedAnnotationIndexes.has(index)
+          const previous = annotations[index - 1]
+          const startsSeverity = !previous || previous.severity !== item.severity
+          const startsCategory = startsSeverity || feedbackCategory(previous.issueType) !== feedbackCategory(item.issueType)
+          return <div key={`${item.original}-${index}`}>
+            {startsSeverity && <h3 className="mb-3 mt-4 text-lg font-black">{severityLabels[item.severity] || '建议修改'}</h3>}
+            {startsCategory && <h4 className="mb-2 text-sm font-black text-[var(--teal)]">{feedbackCategory(item.issueType)}</h4>}
+            <div id={annotationCardId(index)} className={`rounded-[6px] border p-4 transition ${isActive ? 'border-[var(--teal)] bg-[var(--teal-soft)]/35' : 'border-black/10'}`}><div className="flex flex-wrap items-center gap-2"><span className={`rounded-full px-3 py-1 text-xs font-black ${issueColors[item.issueType] || issueColors.Style}`}>{item.issueType}</span><span className="rounded-full bg-neutral-100 px-3 py-1 text-xs font-black text-[var(--ink-2)]">{severityLabels[item.severity] || item.severity}</span></div><button type="button" onClick={() => scrollToOriginalAnnotation(index)} className="mt-3 block w-full rounded-[6px] bg-white/70 p-3 text-left text-sm font-black text-[var(--ink)] ring-1 ring-black/10 transition hover:bg-white hover:ring-[var(--teal)]/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--teal)]" title={hasOriginalMatch ? '回到原文位置' : '查看原文'}>原文：{item.original}</button><p className="mt-2 text-sm leading-7 text-[var(--teal)]">建议：{item.revision}</p><p className="mt-2 text-sm leading-7 text-[var(--ink-2)]">{item.reason}</p></div></div>
+        })}</div> : <p className="mt-4 rounded-[6px] bg-[var(--yellow-soft)] p-4 text-sm font-bold leading-7 text-[var(--ink-2)]">本次结果暂未生成逐句批注，你可以稍后重新提交获取更完整的句级修改建议。</p>}
+      </section>
+
+      <section id="report-language" className="scroll-mt-28">
+        <ReportSectionTitle icon={BookMarked} eyebrow="Language Upgrade" title="词汇与表达升级" />
+        <div className="mt-4 grid gap-5 lg:grid-cols-2">
+          <VocabularyReport items={vocabularyItems} savedVocabulary={savedVocabulary} onSave={onSaveVocabulary} />
+          <CollocationReport items={collocationItems} />
+        </div>
+      </section>
+
+      <section id="report-training" className="scroll-mt-28">
+        <TrainingReport items={plan} savedTraining={savedTraining} onSave={onSaveTraining} />
+      </section>
+
+      <section id="report-rewrite" className="scroll-mt-28 border border-[var(--teal)]/15 bg-[var(--teal-soft)] p-5 md:p-7">
+        <ReportSectionTitle icon={Sparkles} eyebrow="Band 8 Rewrite" title="高分改写参考" />
+        <p className="mt-4 whitespace-pre-wrap text-[15px] leading-8 text-[var(--ink-2)]">{result.polishedEssay || '本次未生成改写参考。'}</p>
+      </section>
+    </div>
+  </div>
+}
+
+function ReportSectionTitle({ icon: Icon, eyebrow, title }: { icon: typeof Brain; eyebrow: string; title: string }) {
+  return (
+    <div className="flex items-center gap-3">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[6px] bg-[var(--teal-soft)] text-[var(--teal)] ring-1 ring-[var(--teal)]/15">
+        <Icon size={20} />
+      </span>
+      <div>
+        <p className="text-xs font-black uppercase tracking-normal text-[var(--teal)]">{eyebrow}</p>
+        <h2 className="mt-0.5 text-xl font-black text-[var(--ink)]">{title}</h2>
+      </div>
+    </div>
+  )
+}
+
+function DetailedFeedbackOverview({ result }: { result: ReviewResult }) {
+  const severityOrder: Record<string, number> = { high: 0, medium: 1, low: 2 }
+  const annotations = [...(result.annotations || [])]
+    .sort((a, b) => (severityOrder[a.severity] ?? 3) - (severityOrder[b.severity] ?? 3))
+    .slice(0, 3)
+  const vocabulary = result.vocabularyUpgrades?.[0]
+  const fallbackItems = result.improvementPlan?.slice(0, 3) || (result.recommendations || []).slice(0, 3).map((detail) => ({ title: '修改建议', detail, priority: 'medium' }))
+
+  return (
+    <section className="border border-black/10 bg-white p-5 shadow-[var(--shadow-sm)] md:p-6">
+      <div className="flex items-center justify-between gap-4 border-b border-black/10 pb-4">
+        <div>
+          <p className="text-xs font-black text-[var(--teal)]">Detailed Feedback</p>
+          <h2 className="mt-1 text-2xl font-black text-[var(--ink)]">逐句精批</h2>
+        </div>
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[6px] bg-[var(--teal-soft)] text-[var(--teal)]"><PenLine size={21} /></span>
+      </div>
+
+      {annotations.length > 0 ? (
+        <div className="mt-4 space-y-3">
+          {annotations.map((item, index) => (
+            <div key={`${item.original}-${index}`} className="rounded-[6px] bg-[var(--bg)] p-4">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className={`rounded-full px-2.5 py-1 text-[11px] font-black ${issueColors[item.issueType] || issueColors.Style}`}>{item.issueType}</span>
+                <span className="text-[11px] font-black text-[var(--ink-3)]">{severityLabels[item.severity] || item.severity}</span>
+              </div>
+              <p className="mt-3 text-sm leading-6 text-[var(--ink-2)] line-through decoration-red-300">{item.original}</p>
+              <p className="mt-2 text-sm font-black leading-6 text-[var(--teal)]">{item.revision}</p>
+              <p className="mt-2 text-xs font-bold leading-5 text-[var(--ink-3)]">{item.reason}</p>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div className="mt-4 space-y-3">
+          <p className="rounded-[6px] bg-[var(--teal-soft)] p-4 text-sm font-bold leading-7 text-[var(--ink-2)]">{result.summary}</p>
+          {fallbackItems.map((item, index) => <div key={`${item.title}-${index}`} className="flex gap-3 rounded-[6px] bg-[var(--bg)] p-3"><span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[var(--yellow)]" /><div><p className="text-sm font-black text-[var(--ink)]">{item.title}</p><p className="mt-1 text-xs font-bold leading-5 text-[var(--ink-3)]">{item.detail}</p></div></div>)}
+        </div>
+      )}
+
+      {vocabulary && <div className="mt-4 rounded-[6px] border border-[var(--teal)]/20 bg-white p-4"><p className="text-xs font-black text-[var(--ink-3)]">词汇提升</p><p className="mt-2 text-sm font-black text-[var(--ink)]">{vocabulary.original} <span className="px-1 text-[var(--teal)]">{'->'}</span> <span className="text-[var(--teal)]">{vocabulary.upgrade}</span></p><p className="mt-2 text-xs font-bold leading-5 text-[var(--ink-3)]">{vocabulary.reason || vocabulary.context}</p></div>}
+    </section>
+  )
+}
+
+function VocabularyReport({ items, savedVocabulary, onSave }: { items: VocabularyUpgrade[]; savedVocabulary: SavedVocabulary[]; onSave: (item: VocabularyUpgrade) => void }) {
+  return <div className="border border-black/10 bg-white p-4 shadow-[var(--shadow-sm)] md:p-5">
+    <div className="flex items-center justify-between gap-3 border-b border-black/10 pb-3">
+      <h2 className="text-lg font-black text-[var(--ink)]">高分词替换</h2>
+      <span className="rounded-full bg-[var(--teal-soft)] px-3 py-1 text-xs font-black text-[var(--teal)]">{items.length} 项</span>
+    </div>
+    <p className="mt-3 text-xs font-bold leading-5 text-[var(--ink-3)]">点击保存可将高分词保存到词汇本。</p>
+    <div className="mt-3 space-y-2.5">
+      {items.length ? items.map((item) => {
+        const saved = savedVocabulary.some((savedItem) => savedItem.original === item.original && savedItem.upgrade === item.upgrade)
+        return <div key={`${item.original}-${item.upgrade}`} className="rounded-[6px] border border-black/10 bg-[#fffef8] p-3">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+            <div className="min-w-0">
+              <p className="text-sm font-black leading-6 text-[var(--ink)]"><span className="text-[var(--ink-3)]">{item.original}</span> <span className="px-1 text-[var(--teal)]">{'->'}</span> <span className="text-[var(--teal)]">{item.upgrade}</span></p>
+              <p className="mt-1 text-sm leading-6 text-[var(--ink-2)]">{item.reason || item.context}</p>
+              {item.context && item.context !== item.reason ? <p className="mt-1 text-xs font-bold leading-5 text-[var(--ink-3)]">{item.context}</p> : null}
+            </div>
+            <button type="button" onClick={() => onSave(item)} className="inline-flex min-h-9 shrink-0 items-center justify-center gap-2 rounded-[6px] border border-[var(--teal)]/35 bg-white px-3 text-xs font-black text-[var(--teal)] transition hover:bg-[var(--teal-soft)] disabled:opacity-55" disabled={saved}><Save size={14} />{saved ? '已保存' : '保存'}</button>
+          </div>
+        </div>
+      }) : <p className="rounded-[6px] bg-[var(--bg)] p-4 text-sm font-bold leading-7 text-[var(--ink-3)]">暂未生成词汇替换。</p>}
+    </div>
+  </div>
+}
+
+function CollocationReport({ items }: { items: Collocation[] }) {
+  return <div className="border border-black/10 bg-white p-4 shadow-[var(--shadow-sm)] md:p-5">
+    <div className="flex items-center justify-between gap-3 border-b border-black/10 pb-3">
+      <h2 className="text-lg font-black text-[var(--ink)]">可积累语料</h2>
+      <span className="rounded-full bg-[var(--yellow-soft)] px-3 py-1 text-xs font-black text-[var(--ink)]">{items.length} 项</span>
+    </div>
+    <div className="mt-3 space-y-2.5">
+      {items.length ? items.map((item) => <div key={item.phrase} className="rounded-[6px] border border-black/10 bg-[#fffef8] p-3"><p className="text-sm font-black text-[var(--teal)]">{item.phrase}</p><p className="mt-1 text-sm leading-6 text-[var(--ink-2)]">{item.example}</p>{item.useCase && <p className="mt-1 text-xs font-bold leading-5 text-[var(--ink-3)]">{item.useCase}</p>}</div>) : <p className="rounded-[6px] bg-[var(--bg)] p-4 text-sm font-bold leading-7 text-[var(--ink-3)]">暂未生成语料。</p>}
+    </div>
+  </div>
+}
+
+function TrainingReport({ items, savedTraining, onSave }: { items: ImprovementItem[]; savedTraining: SavedTraining[]; onSave: (item: ImprovementItem) => void }) {
+  return <div className="border border-black/10 bg-white p-5 shadow-[var(--shadow-sm)] md:p-6">
+    <ReportSectionTitle icon={ListChecks} eyebrow="Action Plan" title="提分指南" />
+    <ul className="mt-4 grid gap-3 md:grid-cols-2">{items.map((item) => {
+      const saved = savedTraining.some((savedItem) => savedItem.title === item.title)
+      const showDetail = item.detail && item.detail !== item.title
+      return <li key={`${item.priority}-${item.title}`} className="rounded-[6px] border border-black/10 bg-[#fffef8] p-4">
+        <div className="flex items-start justify-between gap-3">
+          <span className="rounded-full bg-white px-3 py-1 text-xs font-black text-[var(--teal)] ring-1 ring-black/10">{priorityLabels[item.priority] || item.priority}</span>
+          <button type="button" onClick={() => onSave(item)} disabled={saved} className="inline-flex min-h-8 shrink-0 items-center gap-2 rounded-[6px] border border-[var(--teal)]/35 bg-white px-3 text-xs font-black text-[var(--teal)] transition hover:bg-[var(--teal-soft)] disabled:opacity-55"><Save size={13} />{saved ? '已保存' : '保存'}</button>
+        </div>
+        <p className="mt-3 text-sm font-black leading-6 text-[var(--ink)]">{item.title}</p>
+        {showDetail ? <p className="mt-1 text-sm leading-6 text-[var(--ink-2)]">{item.detail}</p> : null}
+      </li>
+    })}</ul>
+  </div>
+}
+
+function ReportFact({ icon: Icon, label, value }: { icon: typeof Brain; label: string; value: string }) {
+  return <div className="rounded-[6px] bg-[var(--bg)] p-3">
+    <Icon size={18} className="text-[var(--teal)]" />
+    <p className="mt-2 text-xs font-black text-[var(--ink-3)]">{label}</p>
+    <p className="mt-1 text-sm font-black leading-6 text-[var(--ink)]">{value}</p>
+  </div>
+}
+
+function ScoreBar({ label, band }: { label: string; band: number }) {
+  return <div>
+    <div className="flex items-center justify-between gap-2 text-xs font-black"><span>{label}</span><span>{band}</span></div>
+    <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-[var(--bg)]"><div className="h-full rounded-full bg-[var(--teal)]" style={{ width: `${Math.min(100, Number(band) * 10)}%` }} /></div>
+  </div>
+}
+
+function MiniStat({ label, value }: { label: string; value: number }) {
+  return <div className="rounded-[6px] bg-[var(--bg)] px-2 py-2 text-[var(--ink)] ring-1 ring-black/5">
+    <p className="text-lg font-black">{value}</p>
+    <p className="text-[10px] font-black uppercase tracking-normal text-[var(--ink-3)]">{label}</p>
+  </div>
+}
+
+function StatPill({ label, value }: { label: string; value: number }) {
+  return <span className="rounded-[6px] bg-[var(--bg)] px-3 py-1.5 text-center text-xs font-black text-[var(--ink-2)] ring-1 ring-black/10">{value} {label}</span>
+}

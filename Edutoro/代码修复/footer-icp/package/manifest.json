@@ -1,0 +1,169 @@
+{
+  "files": [
+    {
+      "path": "dist/index.html",
+      "sha256": "6996dcf78c60cce58accb34cb59d4e67813e197e8cacd70bfbb2ad9c3dfaba60",
+      "before": "f0c1a07be5b2c3fbbfa73689d378e9e446d867442678653ad32023ce430e5021"
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/credit-packs-utilities.css",
+      "sha256": "13f6bc317c56283469863b1ea28804859b0bc5bb1df80a0ee7686e67b6d1aeae",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-utilities.css",
+      "sha256": "86f25fb3982dd04077be957bb0a71bbd022a38fb6843546ee517f68424d366b6",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/recalls-data-d107b55486ab.js",
+      "sha256": "f7953ad9879131959418853c09999e1bd5ac34e0ebe2eeebe8307ea8a0822bb2",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/index-CEo36Zkb.css",
+      "sha256": "3d0872b1d7d547135953c50761a369341f7585e90b3296034470a9972bdc8d5e",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/credit-dialog-fix-v1.css",
+      "sha256": "d8d5c706da406a37d9cfef103d599b5686b772a3a843bb92e2fbb2c29edea996",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/index-nov03-1bd91ba5fa48.js",
+      "sha256": "a0e1f8a5679231d6d9376e4d05124ff8223949f0e29e42071f01d572518f519e",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/recording-nov04/recording.js",
+      "sha256": "d5abe11b3aa5817d468d8e971a3397ebdca44cc6fccc2b1034798ec3c6b87539",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/recording-nov04/edutoro-ielts.css",
+      "sha256": "a580d316d69207aadcf9e62d302c9fa973416f5652ebad6a3d098c4098b00153",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/components/ui.js",
+      "sha256": "eface24f46d298ff7bc944bce8fa74dda4124d07ec007156699f4e64d321f506",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/components/ui-credit-packs-v1.js",
+      "sha256": "73b3519ce2f6d01f6bd68b529da83f7e63c80f620b227741be2c3b3a3dfb4ff4",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/existing/login/login.css",
+      "sha256": "16f6d4e4177f91a8a53a393a274d5b44fea24b7a0344719d64f013d24c979cad",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/existing/login/login.js",
+      "sha256": "dc4746512ca49928dbaf2468845927f4535a3158120f5acab967411f0fcad052",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/existing/existing/shared/writing-bridge.js",
+      "sha256": "a21a4de6239d58787daa6baaee7c6d43f6fd778ecea2ad19fc81932e0906e259",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/existing/existing/shared/report.js",
+      "sha256": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/existing/existing/shared/detail.js",
+      "sha256": "b9d595039c252b44ce9544c338d6e354094f22f5669b5459ff962077cfea3205",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/existing/existing/feedback/feedback.js",
+      "sha256": "7a41a18ba0f71f5da8015199c83774d14358bf1906e4e3e4d33a4a85b89c6a13",
+      "before": null
+    },
+    {
+      "path": "dist/assets/footer-icp-nov05/nov03-1bd91ba5fa48/existing/existing/feedback/feedback.css",
+      "sha256": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1",
+      "before": null
+    },
+    {
+      "path": "src/components/Footer.tsx",
+      "sha256": "ad1a98a71a93496e960d516e4c87f02fa84e2c189f7fc11b25ac4094e4de5460",
+      "before": "2f891d0ddb46b0566033d686378ec997e2780df1afd110269eaf42f2c7b5f4f7"
+    }
+  ],
+  "guards": [
+    {
+      "path": "dist/assets/copy-nov05-v1/credit-packs-utilities.css",
+      "sha256": "13f6bc317c56283469863b1ea28804859b0bc5bb1df80a0ee7686e67b6d1aeae"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-utilities.css",
+      "sha256": "86f25fb3982dd04077be957bb0a71bbd022a38fb6843546ee517f68424d366b6"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/recalls-data-d107b55486ab.js",
+      "sha256": "3d5ffd29689743bb55301cb0a2af455c7b4454a8317434abf02be122ae8d18b6"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/index-CEo36Zkb.css",
+      "sha256": "3d0872b1d7d547135953c50761a369341f7585e90b3296034470a9972bdc8d5e"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/credit-dialog-fix-v1.css",
+      "sha256": "d8d5c706da406a37d9cfef103d599b5686b772a3a843bb92e2fbb2c29edea996"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/index-nov03-1bd91ba5fa48.js",
+      "sha256": "80a636f36917705fda0f4314e56128bdc84abdb6faf5eae2f0ebbfae8491f829"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/recording-nov04/recording.js",
+      "sha256": "96726df110011228aa034a02821a0d81fe84b5cd354ffb9dca7aff2b8050cdbc"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/recording-nov04/edutoro-ielts.css",
+      "sha256": "a580d316d69207aadcf9e62d302c9fa973416f5652ebad6a3d098c4098b00153"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/components/ui.js",
+      "sha256": "a779fab590aef5ec07ad510d9af6e0675b01eae055d66a7be010fb63b1905db7"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/components/ui-credit-packs-v1.js",
+      "sha256": "6b496e75b29bc81ef31ec0bef410e2467cac2231f0eb4dc6f4f9568cafef7b37"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/existing/login/login.css",
+      "sha256": "16f6d4e4177f91a8a53a393a274d5b44fea24b7a0344719d64f013d24c979cad"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/existing/login/login.js",
+      "sha256": "7342c36b721dfc5403ac5fc2183fc1c6e54eec8116ca90b02bb3995eb80d41f6"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/existing/existing/shared/writing-bridge.js",
+      "sha256": "5584a770efd5416d382dc3a4d4e82e548556fe52338ade82fcbe658a3cc555ad"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/existing/existing/shared/report.js",
+      "sha256": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/existing/existing/shared/detail.js",
+      "sha256": "eba84e5c576667e8f6023451f6bace2f5f5f1117490a7a1f110bffc7ad1a45c8"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/existing/existing/feedback/feedback.js",
+      "sha256": "5a868b37243f4e20a77648592671bdb20048f5cf59a125f9e12456ce4341cb8c"
+    },
+    {
+      "path": "dist/assets/copy-nov05-v1/nov03-1bd91ba5fa48/existing/existing/feedback/feedback.css",
+      "sha256": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1"
+    }
+  ]
+}

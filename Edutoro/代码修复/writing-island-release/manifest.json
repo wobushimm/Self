@@ -1,0 +1,91 @@
+{
+  "source": [
+    {
+      "path": "src/sections/WritingDocumentUpload.tsx",
+      "before": null,
+      "after": "233e0de2c53c9b5e5a5d45989f7d8aa3332a0511914d3d1e57c27c040560dcd9"
+    },
+    {
+      "path": "src/sections/WritingReviewSection.tsx",
+      "before": "964e59512118e5a289992a122f1f317208b0d7f6767a5e2c4c71bbed21e67d3d",
+      "after": "381873c142b07df02222257b9858e8bcda3a7a5e9e0b363148205308982bcf01"
+    },
+    {
+      "path": "src/sections/writing-feedback.ts",
+      "before": null,
+      "after": "f6c9caa96d594f5ad804e4e9ea095338f7b9dc959eb56210a8078a2c4720c028"
+    },
+    {
+      "path": "src/sections/writing-review-client.ts",
+      "before": null,
+      "after": "6632478f9fc000b1d44dbd917b97a9564f8dfffc89e1366c8d03bff7b7fe4313"
+    },
+    {
+      "path": "server/deepseek-writing-review.mjs",
+      "before": "f0ce70efb8309faf29739c2687cda7a82035ea7af93fe1471ff61385546b2826",
+      "after": "48d54d995a4afce6ae046a8d535ee93866949254063ec467db1e5fe8325be70f"
+    },
+    {
+      "path": "server/writing-client.test.mjs",
+      "before": null,
+      "after": "77852e8bb5f69cc7216a57a03611e50cdfa9d909cf2b90b47637723e10648fe5"
+    },
+    {
+      "path": "server/writing-documents.py",
+      "before": null,
+      "after": "8c056d4d79882fa94a30d247ffbae751de1905528a327cb961a720e85ab300fe"
+    },
+    {
+      "path": "server/writing-documents.test.py",
+      "before": null,
+      "after": "09972e29abb76a618f7636968af05a3f315affb774728fa8faa1da2b8f833533"
+    },
+    {
+      "path": "server/writing-flow.test.mjs",
+      "before": null,
+      "after": "407e3c104400520dfca2a1e1a1d843f30e1f5405f9ef375b28ede7699708bd44"
+    },
+    {
+      "path": "server/writing-jobs.mjs",
+      "before": null,
+      "after": "5a1f3a1974fbf18323b0ec6feafc228257b3cbadd22fce1c6ef2ee94e8852053"
+    },
+    {
+      "path": "server/writing-jobs.test.mjs",
+      "before": null,
+      "after": "895f9b200fa21c3f6f973759a52c1a8b1a227551ef3ac89505c6f802027cc8b0"
+    }
+  ],
+  "web": [
+    {
+      "path": "dist/index.html",
+      "before": "75aed3106555a857b6a21d7b049a03aaca5a609216412b21dd8a62772f3d633d",
+      "after": "e7247c89bf02e2515fe9b539a309a20f624ba6c14a4ec28250eff5dd759ce1c3"
+    },
+    {
+      "path": "dist/assets/index-writing-ec30ed6e8181.js",
+      "before": null,
+      "after": "c7362b324765ff4d2b30940dd2b822fe6a8c6dc8657c30b80df4de0c1fe2e64b"
+    },
+    {
+      "path": "dist/assets/writing-ec30ed6e8181/writing-module.js",
+      "before": null,
+      "after": "77a749585c32fdb20c177eea7bd26957cd13362a0b399e480f7346ba10eb6e6f"
+    },
+    {
+      "path": "dist/assets/writing-ec30ed6e8181/writing-module.css",
+      "before": null,
+      "after": "e70ebf1051d6043d3840dbc3f019a63ce0d7c2357d0841df67eca223a9be3574"
+    }
+  ],
+  "preserve": [
+    {
+      "path": "dist/assets/index-B75-1IhT.js",
+      "sha256": "a4a75ac5b65ae96e4440d7d8bedc537652cdf814a8a9eb9d1ceb5945e2194520"
+    },
+    {
+      "path": "dist/assets/index-CEo36Zkb.css",
+      "sha256": "3d0872b1d7d547135953c50761a369341f7585e90b3296034470a9972bdc8d5e"
+    }
+  ]
+}

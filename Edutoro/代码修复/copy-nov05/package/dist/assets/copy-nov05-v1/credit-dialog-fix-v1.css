@@ -1,0 +1,5 @@
+/* A backdrop-filter on the sticky header must not contain the fixed dialog. */
+.nav:has([data-credit-dialog]) { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; filter: none !important; transform: none !important; }
+[data-credit-dialog] { margin: 0 !important; }
+[data-credit-dialog] .bg-teal-700 { background-color: #0f766e !important; }
+[data-credit-dialog] .text-teal-100 { color: #ccfbf1 !important; }

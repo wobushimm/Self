@@ -1,0 +1,1 @@
+import './recalls.css';export {RecallsSection} from '../server-review/src/sections/RecallsSection';

@@ -1,0 +1,9 @@
+{
+  "guards": {
+    "dist/index.html": "593afb2b5d8932674765feaa9ccee4a97aba36ecbac2b18134c22be4941410ef"
+  },
+  "files": {
+    "dist/index.html": "de15453a9639c259586de46dce320dc0f6c583ab936aeaa7e8cd5eb6b66af4a4",
+    "dist/assets/supervision-v2/supervision-layout-v3.css": "1c6e5d9b94dc8cb27805a44b38367a8f879b1125211bdea73266d7e31968fdb6"
+  }
+}

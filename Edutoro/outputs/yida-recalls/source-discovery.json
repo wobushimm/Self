@@ -1,0 +1,28 @@
+{
+  "verifiedOn": "2026-10-21",
+  "speaking": {
+    "pageUrl": "https://next.ieltsbro.com/app/circle/",
+    "listUrl": "https://hcp-server.ieltsbro.com/hcp/base/oralMemory/oralMemoryListV3",
+    "method": "POST",
+    "parameters": {
+      "curPage": 1
+    },
+    "anonymousAccessVerified": true,
+    "reportedTotal": 1401,
+    "pageSizeObserved": 5,
+    "idField": "oralMemoryId",
+    "contentFields": [
+      "oralExamDate",
+      "examDate",
+      "examPlace",
+      "part1",
+      "part2",
+      "part3",
+      "impression",
+      "part1TopicList",
+      "part23TopicList"
+    ],
+    "recordsSaved": 0
+  },
+  "note": "Only endpoint discovery and a single metadata probe; existing batch remains 150 records. No account tokens or user profiles stored."
+}

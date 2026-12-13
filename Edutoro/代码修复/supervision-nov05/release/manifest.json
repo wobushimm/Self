@@ -1,0 +1,29 @@
+{
+  "guards": {
+    "dist/index.html": "6996dcf78c60cce58accb34cb59d4e67813e197e8cacd70bfbb2ad9c3dfaba60",
+    "src/sections/SupervisionSection.tsx": "e003462652791a804d8218df771c61d51f23c9e301f133aaa2c9b5d8390441a1",
+    "dist/assets/footer-icp-nov05/index-nov03-1bd91ba5fa48.js": "a0e1f8a5679231d6d9376e4d05124ff8223949f0e29e42071f01d572518f519e"
+  },
+  "files": {
+    "dist/index.html": "1a70c2e5f9ea8412e0ee9252646c599e45b8c61d0b430283bb1e321d74108825",
+    "src/sections/SupervisionSection.tsx": "a758d7b05cb436ab458a4bd38a5f9c39dc26a97378da920c602c6098554822d7",
+    "public/supervision/camp/real-8.jpg": "12db34c14e4d8df8576803a976d2b4528ce6553be49e4e48162b171a2ef196b1",
+    "public/supervision/camp/real-5.jpg": "a818d08cbb90d3bcc3837a0c7c9092ecbd1c12e1f9ace2459e16178a9442df53",
+    "public/supervision/camp/real-4.jpg": "199f4bfa0ff9d02b25ef42ef70ed5d0b64b62d982ddb7172eeaf867beec46659",
+    "public/supervision/camp/real-6.jpg": "e9d28f18f7c76b0d6d7d2055879ae6fa1ac6e99f4c847fa63f1630be2a9eee04",
+    "public/supervision/camp/real-7.jpg": "c83e9af5ce21fb2fe17fc55020c27a6d9f7f453c1e66206dfc105e1fce66b245",
+    "public/supervision/camp/real-3.jpg": "3c07ed06d5b2e72498964a24a96c2311c0a04006f44d8538b66c43990ead87aa",
+    "public/supervision/camp/real-2.jpg": "92a35b42e22eba194b543685162aa633e5e3dfdfe0e81ace4acdbd4935e70ed1",
+    "public/supervision/camp/real-1.jpg": "28480cd1aad06676fa811c7a8e5a7121f604d4aac959c359e4542bf0f53f5578",
+    "dist/assets/footer-icp-nov05/supervision-v1.css": "d4e963f2147d39eaf52b58b3904fa2dbab3f1a7c357def8781f8432d68720c6f",
+    "dist/assets/footer-icp-nov05/index-nov03-1bd91ba5fa48-supervision-v1.js": "f106000fe94335b5c22bc7964ff916fe31ea7b9a1a69e60bf369b4d2c3bdfb11",
+    "dist/supervision/camp/real-8.jpg": "12db34c14e4d8df8576803a976d2b4528ce6553be49e4e48162b171a2ef196b1",
+    "dist/supervision/camp/real-5.jpg": "a818d08cbb90d3bcc3837a0c7c9092ecbd1c12e1f9ace2459e16178a9442df53",
+    "dist/supervision/camp/real-4.jpg": "199f4bfa0ff9d02b25ef42ef70ed5d0b64b62d982ddb7172eeaf867beec46659",
+    "dist/supervision/camp/real-6.jpg": "e9d28f18f7c76b0d6d7d2055879ae6fa1ac6e99f4c847fa63f1630be2a9eee04",
+    "dist/supervision/camp/real-7.jpg": "c83e9af5ce21fb2fe17fc55020c27a6d9f7f453c1e66206dfc105e1fce66b245",
+    "dist/supervision/camp/real-3.jpg": "3c07ed06d5b2e72498964a24a96c2311c0a04006f44d8538b66c43990ead87aa",
+    "dist/supervision/camp/real-2.jpg": "92a35b42e22eba194b543685162aa633e5e3dfdfe0e81ace4acdbd4935e70ed1",
+    "dist/supervision/camp/real-1.jpg": "28480cd1aad06676fa811c7a8e5a7121f604d4aac959c359e4542bf0f53f5578"
+  }
+}

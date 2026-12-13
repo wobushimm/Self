@@ -1,0 +1,18 @@
+{
+  "originalEntry": "/assets/index-B75-1IhT.js",
+  "originalEntrySHA256": "a4a75ac5b65ae96e4440d7d8bedc537652cdf814a8a9eb9d1ceb5945e2194520",
+  "originalHTMLSHA256": "75aed3106555a857b6a21d7b049a03aaca5a609216412b21dd8a62772f3d633d",
+  "updatedEntry": "/assets/index-writing-42623053e362.js",
+  "writingFunction": "bE",
+  "writingRange": [
+    788115,
+    797791
+  ],
+  "unchangedPrefixSHA256": "9bb39a71b37bc73e8d1fea4d25562989c6e078e7cb065f3af2121acba7294a4b",
+  "unchangedSuffixSHA256": "8fcee99f9169f22f8f42765fc0459f4eef2b08ad74f5fc1e07e6cfcc87c3f012",
+  "unchangedHTMLTitle": "Edutoro 雅思 | 口语题库直练 · 高频题目参考 · 老师匹配与督学",
+  "originalCSSReferences": [
+    "/assets/index-CEo36Zkb.css"
+  ],
+  "existingCSSUnmodified": true
+}

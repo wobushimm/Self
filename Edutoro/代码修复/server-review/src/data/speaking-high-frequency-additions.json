@@ -1,0 +1,3044 @@
+[
+  {
+    "id": "hf-202609-12-1",
+    "title": "Public gardens and parks",
+    "question": "Did you like going to parks as a child?",
+    "zh": "你小时候喜欢去公园吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-12-2",
+    "title": "Public gardens and parks",
+    "question": "Do you still like going to parks now?",
+    "zh": "你现在还喜欢去公园吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-12-3",
+    "title": "Public gardens and parks",
+    "question": "Would you like to see more parks in your city?",
+    "zh": "你希望你的城市有更多公园吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-12-4",
+    "title": "Public gardens and parks",
+    "question": "Are there any parks you want to go to in the future?",
+    "zh": "未来有你想去的公园吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-12-5",
+    "title": "Public gardens and parks",
+    "question": "Would you prefer to play in a personal garden or public garden?",
+    "zh": "你更喜欢在私人花园还是公共花园里玩耍？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-12-6",
+    "title": "Public gardens and parks",
+    "question": "How are the parks today different from those you visited as a kid?",
+    "zh": "现在的公园和你小时候去的有什么不同？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-12-7",
+    "title": "Public gardens and parks",
+    "question": "What do you like to do when visiting a park?",
+    "zh": "你去公园时喜欢做什么？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-12-8",
+    "title": "Public gardens and parks",
+    "question": "Would you like to play in a public garden or park?",
+    "zh": "你想在公共花园或公园里玩耍吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-a7436f4c68e23e",
+    "title": "Tidiness",
+    "question": "Did you keep your room tidy as a child?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-16-1",
+    "title": "Tidiness",
+    "question": "Do you like to keep things tidy?",
+    "zh": "你喜欢保持东西整洁吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-16-3",
+    "title": "Tidiness",
+    "question": "How do you keep your work or study space tidy?",
+    "zh": "你如何保持工作或学习空间整洁？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-16-4",
+    "title": "Tidiness",
+    "question": "Do you think that it is necessary to be tidy?",
+    "zh": "你认为保持整洁是必要的吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-80d2f313088011",
+    "title": "Websites",
+    "question": "What have you learned from websites that help with your life or studies?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-17-1",
+    "title": "Websites",
+    "question": "What kinds of websites do you often visit?",
+    "zh": "你经常访问什么样的网站？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-17-2",
+    "title": "Websites",
+    "question": "What is your favourite website?",
+    "zh": "你最喜欢的网站是什么？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-17-3",
+    "title": "Websites",
+    "question": "Are there any changes to the websites you often visit?",
+    "zh": "你经常访问的网站有什么变化吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-17-4",
+    "title": "Websites",
+    "question": "What kinds of websites are popular in your country?",
+    "zh": "在你的国家，什么样的网站受欢迎？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-17-5",
+    "title": "Websites",
+    "question": "Do you prefer getting information from websites or books?",
+    "zh": "你更喜欢从网站还是书籍中获取信息？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-17-6",
+    "title": "Websites",
+    "question": "Would you like to have your own website?",
+    "zh": "你想拥有自己的网站吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-19-1",
+    "title": "Shopping",
+    "question": "Do you like shopping?",
+    "zh": "你喜欢购物吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-19-2",
+    "title": "Shopping",
+    "question": "How often do you go shopping?",
+    "zh": "你多久去购物一次?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-19-3",
+    "title": "Shopping",
+    "question": "Do you prefer online shopping or in-store shopping?",
+    "zh": "你更喜欢网购还是实体店购物?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-19-4",
+    "title": "Shopping",
+    "question": "Have you ever returned anything you bought online?",
+    "zh": "你曾经退过网购的商品吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-22-1",
+    "title": "Social Media",
+    "question": "Have you ever posted anything on social media?",
+    "zh": "你有没有在社交媒体上发过东西?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-22-2",
+    "title": "Social Media",
+    "question": "When did you start using social media?",
+    "zh": "你什么时候开始使用社交媒体的?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-22-3",
+    "title": "Social Media",
+    "question": "Do you think you spend too much time on social media?",
+    "zh": "你认为自己在社交媒体上花的时间太多了吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-22-4",
+    "title": "Social Media",
+    "question": "Do your friends use social media?",
+    "zh": "你的朋友们使用社交媒体吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-22-5",
+    "title": "Social Media",
+    "question": "What do people often do on social media?",
+    "zh": "人们通常在社交媒体上做什么?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-23-1",
+    "title": "Teachers",
+    "question": "Do you have a favorite teacher?",
+    "zh": "你有最喜欢的老师吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-23-2",
+    "title": "Teachers",
+    "question": "Do you want to be a teacher in the future?",
+    "zh": "你将来想成为一名老师吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-23-3",
+    "title": "Teachers",
+    "question": "Do you have a teacher from your past that you still remember?",
+    "zh": "你有没有一位至今仍然记得的过去的老师?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-23-4",
+    "title": "Teachers",
+    "question": "Are you still in touch with your primary school teachers?",
+    "zh": "你还和小学老师保持联系吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-23-5",
+    "title": "Teachers",
+    "question": "In what way has your favourite teacher helped you?",
+    "zh": "你最喜欢的老师在哪些方面帮助过你?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-23-6",
+    "title": "Teachers",
+    "question": "Do you like your primary school teachers more than your high school teachers?",
+    "zh": "你喜欢你的小学老师胜过高中老师吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-28-1",
+    "title": "Morning Time",
+    "question": "Do you like getting up early in the morning?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-28-2",
+    "title": "Morning Time",
+    "question": "What do you usually do in the morning?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-28-3",
+    "title": "Morning Time",
+    "question": "What did you do in the morning when you were little? Why?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-28-4",
+    "title": "Morning Time",
+    "question": "Are there any differences between what you do in the morning now and what you did in the past?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-28-5",
+    "title": "Morning Time",
+    "question": "Do you spend your mornings doing the same things on both weekends and weekdays? Why?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-7-1",
+    "title": "Singing",
+    "question": "Do you like singing? Why?",
+    "zh": "你喜欢唱歌吗？为什么？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-7-2",
+    "title": "Singing",
+    "question": "Have you ever learnt how to sing?",
+    "zh": "你曾经学过唱歌吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-7-3",
+    "title": "Singing",
+    "question": "Who do you want to sing for?",
+    "zh": "你想为谁唱歌？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-7-4",
+    "title": "Singing",
+    "question": "Do you think singing can bring happiness to people?",
+    "zh": "你认为唱歌能给人们带来快乐吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-7-5",
+    "title": "Singing",
+    "question": "Do you like listening to others singing?",
+    "zh": "你喜欢听别人唱歌吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-7-6",
+    "title": "Singing",
+    "question": "Have you ever taken a singing class?",
+    "zh": "你曾经上过唱歌课吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-8-1",
+    "title": "Clothing",
+    "question": "What kind of clothes do you like to wear?",
+    "zh": "你喜欢穿什么样的衣服？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-8-2",
+    "title": "Clothing",
+    "question": "Do you prefer to wear comfortable and casual clothes or smart clothes?",
+    "zh": "你喜欢穿舒适休闲的衣服还是正式的衣服？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-8-3",
+    "title": "Clothing",
+    "question": "Do you like wearing T-shirts?",
+    "zh": "你喜欢穿T恤吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-8-4",
+    "title": "Clothing",
+    "question": "Do you spend a lot of time choosing clothes?",
+    "zh": "你会花很多时间选衣服吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-8-5",
+    "title": "Clothing",
+    "question": "Do you wear different styles of clothes on weekdays and weekends?",
+    "zh": "你工作日和周末穿的衣服风格不同吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-8-6",
+    "title": "Clothing",
+    "question": "What colour clothes do you like?",
+    "zh": "你喜欢什么颜色的衣服？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-9-1",
+    "title": "Jokes & Comedies",
+    "question": "Are you good at telling jokes?",
+    "zh": "你擅长讲笑话吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-9-2",
+    "title": "Jokes & Comedies",
+    "question": "Do your friends like to tell jokes?",
+    "zh": "你的朋友们喜欢讲笑话吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-9-3",
+    "title": "Jokes & Comedies",
+    "question": "Do you like to watch comedies?",
+    "zh": "你喜欢看喜剧吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-9-4",
+    "title": "Jokes & Comedies",
+    "question": "Have you ever watched a live show?",
+    "zh": "你曾经看过现场表演吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-9-5",
+    "title": "Jokes & Comedies",
+    "question": "Are comedy shows popular in your country?",
+    "zh": "喜剧节目在你们国家受欢迎吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-10-1",
+    "title": "Headphones",
+    "question": "Do you use headphones?",
+    "zh": "你使用耳机吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-10-2",
+    "title": "Headphones",
+    "question": "What type of headphones do you use?",
+    "zh": "你使用什么类型的耳机？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-10-3",
+    "title": "Headphones",
+    "question": "When would you use headphones?",
+    "zh": "你什么时候会使用耳机？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-10-4",
+    "title": "Headphones",
+    "question": "In what conditions would you not use headphones?",
+    "zh": "在什么情况下你不会使用耳机？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-10-5",
+    "title": "Headphones",
+    "question": "Is wearing headphones comfortable?",
+    "zh": "戴耳机舒服吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-11-1",
+    "title": "Cars",
+    "question": "Did you enjoy traveling by car when you were a kid?",
+    "zh": "你小时候喜欢坐车旅行吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-11-2",
+    "title": "Cars",
+    "question": "What types of cars do you like?",
+    "zh": "你喜欢什么类型的车？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-11-3",
+    "title": "Cars",
+    "question": "Do you prefer to be a driver or a passenger?",
+    "zh": "你更喜欢当司机还是乘客？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-11-4",
+    "title": "Cars",
+    "question": "What do you usually do when there is a traffic jam?",
+    "zh": "堵车的时候你通常会做什么？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-11-5",
+    "title": "Cars",
+    "question": "Do you think car colours are important?",
+    "zh": "你认为汽车颜色重要吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-11-6",
+    "title": "Cars",
+    "question": "Will you buy an expensive car in the future?",
+    "zh": "你未来会买昂贵的车吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-13-1",
+    "title": "Science",
+    "question": "Do you like science?",
+    "zh": "你喜欢科学吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-13-2",
+    "title": "Science",
+    "question": "When did you start to learn about science?",
+    "zh": "你什么时候开始学习科学的？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-13-3",
+    "title": "Science",
+    "question": "Which science subject is interesting to you?",
+    "zh": "你对哪门科学学科感兴趣？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-13-4",
+    "title": "Science",
+    "question": "What kinds of interesting things have you done with science?",
+    "zh": "你用科学做过什么有趣的事情？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-13-5",
+    "title": "Science",
+    "question": "Do you like watching science TV programs?",
+    "zh": "你喜欢看科学类电视节目吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-13-6",
+    "title": "Science",
+    "question": "Do Chinese people often visit science museums?",
+    "zh": "中国人经常去科学博物馆吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-14-1",
+    "title": "Outer space and stars",
+    "question": "Have you ever learnt about outer space and stars?",
+    "zh": "你曾经学习过关于外太空和恒星的知识吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-14-2",
+    "title": "Outer space and stars",
+    "question": "Do you like science fiction movies? Why?",
+    "zh": "你喜欢科幻电影吗？为什么？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-14-3",
+    "title": "Outer space and stars",
+    "question": "Do you want to know more about outer space?",
+    "zh": "你想了解更多关于外太空的知识吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-14-4",
+    "title": "Outer space and stars",
+    "question": "Do you want to go into outer space in the future?",
+    "zh": "你未来想去外太空吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-15-1",
+    "title": "Mirrors",
+    "question": "Do you like looking at yourself in the mirror? How often?",
+    "zh": "你喜欢照镜子吗？多久照一次？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-15-2",
+    "title": "Mirrors",
+    "question": "Have you ever bought mirrors?",
+    "zh": "你曾经买过镜子吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-15-3",
+    "title": "Mirrors",
+    "question": "Do you usually take a mirror with you?",
+    "zh": "你通常会随身携带镜子吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-15-4",
+    "title": "Mirrors",
+    "question": "Would you use mirrors to decorate your room?",
+    "zh": "你会用镜子来装饰你的房间吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-18-1",
+    "title": "Watch",
+    "question": "Do you wear a watch?",
+    "zh": "你戴手表吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-18-2",
+    "title": "Watch",
+    "question": "Have you ever got a watch as a gift?",
+    "zh": "你曾经收到过手表作为礼物吗？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-18-3",
+    "title": "Watch",
+    "question": "Why do some people wear expensive watches?",
+    "zh": "为什么有些人戴昂贵的手表？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-18-4",
+    "title": "Watch",
+    "question": "Do you think it is important to wear a watch? Why?",
+    "zh": "你认为戴手表重要吗？为什么？",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-20-1",
+    "title": "Music",
+    "question": "Do you prefer sad or happy music?",
+    "zh": "你更喜欢悲伤的音乐还是欢快的音乐?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-20-2",
+    "title": "Music",
+    "question": "Does happy music make you feel more excited?",
+    "zh": "欢快的音乐会让你感到更兴奋吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-20-3",
+    "title": "Music",
+    "question": "Have you taken any music classes?",
+    "zh": "你上过音乐课吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-20-4",
+    "title": "Music",
+    "question": "Do you listen to music while doing other things?",
+    "zh": "你会在做其他事情的时候听音乐吗?",
+    "part": 1,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-0b0de4a2696938",
+    "title": "去过的无聊地方",
+    "question": "Describe a boring place",
+    "zh": "去过的无聊地方",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-6c82fa062ebd43",
+    "title": "推荐旅行过的地方",
+    "question": "Describe a place you have travelled to that you would like to recommend to\nothers",
+    "zh": "推荐旅行过的地方",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-727be9d1f9d0c5",
+    "title": "名人出演的广告",
+    "question": "Describe an advertisement with a famous person in it",
+    "zh": "名人出演的广告",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-230977c92c7bd7",
+    "title": "遇到的科技问题",
+    "question": "Describe a challenging technological problem you faced",
+    "zh": "遇到的科技问题",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e9ddadec96d1d9",
+    "title": "发小",
+    "question": "Describe a friend from your childhood",
+    "zh": "发小",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b433b7f8c7773c",
+    "title": "想颁布的新法律",
+    "question": "Describe a new law you would like to introduce in your country",
+    "zh": "想颁布的新法律",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-5db8c83afa1546",
+    "title": "保护环境的法律",
+    "question": "Describe a law on environmental protection",
+    "zh": "保护环境的法律",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-24df933469971f",
+    "title": "想要颁布的环保法律",
+    "question": "Describe an environmental law you would like your country to introduce",
+    "zh": "想要颁布的环保法律",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-2e0a87373feef4",
+    "title": "喜欢的现场体育赛事",
+    "question": "Describe a live sports event you watched and liked",
+    "zh": "喜欢的现场体育赛事",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-72a95f038c1eed",
+    "title": "喜欢在家/花园种菜的人",
+    "question": "Describe a person who loves to grow plants (e.g. vegetables, flowers) at home or in\nthe garden",
+    "zh": "喜欢在家/花园种菜的人",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1197b1a736b4d4",
+    "title": "近期改变的计划",
+    "question": "Describe a plan that you had to change recently",
+    "zh": "近期改变的计划",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e1f74b42131c1a",
+    "title": "重要决定",
+    "question": "Describe an important decision that you made",
+    "zh": "重要决定",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1120462a81cbc0",
+    "title": "长久目标/抱负",
+    "question": "Describe a long-term goal/ambition you would like to achieve",
+    "zh": "长久目标/抱负",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-bdea518cc91095",
+    "title": "有趣视频",
+    "question": "Describe an interesting video",
+    "zh": "有趣视频",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-9c9c37f6d29654",
+    "title": "很久没收到回复的信息",
+    "question": "Describe a time when you sent a message or an email to someone but received no\nreply for a long time",
+    "zh": "很久没收到回复的信息",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-45b3caeb68d692",
+    "title": "特别场合的食物",
+    "question": "Describe a food that people eat on special occasions/events",
+    "zh": "特别场合的食物",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-07b110df56c452",
+    "title": "包含动物的故事或书",
+    "question": "Describe a story/book with animals in it",
+    "zh": "包含动物的故事或书",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-12fee52ca9b8a1",
+    "title": "早起经历",
+    "question": "Describe a time when you got up early",
+    "zh": "早起经历",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-90d742add29986",
+    "title": "喜欢或不喜欢的高建筑",
+    "question": "Describe a tall building you like or dislike",
+    "zh": "喜欢或不喜欢的高建筑",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-02da92418ff55b",
+    "title": "改变重要想法",
+    "question": "Describe a time when you changed an important opinion of yours",
+    "zh": "改变重要想法",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4947f89e3578f7",
+    "title": "近期改变",
+    "question": "Describe a change that you made recently",
+    "zh": "近期改变",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-0e363c134088a2",
+    "title": "想从事医疗行业的人",
+    "question": "Describe a person you know who would like to choose a career in the medical field\n(e.g. a doctor, a nurse)",
+    "zh": "想从事医疗行业的人",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-cb3e0c7a54465f",
+    "title": "拥有成功商业的人",
+    "question": "Describe a person you know who has a successful business",
+    "zh": "拥有成功商业的人",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-a18d5f135cf0f8",
+    "title": "在团队中工作",
+    "question": "Describe a time when you worked in a group",
+    "zh": "在团队中工作",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-c9746d61cf700e",
+    "title": "擅长学习和说语言的人",
+    "question": "Describe a person who is good at learning and speaking new languages",
+    "zh": "擅长学习和说语言的人",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-62cf7ba81c76e3",
+    "title": "喜欢拜访但不想住的家",
+    "question": "Describe a home that you like to visit but do not want to live in",
+    "zh": "喜欢拜访但不想住的家",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-23171d4f53032b",
+    "title": "当地新闻",
+    "question": "Describe a piece of local news that people are interested in",
+    "zh": "当地新闻",
+    "part": 2,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-7664c5cd568dce",
+    "title": "去过的无聊地方",
+    "question": "Why do most children think education is boring?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-47213494f041eb",
+    "title": "去过的无聊地方",
+    "question": "Why aren’t young people willing to listen to the experiences of older people?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-caf52e5fbc302e",
+    "title": "去过的无聊地方",
+    "question": "What can people do when they feel bored?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-f860b75523b616",
+    "title": "去过的无聊地方",
+    "question": "Why are some teachers’ classes boring? Are there any solutions?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-064d30d17f5242",
+    "title": "去过的无聊地方",
+    "question": "Why do some young people feel bored when talking with old people?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-5b6bf8ae0fe4d9",
+    "title": "去过的无聊地方",
+    "question": "Do most people think news about celebrities is boring?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-15e51d3826a69f",
+    "title": "推荐旅行过的地方",
+    "question": "Where do people in your country often go for holidays?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-76f74e8e6a9ef0",
+    "title": "推荐旅行过的地方",
+    "question": "What is the ideal length for a holiday?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-bba2083449fa7a",
+    "title": "推荐旅行过的地方",
+    "question": "How do people usually plan holidays?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b61ebd8ff2b509",
+    "title": "推荐旅行过的地方",
+    "question": "Is it important to plan a holiday ahead?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4ef30a9fcf6dfb",
+    "title": "推荐旅行过的地方",
+    "question": "Why do many countries try to attract people to visit?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-0d79ccfb28c958",
+    "title": "推荐旅行过的地方",
+    "question": "How do people decide when to travel?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4b547ca91166f7",
+    "title": "名人出演的广告",
+    "question": "What are the advantages and disadvantages of advertisements?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-f5a773bf3e65c7",
+    "title": "名人出演的广告",
+    "question": "Why are many advertisements endorsed by celebrities? How useful are they?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e23745cec36c05",
+    "title": "名人出演的广告",
+    "question": "What is the most important factor in an advertisement?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-551cfdec78edb0",
+    "title": "名人出演的广告",
+    "question": "Why are some advertisements boring?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e2d8c6ed07c9bd",
+    "title": "名人出演的广告",
+    "question": "Is advertising important for a company? Why?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-652da7c878d359",
+    "title": "名人出演的广告",
+    "question": "Which is more effective, online advertising or offline advertising?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-c75c3cecbfff56",
+    "title": "遇到的科技问题",
+    "question": "What are the advantages and disadvantages of AI?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-c1c41640b05ec9",
+    "title": "遇到的科技问题",
+    "question": "Do you think people today should learn about AI technology?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-3bfc49005bcb4d",
+    "title": "遇到的科技问题",
+    "question": "Should children learn to use AI?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-7b0b1e548fda12",
+    "title": "遇到的科技问题",
+    "question": "How can AI help in our lives?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-dab40529a4999e",
+    "title": "遇到的科技问题",
+    "question": "Do you think students are overly reliant on AI?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-71a90cfcbeb9c4",
+    "title": "遇到的科技问题",
+    "question": "What can teachers do to stop students from relying too much on AI?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-dc789d88efb1fa",
+    "title": "发小",
+    "question": "Do you still keep in touch with your friends from childhood? Why or why not?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-2cadd3d91a5213",
+    "title": "发小",
+    "question": "How important is childhood friendship to children?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1fa5e62b143d84",
+    "title": "发小",
+    "question": "What do you think of communicating via social media?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-0b2f004137b0e9",
+    "title": "发小",
+    "question": "Do you think online communication through social media will replace face-to-face communication?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-5dcd2e3faceda6",
+    "title": "发小",
+    "question": "What's the difference between having younger friends and older friends?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-22df57c16b1522",
+    "title": "发小",
+    "question": "Has technology changed people's friendships? How?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-8b3c3f6c3cd5d0",
+    "title": "想颁布的新法律",
+    "question": "What rules should students follow at school?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b0f2bbef252328",
+    "title": "想颁布的新法律",
+    "question": "Do people in your country usually obey the law?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-7731efa93b1d32",
+    "title": "想颁布的新法律",
+    "question": "What kinds of behavior are considered as good behavior?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-214d9383a18a42",
+    "title": "想颁布的新法律",
+    "question": "Do you think children can learn about the law outside of school?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-5bb66e3ba442f0",
+    "title": "想颁布的新法律",
+    "question": "What are the benefits for people to obey rules?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-bdbb39034fd098",
+    "title": "想颁布的新法律",
+    "question": "How can parents teach children to obey rules?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e3ca02731f0704",
+    "title": "想要颁布的环保法律",
+    "question": "What kinds of rules do schools in China have?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-301005f83349c2",
+    "title": "保护环境的法律",
+    "question": "Do you think school rules are important?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-49e972faa59b2d",
+    "title": "保护环境的法律",
+    "question": "Are children unhappy with the school rules?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-df80e531c8b23d",
+    "title": "保护环境的法律",
+    "question": "How can parents and teachers help children understand and follow rules?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-75dabfee273b7f",
+    "title": "保护环境的法律",
+    "question": "What are the rules people should obey at work?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-079f101c18e5a7",
+    "title": "保护环境的法律",
+    "question": "What is the purpose of punishment?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-8b423c5ba0f9c0",
+    "title": "想要颁布的环保法律",
+    "question": "How does technology affect the law?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-63d1df330c3110",
+    "title": "想要颁布的环保法律",
+    "question": "Will there be a law that is universally accepted?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-26fa0841e645cb",
+    "title": "想要颁布的环保法律",
+    "question": "What environmental laws does your country already have?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-9a6702f64caff0",
+    "title": "喜欢的现场体育赛事",
+    "question": "Why do some people like to watch sports events?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-a05f7c8c9a7660",
+    "title": "喜欢的现场体育赛事",
+    "question": "Where do people normally watch sports events?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-7e5f14991a7592",
+    "title": "喜欢的现场体育赛事",
+    "question": "What are the advantages of watching sports events online?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-5ef0f26c1f43da",
+    "title": "喜欢的现场体育赛事",
+    "question": "What sports matches are suitable for children to attend?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b15e0fda7f9fd7",
+    "title": "喜欢的现场体育赛事",
+    "question": "Why do some people spend a lot going to other countries to watch sports events?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1e5bc8912617cc",
+    "title": "喜欢的现场体育赛事",
+    "question": "What sports games are popular in your country?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-9d161a88967b40",
+    "title": "喜欢在家/花园种菜的人",
+    "question": "What are the advantages of growing vegetables or flowers at home?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-91f3ddea059007",
+    "title": "喜欢在家/花园种菜的人",
+    "question": "Do many people grow vegetables or flowers at home in your country?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4dc88ea73e668a",
+    "title": "喜欢在家/花园种菜的人",
+    "question": "Is it easy to grow plants at home?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b878f8c66a8316",
+    "title": "喜欢在家/花园种菜的人",
+    "question": "Why do some people like to grow plants?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-90788696f897c3",
+    "title": "喜欢在家/花园种菜的人",
+    "question": "Why do some people prefer to grow their own fruits and vegetables instead of buying them from the market?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-6b5a7a0be2e334",
+    "title": "喜欢在家/花园种菜的人",
+    "question": "Do you think students should learn to grow plant?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-a2c11fddac53ee",
+    "title": "近期改变的计划",
+    "question": "Do people often change their plans?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-8365ad8d366eb8",
+    "title": "近期改变的计划",
+    "question": "Would you tell others if you change your plan?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-126171a7673b51",
+    "title": "近期改变的计划",
+    "question": "Why do you think parents still make plans for their children nowadays?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-c252c195e1e825",
+    "title": "近期改变的计划",
+    "question": "How does technology help people make plans?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-9c379c3a3395dc",
+    "title": "近期改变的计划",
+    "question": "What kind of plans do people often make?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b3f9b9766ea5fa",
+    "title": "近期改变的计划",
+    "question": "Do you think people like the process of making plans more, or the moment of carrying them out?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-a090ceeb6880d2",
+    "title": "重要决定",
+    "question": "Do you think children sometimes have to make important decisions?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-2a496d923c9984",
+    "title": "重要决定",
+    "question": "What important decisions do teenagers need to make after graduation?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4ce819ff3a1d46",
+    "title": "重要决定",
+    "question": "Who can children turn to for help when making a decision?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-baab128bf2d935",
+    "title": "重要决定",
+    "question": "Do you think advertisements can influence our decisions when shopping?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-30e6ad5243f252",
+    "title": "重要决定",
+    "question": "Do you think the influence of advertising is good?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-d252e3ed94b1ea",
+    "title": "重要决定",
+    "question": "How do people usually make important decisions?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-79619124c600ea",
+    "title": "长久目标/抱负",
+    "question": "Why should children have ambitions?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-01326cbc523215",
+    "title": "长久目标/抱负",
+    "question": "What do you think of people going after high positions?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b098145635ae41",
+    "title": "长久目标/抱负",
+    "question": "Why are some young people keen on being fans of superstars?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-a14ac9c7c272ea",
+    "title": "长久目标/抱负",
+    "question": "Is it good for a person to be ambitious?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-01ee04a18961c6",
+    "title": "长久目标/抱负",
+    "question": "Do you think it is necessary to be ambitious when working in a team in a company?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-cb253449c6cb1c",
+    "title": "长久目标/抱负",
+    "question": "Should parents support their children in pursuing their ambitions?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-70aea4b245cedd",
+    "title": "有趣视频",
+    "question": "What kind of videos do people in your country like to watch?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b02df0fdd5c9cc",
+    "title": "有趣视频",
+    "question": "Which is more helpful, watching videos or reading books?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1dafd6232983ee",
+    "title": "有趣视频",
+    "question": "What skills can people learn from watching videos?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-58ccbf791685ed",
+    "title": "有趣视频",
+    "question": "Are there any differences between the videos that young people and old people like to watch?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-ee214c7e198cfb",
+    "title": "有趣视频",
+    "question": "Are there any differences between the videos that young men and young women like to watch?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-9bf59a750ce7e7",
+    "title": "有趣视频",
+    "question": "What makes a video go viral online?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-d87daf5d2f6f7c",
+    "title": "很久没收到回复的信息",
+    "question": "In what situations do people spend a long time responding to others’ messages?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e598492565a6ce",
+    "title": "很久没收到回复的信息",
+    "question": "In what situations do people not respond to messages at all?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-baf31629d0fd3e",
+    "title": "很久没收到回复的信息",
+    "question": "What would you do if you did not receive a reply after sending out a message?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-44a48acafc98d2",
+    "title": "很久没收到回复的信息",
+    "question": "Why do some people prefer sending a message instead of making a call?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-3b579908b23314",
+    "title": "很久没收到回复的信息",
+    "question": "How do you show your respect in your messages?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-0301dd724037c0",
+    "title": "很久没收到回复的信息",
+    "question": "Why do some people feel angry when others don’t reply to their message?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-940277dac733f3",
+    "title": "特别场合的食物",
+    "question": "Why are there special foods on special occasions or events?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-364cfc86fd06a5",
+    "title": "特别场合的食物",
+    "question": "What are the differences between everyday food and festival food?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-43bd75ba597d94",
+    "title": "特别场合的食物",
+    "question": "Are there any differences between the food people eat today and the food people ate in the past?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-26e7f9119bd68f",
+    "title": "特别场合的食物",
+    "question": "Do people today prefer eating at home or in a restaurant?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-573eee6c9bed8e",
+    "title": "包含动物的故事或书",
+    "question": "Should schools teach children about animals?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1a0981c2b205cf",
+    "title": "包含动物的故事或书",
+    "question": "Some people think pets should not be kept in cities. What do you think?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-03c48e914d36f6",
+    "title": "包含动物的故事或书",
+    "question": "Many people regard pets as members of their family. What do you think?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-dfb10fc74312e3",
+    "title": "包含动物的故事或书",
+    "question": "Do many people keep pets in your country?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-53d2c02980949c",
+    "title": "包含动物的故事或书",
+    "question": "What are the advantages of keeping a pet?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-3dbe27843147b7",
+    "title": "包含动物的故事或书",
+    "question": "Why do people always tell children stories with animals?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-657704669b53aa",
+    "title": "早起经历",
+    "question": "Do you know anyone who likes to get up early?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b34308a1001e73",
+    "title": "早起经历",
+    "question": "Why do people get up early?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-8906dbcc0030ff",
+    "title": "早起经历",
+    "question": "What kinds of occasions need people to arrive early?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-841c07378b74db",
+    "title": "早起经历",
+    "question": "Why do some people like to stay up late?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-493153f4190d7e",
+    "title": "早起经历",
+    "question": "Is it good to arrive early in any situation?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-d81d0698c78ecf",
+    "title": "早起经历",
+    "question": "What kind of people like getting up early?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b6648069f834d3",
+    "title": "喜欢或不喜欢的高建筑",
+    "question": "Are there many tall buildings in your country?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-fa24c692c4abc0",
+    "title": "喜欢或不喜欢的高建筑",
+    "question": "What are the differences between those tall buildings in your country?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-2c7f9a537954a6",
+    "title": "喜欢或不喜欢的高建筑",
+    "question": "Why are different places laid out and designed differently?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-6504dc23ead45c",
+    "title": "喜欢或不喜欢的高建筑",
+    "question": "What are the advantages of living in tall buildings?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-bdd271a85ae38f",
+    "title": "喜欢或不喜欢的高建筑",
+    "question": "Why do some people like to remodel and decorate their homes themselves?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-42f4b2318af9e1",
+    "title": "喜欢或不喜欢的高建筑",
+    "question": "What kind of interior design style do most people like?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-7c3c1013810ea8",
+    "title": "改变重要想法",
+    "question": "When do most children begin to have their own opinions?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-00df683a1a5639",
+    "title": "改变重要想法",
+    "question": "Whose opinions are more important to children, their parents' or teachers'?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-3b400d65ef3779",
+    "title": "改变重要想法",
+    "question": "Do children communicate more with teachers or with parents?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-28313603958edb",
+    "title": "改变重要想法",
+    "question": "Who do young people like to share opinions with?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-c1e779b6f511d2",
+    "title": "近期改变",
+    "question": "Do you think it is good to change one’s daily routine?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-2cfe65c73f961b",
+    "title": "近期改变",
+    "question": "Do you think it is good to change jobs?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b6733ca06afd6b",
+    "title": "近期改变",
+    "question": "Is it good for people to get a job promotion?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-00de69d0cf0f0f",
+    "title": "近期改变",
+    "question": "Do people often make plans around their regular routines?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-867f951b2d7e82",
+    "title": "近期改变",
+    "question": "Who tend to change their daily routine more, young people or old people?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-c3a0eb43af2282",
+    "title": "想从事医疗行业的人",
+    "question": "Do you think being a doctor is easy or difficult?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-c1cedce2f84f20",
+    "title": "想从事医疗行业的人",
+    "question": "Do you think learning biology is interesting for children?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e72af8a6a4c7d0",
+    "title": "想从事医疗行业的人",
+    "question": "Why do some children want to become doctors?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1944c59e407a75",
+    "title": "想从事医疗行业的人",
+    "question": "Do you think governments should put a large amount of money into medical research?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-281ef1f263b46d",
+    "title": "想从事医疗行业的人",
+    "question": "Why is some doctors’ pay high and others’ low?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-f8ddbefd9d8b96",
+    "title": "想从事医疗行业的人",
+    "question": "Do you think doctors should be paid more?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-aa6e6daeafefe9",
+    "title": "拥有成功商业的人",
+    "question": "Why do some people start their own business?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-2dfe8ec928f8d5",
+    "title": "拥有成功商业的人",
+    "question": "Should governments provide financial support to start-ups?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-cd6a26c49bbffc",
+    "title": "拥有成功商业的人",
+    "question": "Do most people prefer shopping at big stores or small stores?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-15b37324303e56",
+    "title": "拥有成功商业的人",
+    "question": "What makes a business successful?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-f93ca3201c9410",
+    "title": "拥有成功商业的人",
+    "question": "What makes a business fail?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-49d3ac031af175",
+    "title": "拥有成功商业的人",
+    "question": "Is it easy to set up a new business in your country?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e5a37892a01c83",
+    "title": "在团队中工作",
+    "question": "Why do some people prefer to work by themselves?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-8792ee2422d8d4",
+    "title": "在团队中工作",
+    "question": "What should a leader do to make team members want to follow him or her?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1da3fa18f68392",
+    "title": "在团队中工作",
+    "question": "Should students learn to do group work?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-fa06ccf6087e9a",
+    "title": "在团队中工作",
+    "question": "What group tasks are there in schools?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-3b03f55772f89b",
+    "title": "在团队中工作",
+    "question": "What advantages are there for students experiencing teamwork at school?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-74f47bdebe9a07",
+    "title": "在团队中工作",
+    "question": "How can you tell if a person is a good leader?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-213b57dae27446",
+    "title": "擅长学习和说语言的人",
+    "question": "Are there many people who can speak foreign languages in your country?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-22ee025db35666",
+    "title": "擅长学习和说语言的人",
+    "question": "Does speaking other languages help at work?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4f78e44d8ba0dd",
+    "title": "擅长学习和说语言的人",
+    "question": "Do people learn any languages other than English?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-7646ff5869085e",
+    "title": "擅长学习和说语言的人",
+    "question": "Why is it easier for children to learn new things than for adults?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4b45b40b2a12cb",
+    "title": "擅长学习和说语言的人",
+    "question": "How do people learn new things?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e3a35f55fe6fa3",
+    "title": "擅长学习和说语言的人",
+    "question": "What is the most important thing for learning a language well?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-0435b34b84b251",
+    "title": "喜欢拜访但不想住的家",
+    "question": "Do Chinese people like to visit others’ homes?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-d44025bfe6d1ab",
+    "title": "喜欢拜访但不想住的家",
+    "question": "What do Chinese people do when they visit others?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-3b2fdacb15aed5",
+    "title": "喜欢拜访但不想住的家",
+    "question": "What kind of place do people in your country like to live in?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-d393f2cbb91c3e",
+    "title": "喜欢拜访但不想住的家",
+    "question": "What's the difference between homes in cities and those in the countryside?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-57afcf7a922d3f",
+    "title": "喜欢拜访但不想住的家",
+    "question": "What kind of gifts do people usually bring when they visit others?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-061bfda561a8a8",
+    "title": "喜欢拜访但不想住的家",
+    "question": "How often do you visit your relatives or friends?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-4a5ea3875ac81d",
+    "title": "当地新闻",
+    "question": "Do people read the newspaper where you live?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-842c82e281500d",
+    "title": "当地新闻",
+    "question": "Do people prefer local or international news?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-b6c85b945aa28b",
+    "title": "当地新闻",
+    "question": "Do you think it's important to have a national identity?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-ea4cd65ceb7664",
+    "title": "当地新闻",
+    "question": "How can people develop their national identity?",
+    "zh": "",
+    "part": 3,
+    "sourceStatus": "retained",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e22321bcf53ed7",
+    "title": "Work or Studies",
+    "question": "What are the benefits of being your age?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1416c106019cb8",
+    "title": "Work or Studies",
+    "question": "Do you want to change your major?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-0488d31bde6134",
+    "title": "Work or Studies",
+    "question": "What changes would you like to see in your school?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-df1dd10adba04f",
+    "title": "Work or Studies",
+    "question": "Why did you choose to do that type of work (or that job)?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-751715e0b421a4",
+    "title": "Work or Studies",
+    "question": "What requirements did you need to meet to get your current job?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e9045339da590f",
+    "title": "Work or Studies",
+    "question": "What do you think is the most important at the moment?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-db5afaa19b97f6",
+    "title": "Work or Studies",
+    "question": "Do you miss being a student?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-e298fbfc6e623e",
+    "title": "Work or Studies",
+    "question": "Who helps you the most? And how?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-1",
+    "title": "Work or Studies",
+    "question": "What subjects are you studying?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-2",
+    "title": "Work or Studies",
+    "question": "Do you like your subject?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-3",
+    "title": "Work or Studies",
+    "question": "Why did you choose to study that subject?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-4",
+    "title": "Work or Studies",
+    "question": "Do you think that your subject is popular in your country?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-5",
+    "title": "Work or Studies",
+    "question": "Do you have any plans for your studies in the next five years?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-6",
+    "title": "Work or Studies",
+    "question": "Do you prefer to study in the mornings or in the afternoons?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-7",
+    "title": "Work or Studies",
+    "question": "How much time do you spend on your studies each week?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-8",
+    "title": "Work or Studies",
+    "question": "Are you looking forward to working?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-9",
+    "title": "Work or Studies",
+    "question": "What technology do you use when you study?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-10",
+    "title": "Work or Studies",
+    "question": "What work do you do?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-12",
+    "title": "Work or Studies",
+    "question": "Do you like your job?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-13",
+    "title": "Work or Studies",
+    "question": "Do you have any plans for your work in the next five years?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-14",
+    "title": "Work or Studies",
+    "question": "Do you want to change to another job?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-38-15",
+    "title": "Work or Studies",
+    "question": "What technology do you use at work?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-153eea9cee7f75",
+    "title": "Home / Accommodation",
+    "question": "Please describe the room you live in. What part of your home do you like the most?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-02703bf8e5ab56",
+    "title": "Home / Accommodation",
+    "question": "What’s the difference between where you are living now and where you have lived in the past?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-3efc70486e2aa3",
+    "title": "Home / Accommodation",
+    "question": "What makes you feel pleasant in your home？",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-371b670643ae5c",
+    "title": "Home / Accommodation",
+    "question": "Do you think it is important to live in a comfortable environment？",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-9c012d0fce7cb5",
+    "title": "Home / Accommodation",
+    "question": "What do you usually do in your apartment?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-6006108fe3dd66",
+    "title": "Home / Accommodation",
+    "question": "What kinds of accommodation do you live in?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-1",
+    "title": "Home / Accommodation",
+    "question": "What kind of house or apartment do you want to live in in the future?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-2",
+    "title": "Home / Accommodation",
+    "question": "Are the transport facilities to your home very good?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-3",
+    "title": "Home / Accommodation",
+    "question": "Do you prefer living in a house or an apartment?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-6",
+    "title": "Home / Accommodation",
+    "question": "How long have you lived there?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-7",
+    "title": "Home / Accommodation",
+    "question": "Do you plan to live there for a long time?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-8",
+    "title": "Home / Accommodation",
+    "question": "Can you describe the place where you live?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-9",
+    "title": "Home / Accommodation",
+    "question": "What room does your family spend most of the time in?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-10",
+    "title": "Home / Accommodation",
+    "question": "What's your favourite room in your apartment or house?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-11",
+    "title": "Home / Accommodation",
+    "question": "Do you live in an apartment or a house?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-39-12",
+    "title": "Home / Accommodation",
+    "question": "Who do you live with?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-8f74ddcd7b4186",
+    "title": "Hometown",
+    "question": "Please describe your hometown a little. How long have you been living there?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-ebd1caab665eee",
+    "title": "Hometown",
+    "question": "Do you like living there?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-a55aa0d16afb95",
+    "title": "Hometown",
+    "question": "Is there anything you dislike about it?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-00ddd4fdda16d9",
+    "title": "Hometown",
+    "question": "Have you learned anything about the history of your hometown?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-202609-1e3125ff702870",
+    "title": "Hometown",
+    "question": "Did you learn about the culture of your hometown in your childhood?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-1",
+    "title": "Hometown",
+    "question": "Where is your hometown?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-2",
+    "title": "Hometown",
+    "question": "Is that a big city or a small place?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-5",
+    "title": "Hometown",
+    "question": "Do you think you will continue living there for a long time?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-6",
+    "title": "Hometown",
+    "question": "Do you like your hometown?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-7",
+    "title": "Hometown",
+    "question": "What do you like most about your hometown?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-8",
+    "title": "Hometown",
+    "question": "What's your hometown famous for?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-9",
+    "title": "Hometown",
+    "question": "Did you learn about the history of your hometown at school?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-10",
+    "title": "Hometown",
+    "question": "Are there many young people in your hometown?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-40-11",
+    "title": "Hometown",
+    "question": "Is your hometown a good place for young people to pursue their careers?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-41-1",
+    "title": "The Area You Live In",
+    "question": "Do you like the area that you live in?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-41-2",
+    "title": "The Area You Live In",
+    "question": "Where do you like to go in that area?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-41-3",
+    "title": "The Area You Live In",
+    "question": "Do you know any famous people in your area?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-41-4",
+    "title": "The Area You Live In",
+    "question": "What are some changes in the area recently?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-41-5",
+    "title": "The Area You Live In",
+    "question": "Do you know any of your neighbors?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-41-6",
+    "title": "The Area You Live In",
+    "question": "Are the people in your neighborhood nice and friendly?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-41-7",
+    "title": "The Area You Live In",
+    "question": "Do you live in a noisy or a quiet area?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-1",
+    "title": "The City You Live In",
+    "question": "What city do you live in?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-2",
+    "title": "The City You Live In",
+    "question": "Do you like this city? Why?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-3",
+    "title": "The City You Live In",
+    "question": "How long have you lived in this city?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-4",
+    "title": "The City You Live In",
+    "question": "Are there big changes in this city?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-5",
+    "title": "The City You Live In",
+    "question": "Is this city your permanent residence?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-6",
+    "title": "The City You Live In",
+    "question": "Are there people of different ages living in this city?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-7",
+    "title": "The City You Live In",
+    "question": "Are the people friendly in the city?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-8",
+    "title": "The City You Live In",
+    "question": "Is the city friendly to children and old people?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-9",
+    "title": "The City You Live In",
+    "question": "Do you often see your neighbors?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-10",
+    "title": "The City You Live In",
+    "question": "What's the weather like where you live?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  },
+  {
+    "id": "hf-202609-42-11",
+    "title": "The City You Live In",
+    "question": "Would you recommend your city to others?",
+    "zh": "",
+    "part": 1,
+    "sourceStatus": "evergreen",
+    "season": "2026-09-12"
+  }
+]

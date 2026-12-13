@@ -1,0 +1,13 @@
+{
+  "url": "/assets/recalls-data-d107b55486ab.js",
+  "entryPath": "/assets/index-nov03-1bd91ba5fa48.js",
+  "entryBefore": "92e8466a6dae5e053d8d172ded206b22e3014bc30cde9368c3fefa23a67312f4",
+  "entryAfter": "e4837e332f82c31b1d1358e7425bd79ce2ec195aaea6755c8de810505dee230a",
+  "moduleHash": "d107b55486ab3d793e16d035204245dcba0e498a99e8c0ec202ab2f8d3a69884",
+  "oldCount": 255,
+  "newCount": 455,
+  "counts": {
+    "speaking": 216,
+    "computer": 189
+  }
+}

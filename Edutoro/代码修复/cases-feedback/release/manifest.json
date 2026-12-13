@@ -1,0 +1,281 @@
+{
+  "version": "87b7b3c622e0",
+  "baseEntry": "/assets/index-recalls-7cc1d82a3d95.js",
+  "entry": "/assets/index-feedback-87b7b3c622e0.js",
+  "originalCasesPreserved": true,
+  "archiveCount": 10,
+  "feedbackCount": 37,
+  "teacherExchangeCount": 10,
+  "excluded": "Duplicated student feedback crops removed",
+  "baseHash": "48c9d62e813cf98a1e5e292485f77482fac39ec56e95459f61c4da7402a267d2",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "before": "ca0ff1a4e7c91e47469b41a0442d85458250f3026c5fadea6bbffdf385daedd2",
+      "after": "f5a84b3d4223f90f95e2cb8bf292c3e8f450ec480b59db82d724b2c705b42056"
+    },
+    {
+      "path": "dist/assets/index-feedback-87b7b3c622e0.js",
+      "before": null,
+      "after": "632e36407720fd4c93afc273478f7d0efe546ce5a38ec6bcad9964c7d3bc6422"
+    },
+    {
+      "path": "dist/iris-support-qr.png",
+      "before": null,
+      "after": "9760129c5033c0746adb38a8801792de02975118e42bc765e1542173aa49013d"
+    },
+    {
+      "path": "dist/assets/feedback-87b7b3c622e0/feedback.js",
+      "before": null,
+      "after": "d496c48b8acdad5ecc95872966fe7d493cd66cf186dda03cb86189f88a93a3f3"
+    },
+    {
+      "path": "dist/assets/feedback-87b7b3c622e0/feedback.css",
+      "before": null,
+      "after": "b918ea3fa4306fc7cf5d71e5cbd4f0a9db754238e3bca84c146af90738076176"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-658.webp",
+      "before": null,
+      "after": "7cea2fe0325339e446e2f43b582074538d1faee388ac8655d8984a1fad999c01"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-619.webp",
+      "before": null,
+      "after": "78c030e9d9c38b4c9feb7aeb0cad9501692d39f43d846a7ee798a81786b2b44b"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-635.webp",
+      "before": null,
+      "after": "13ea4ee374ca44339dd0187a1f2b2df2c71ae4e195601135650dc21397176851"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-654.webp",
+      "before": null,
+      "after": "e5da1043385ca6aaefb7f49465e1780f8a14c3cdf7c7a20d42e6e64d8bd25068"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-603.webp",
+      "before": null,
+      "after": "63e868257a23ca4b78d1932c9fde1b186296de2405f13bd706de1204a39ab1a9"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-615.webp",
+      "before": null,
+      "after": "7c32e0bbc7d20bea9807fd469a34abe7d4888f175ae955adc3268da1f7fae2a8"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-642.webp",
+      "before": null,
+      "after": "9a5270fa7fee77ff635d4f61528811da01102dec07d89098b9fa060ba007c39a"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-638.webp",
+      "before": null,
+      "after": "483a9740bce1a3dfe732abd461db8b69f04fa85dae037eab45b1c97a8ea8b6e3"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-643.webp",
+      "before": null,
+      "after": "6e7f8d00f7b0219b4e7b51563c4c1ec89e1b74abfc81d54ce0fe12e562aed3d2"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-614.webp",
+      "before": null,
+      "after": "d8f6d71769220da1e4daa7bc78460d53dce793acc60d960e2fb3451aadab3f32"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-602.webp",
+      "before": null,
+      "after": "abdb63f95575793de0d050b03db80bbc6638af10586966cd985867edfb6fddf0"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-655.webp",
+      "before": null,
+      "after": "290145985589f72770d1513db4d645c44b5d98e5ff45c1d738fcd84fa0816b30"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-618.webp",
+      "before": null,
+      "after": "74dd67f36d3be6c51b4adb8aab358193e080f71168babcffcd20c7a1b9ef81a4"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-659.webp",
+      "before": null,
+      "after": "1436ee842431ef4dc2a9aba1719bc7d187dcf306a5d6fe1bf7982b831ef995ae"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-652.webp",
+      "before": null,
+      "after": "46ccbbb90981f91f9280db4207cd465b90d751389ab8ccfb467518e01193df96"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-605.webp",
+      "before": null,
+      "after": "31c4210db4b00ef25dd8478a0c2ec7fdd213a07122f78333e213f49b61877121"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-613.webp",
+      "before": null,
+      "after": "10149e36e73523dce087fc8e0d0c9336da31e117b493d738aac79f33604fce26"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-644.webp",
+      "before": null,
+      "after": "a3c29fdb793f405c22e523ae571014756babbc83f154de7f6ecdef27e29abc82"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-629.webp",
+      "before": null,
+      "after": "9150cd7d70bb013fbbd3e4d0a8128ae73040c45173ecb5c80a7509de5045861f"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-598.webp",
+      "before": null,
+      "after": "9f1b4dbb201f6b52d7788ff6271b9d9f63b767cdb04fd66af28c6e6077d1b5c3"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-609.webp",
+      "before": null,
+      "after": "cef31b72468710332bed3dc31c386879aa00ed0de9a80dad641bd8a0e5626b91"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-625.webp",
+      "before": null,
+      "after": "a7608696038af1f9ef4fda90f775d8e9d8122e2f2923134ac76692ba11353b51"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-624.webp",
+      "before": null,
+      "after": "65e94fb744216ac1f4e23c4dd56282180492d4594d5873d6887b151e531c3b44"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-599.webp",
+      "before": null,
+      "after": "19cf6fa8151ab4e5333b128a8cc4c5fcd0c270f6b04995e588d6fab45f44ee74"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-628.webp",
+      "before": null,
+      "after": "b1dbd048f5573214ac305f7d3e852ba974d11710c8911b04334aabba0bdb318c"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-645.webp",
+      "before": null,
+      "after": "1b25048197983a420d87ee6b168fa6866b9a48bd0e66f18c57359c6e50d652ee"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-612.webp",
+      "before": null,
+      "after": "62b58499668d4546a072fe7a822c44f9162e8cd5a0074a40ba05fcc5fc864457"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-653.webp",
+      "before": null,
+      "after": "b70bb26678c4a675d2faacc76fd413dd7586bdbdda588ba944122dc62c4f8820"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-611.webp",
+      "before": null,
+      "after": "6618822dd93fdab8e2341eba5a71a96cf3ad466e12ae104d3cda2dd74e907a4e"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-650.webp",
+      "before": null,
+      "after": "dff93611b2a5651b80c8259f78fd62f20e9588405462c3a91c4299fbc1e8eb2d"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-627.webp",
+      "before": null,
+      "after": "3b0c4715868ee6d4cb45d5c87a7cdbf5823999874d0a55d18d7108b652f9f853"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-630.webp",
+      "before": null,
+      "after": "a5a17a00b92a917a2ee6c77a57bfde425e8baf937f662250226d7fef33d51f82"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-626.webp",
+      "before": null,
+      "after": "4fcfa51edd869d596b27b742d940a45e4c8044dccac4d8ddd16123c4f9abecd4"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-651.webp",
+      "before": null,
+      "after": "191dab8d201193d8f30a71ad2daaeb8be2e01e46d5d163fa39ad1363163e6304"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-597.webp",
+      "before": null,
+      "after": "94df9dadecedd3ca02fc211dadfd5b45189780f713645a16baa4e6178ff52a66"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-606.webp",
+      "before": null,
+      "after": "58d517fba63770761fd466ac7f19c836f256a3f4a2cabc62ebd0f6020128c626"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-610.webp",
+      "before": null,
+      "after": "7c4ccd497786c8c12c8185bd477c605bead5d778bd85f61b5fdd86a90027ca2a"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-621.webp",
+      "before": null,
+      "after": "f96b282dd77aae220515ab9e9d7dd0aec2019ce8974f96eebadc7fb5e8b630d5"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-637.webp",
+      "before": null,
+      "after": "9994bbffcab8b73111eac94141c3b177476bc07d3b5f535fedb57c13e6b1c848"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-640.webp",
+      "before": null,
+      "after": "8dc70d51a49dd441a04da9bb5860072d5050b1b573692ee7a6456bddbc135874"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-601.webp",
+      "before": null,
+      "after": "d63646a2ccf22b3eed17056adf6a560b8de07caaf8cbd99eb7111c32451e1000"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-656.webp",
+      "before": null,
+      "after": "822e8fa988a84dcd70e2e6879e4c5f38ddb8409d2e4b7556b63ac7e604c6d2be"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-657.webp",
+      "before": null,
+      "after": "1744de6ba806cb2113721c1988f9ea3ab9df2f24f8be93823fce0744e3111c05"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-600.webp",
+      "before": null,
+      "after": "7c8d5593c0e7d07c259f6b5c1390b042a5a5fdafc1afb5e29df71eccc35f3cb4"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-616.webp",
+      "before": null,
+      "after": "6b934da1f9744947df44fbe78d60f835ec5f015d31b388c16ed2e1e6d45bf91c"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-641.webp",
+      "before": null,
+      "after": "3d6874f9a98ad3ff1c324df7d26bcaf21389177f58205146072ade78939b3bb4"
+    },
+    {
+      "path": "dist/testimonials/student-feedback/feedback-636.webp",
+      "before": null,
+      "after": "733b0888d5af4d66b44c713ef683289634e3bed11aea3609be389ad2bc17e6ef"
+    }
+  ],
+  "proof": {
+    "counts": {
+      "archives": 10,
+      "studentFeedback": 37,
+      "teacherFeedback": 10,
+      "irisWechat": 1
+    }
+  }
+}

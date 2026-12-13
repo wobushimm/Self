@@ -1,0 +1,16 @@
+{
+  "entry": "/assets/index-nov03-1bd91ba5fa48.js",
+  "oldEntry": "/assets/index-nov03-1bd91ba5fa48.js",
+  "baseline": "6ded0ff5cdd8f9d3269d360a2d4b3564e171dc3ea49bb658d072adf19ac70060",
+  "htmlBefore": "67005158a14bb56d62978701ec81babe2a921e0a7b38abcda645e1d11326aed4",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "sha256": "9925259d2a4d3fa08ee5d3e28e03d0ec8924decffc4e10e3d6c4a2d147fe9f48"
+    },
+    {
+      "path": "dist/assets/credit-dialog-fix-v1.css",
+      "sha256": "d8d5c706da406a37d9cfef103d599b5686b772a3a843bb92e2fbb2c29edea996"
+    }
+  ]
+}

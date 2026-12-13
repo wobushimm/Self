@@ -1,0 +1,21 @@
+{
+  "source": "https://hcp-server.ieltsbro.com/hcp/base/examMemory/examMemoryListAllV2",
+  "collectedAt": "2026-10-21T14:49:26.813767+00:00",
+  "totalLimit": 150,
+  "categories": {
+    "computer": {
+      "saved": 100,
+      "reportedTotal": 673,
+      "pagesFetched": 20,
+      "completeHistory": false
+    },
+    "paper": {
+      "saved": 50,
+      "reportedTotal": 135,
+      "pagesFetched": 10,
+      "completeHistory": false
+    }
+  },
+  "speaking": "pending source discovery",
+  "savedTotal": 150
+}

@@ -1,0 +1,30 @@
+{
+  "status": "local-only; not a production deployment package",
+  "features": [
+    "phone OTP default",
+    "email OTP",
+    "existing email/password login",
+    "60-second cooldown by account",
+    "clear code on identity change",
+    "request timeout and abort on close",
+    "shared token storage and auth context"
+  ],
+  "verified": [
+    "TypeScript build",
+    "Vite production build",
+    "browser: phone default, invalid phone disabled, valid format enabled, email and password switching"
+  ],
+  "notVerified": [
+    "real SMS delivery",
+    "real email delivery",
+    "successful authenticated browser session",
+    "mobile device layout",
+    "current production frontend compatibility"
+  ],
+  "publicationRequirements": [
+    "obtain current live frontend entry before incremental deployment",
+    "confirm allowed origins and reverse proxy real-IP handling",
+    "replace policy placeholder with operator-approved documents",
+    "complete carrier registration and controlled delivery test"
+  ]
+}

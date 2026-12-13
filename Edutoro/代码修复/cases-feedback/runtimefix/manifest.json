@@ -1,0 +1,64 @@
+{
+  "version": "ed158aa26232",
+  "baseEntry": "/assets/index-feedback-040671e1c3b0.js",
+  "baseHash": "4906b70d1421229c09c4dd3170dfac7ba6411c5666d21c5e5cd04f28a1c86951",
+  "entry": "/assets/index-runtimefix-ed158aa26232.js",
+  "files": [
+    {
+      "path": "dist/index.html",
+      "before": "d440653839b8fcddd37613fdab53ce33a7522bbbc2e4fd7ded27c78ef08a07be",
+      "after": "97dba96e79e5082ae24020205dd56a3e8ef449a7d58f5b0a5058fd3088514c59"
+    },
+    {
+      "path": "dist/assets/index-runtimefix-ed158aa26232.js",
+      "before": null,
+      "after": "5a7c699ab6d8ca33313f2d542e7cada0185a84539e59170bd531c8f6c902f31d"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/shared/detail.css",
+      "before": null,
+      "after": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/shared/detail.js",
+      "before": null,
+      "after": "1b14f6b7222be2989d8c7370da6ddd46dee577825b5919ae25d5452ff4fd2de7"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/shared/recalls.css",
+      "before": null,
+      "after": "98fbd0758f3cbeea69fe32bba93cc06ff0b22369ca1a995f9a237c27a131c3c8"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/shared/recalls.js",
+      "before": null,
+      "after": "d35f8c9f9c9282e5dafe51290f7c7b0e2fcb3877f269f0ea594301c382c195ec"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/shared/report.js",
+      "before": null,
+      "after": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/shared/writing-bridge.js",
+      "before": null,
+      "after": "e6eab70651f7e3ba2e475cc66b56a411dfba494f643a717e38cba8051d5b7a16"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/feedback/feedback.css",
+      "before": null,
+      "after": "b230271ac0e35d303fa97ee95b7f1b3b04b512b1fa9d0338fa906639afeeb9d1"
+    },
+    {
+      "path": "dist/assets/runtimefix-ed158aa26232/feedback/feedback.js",
+      "before": null,
+      "after": "a1ef66ffdf2dededcbb573aaf8147ffefcfdf225a089587b731b2fe7d2de768f"
+    }
+  ],
+  "proof": {
+    "counts": {
+      "sharedRuntimeFixed": 1,
+      "authFeatureChanges": 0
+    }
+  }
+}

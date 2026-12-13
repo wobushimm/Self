@@ -1,0 +1,8 @@
+{
+  "originalMainSha256": "34cfc2a547df9824249dd9fad824524812df2b869d4d4294ce1b3f88fda0e4b7",
+  "files": {
+    "verification-auth.mjs": "9b85f6857d974abc1365c3483dcf266a3ae604058bc1472d264dbd84bc70d6c2",
+    "deepseek-writing-review.mjs": "d954a8b98f7708e9fefd5e0669af376ec8aa76ad20346ebac14386473a54cd84",
+    "verification-auth.test.mjs": "708998908d9cd12fcbe6a7b7f04eb3a1b51a7396a5fe6567337e7315c0dd438b"
+  }
+}

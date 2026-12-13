@@ -1,0 +1,162 @@
+{
+  "version": "d0e289895f70",
+  "files": [
+    {
+      "path": "src/sections/WritingReviewSection.tsx",
+      "after": "2c33710b696bf872c0432a4389714e81c9e61b6a084215f06a879dcc83e2ebd2",
+      "before": "381873c142b07df02222257b9858e8bcda3a7a5e9e0b363148205308982bcf01"
+    },
+    {
+      "path": "src/sections/writing-report.ts",
+      "after": "adb59f296b5d83c4c350a19814557a867cc764196f0339ac5cac4c75e02e035a",
+      "before": null
+    },
+    {
+      "path": "src/data/speaking-high-frequency-additions.json",
+      "after": "ca5212df9fb76a9dd641bf210a7ed9190e552a90d6bf1ef7b798eeae73d2bc5a",
+      "before": null
+    },
+    {
+      "path": "src/data/speaking-topics.json",
+      "after": "49fb74d469ff2b48289b2c72d4c7139fdce0c21f844af6255d61d1c953baa2b5",
+      "before": "623d207dd6d6c47efcaed6c0cf91de9a2130928cedccb87916db56b7e5dbd236"
+    },
+    {
+      "path": "src/sections/Speaking/SpeakingSection.tsx",
+      "after": "f4e9700335ec12c780ea053efe2011f9e3c5ad2d1365ca93f04665c621575e1c",
+      "before": "3c6beff4d8bf1eb69d267440ba958e0a62def7a5753e62e877c849d55ab1bf54"
+    },
+    {
+      "path": "src/sections/Speaking/high-frequency-topics.ts",
+      "after": "618fdc3f9fe20fecfbd823afb5d13efb7c68bd4fb844e597cd34338333e5f896",
+      "before": null
+    },
+    {
+      "path": "src/types/index.ts",
+      "after": "7bffaf059d5becff5f66cf930a6acc5ced7b4d5100d01b2bf02409292e326542",
+      "before": "8bd4735bf07c2634add4f618279edae8f918a5df0092d114203bf56f2bfb55df"
+    },
+    {
+      "path": "dist/index.html",
+      "after": "5fcfa19f7fe556a7554c1606dc782b68e69c61a2b4c4ec2b9c808e9f15ba63b2",
+      "before": "11a6cb9e0a57a99a9389040ea5e73739d4c59a045f18cec57914f58f4ff835d9"
+    },
+    {
+      "path": "dist/assets/index-speaking-d0e289895f70.js",
+      "after": "668fe5ef10ce6738a309cfc7cc655b8476261ef46e5739c5544b00510782f01d",
+      "before": null
+    },
+    {
+      "path": "dist/assets/speaking-d0e289895f70/detail.js",
+      "after": "3f33f90916364828b8d5302a1ab4b81d6c9889d9194ce3eaf84a89bda02c729c",
+      "before": null
+    },
+    {
+      "path": "dist/assets/speaking-d0e289895f70/detail.css",
+      "after": "ede4bcfb0bbb400e0261cc9faca3f2bdda34bef6eaad376128e3c11b94f21716",
+      "before": null
+    },
+    {
+      "path": "dist/assets/speaking-d0e289895f70/writing-bridge.js",
+      "after": "9020de942755e4de75f1780b429ced8afa88d4a6b0bfd3a2a8f6689fdb1ed7f2",
+      "before": null
+    },
+    {
+      "path": "dist/assets/speaking-d0e289895f70/report.js",
+      "after": "edc0964a5e48a3941f9dff8ed227ff2938ce9a745bf73b65d031601af787d416",
+      "before": null
+    }
+  ],
+  "proof": {
+    "baseEntry": "/assets/index-writing-42623053e362.js",
+    "baseEntrySHA256": "978657871b9699cb9465aae9c4d689e071b87f6f952ee36c637730865e60ea1d",
+    "entry": "/assets/index-speaking-d0e289895f70.js",
+    "changes": [
+      {
+        "start": 318675,
+        "end": 417419,
+        "label": "speaking-data"
+      },
+      {
+        "start": 417859,
+        "end": 418494,
+        "label": "high-frequency-additions-preserving-originals"
+      },
+      {
+        "start": 418806,
+        "end": 425745,
+        "label": "library-search-and-labels"
+      },
+      {
+        "start": 425745,
+        "end": 427278,
+        "label": "topic-presentation"
+      },
+      {
+        "start": 427278,
+        "end": 431681,
+        "label": "recall-question-labels"
+      },
+      {
+        "start": 788504,
+        "end": 788552,
+        "label": "existing-writing-runtime-import-url"
+      },
+      {
+        "start": 822646,
+        "end": 822646,
+        "label": "initialize-high-frequency-groups"
+      }
+    ],
+    "unchangedSegments": [
+      {
+        "start": 0,
+        "end": 318675,
+        "sha256": "1becb078547fea9031a5e97c6948d213bfa9d0b94af1892e6cc69e23208f8486"
+      },
+      {
+        "start": 417419,
+        "end": 417859,
+        "sha256": "72fb3ebe077152a86ba3d46500cfe37b203bee757ec33824c8a36695218d1448"
+      },
+      {
+        "start": 418494,
+        "end": 418806,
+        "sha256": "ca67d983023e07a97310163f32b7dce09cde778f1629a42888ccc2f3cd0ab0a2"
+      },
+      {
+        "start": 425745,
+        "end": 425745,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "start": 427278,
+        "end": 427278,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "start": 431681,
+        "end": 788504,
+        "sha256": "9750ba56c2ea598a3c03e3d913438f7f603401b205f27e725daadba30fd6692a"
+      },
+      {
+        "start": 788552,
+        "end": 822646,
+        "sha256": "44b5b7e9e39886883cac072bfd5fe3430347291c1e567f57a9a6a3049f131486"
+      },
+      {
+        "start": 822646,
+        "end": 822835,
+        "sha256": "7c1493c14b6c3b2b406ef61e159b689c6105746a866dcaf6dfb0b537ec9bdcfc"
+      }
+    ],
+    "unchangedHTMLTitle": "Edutoro 雅思 | 口语题库直练 · 高频题目参考 · 老师匹配与督学",
+    "otherModulesPreserved": true,
+    "writingExportFunction": {
+      "name": "vu",
+      "start": 539459,
+      "end": 541414
+    },
+    "originalWritingSHA256": "2c51a765f2a4d2483d09d058b2a163d66e12154c2b01179c7044a311982c3e3c"
+  }
+}

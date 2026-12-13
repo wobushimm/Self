@@ -1,0 +1,12 @@
+{
+  "version": "040671e1c3b0",
+  "baseEntry": "index-recalls-7cc1d82a3d95.js",
+  "entry": "/assets/index-feedback-040671e1c3b0.js",
+  "authUnchanged": true,
+  "originalCasesPreserved": false,
+  "archiveCount": 4,
+  "feedbackCount": 37,
+  "teacherExchangeCount": 10,
+  "excluded": "Duplicated student feedback crops removed",
+  "baseHash": "48c9d62e813cf98a1e5e292485f77482fac39ec56e95459f61c4da7402a267d2"
+}
