@@ -1,8 +1,0 @@
-```json
-{
-  "rules": [
-    "nickname_stem",
-    "avatar_dhash"
-  ]
-}
-```

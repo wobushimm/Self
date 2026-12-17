@@ -1,9 +1,0 @@
-{
-  "interpretation": "agreement with unverified link clues using display names only",
-  "pairs_with_link_clues": 3271,
-  "evaluated_pairs": 3259,
-  "candidate_pool": 5,
-  "top1": 0.9257440932801473,
-  "mrr": 0.9507313081722409,
-  "random_seed": 29
-}

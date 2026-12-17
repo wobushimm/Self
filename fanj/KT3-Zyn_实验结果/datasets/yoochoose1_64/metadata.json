@@ -1,8 +1,0 @@
-{
-  "dataset": "yoochoose1_64",
-  "train_samples": 369859,
-  "test_samples": 55898,
-  "graph_sessions": 116167,
-  "num_node": 37484,
-  "max_input_length": 145
-}
